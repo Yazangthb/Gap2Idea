@@ -1,0 +1,28 @@
+{
+  "pid": "PMC5381088",
+  "arm": "grouped",
+  "plan": "9b9ef67af6723ab176306b2abfcb277112920209d8a204ff9ebb406594b2141a",
+  "attempts": [
+    {
+      "model": "qwen4-35b-a3b",
+      "request": "af617515758627f4155851fc58694083c9e0f60ee3e569ed9826c91487025ac2",
+      "seconds": 4.012,
+      "finish": "stop",
+      "response": "{\"results\":[{\"id\":17,\"keep\":false},{\"id\":18,\"keep\":false},{\"id\":19,\"keep\":false},{\"id\":22,\"keep\":false},{\"id\":24,\"keep\":false},{\"id\":34,\"keep\":false},{\"id\":61,\"keep\":false},{\"id\":78,\"keep\":false},{\"id\":87,\"keep\":false},{\"id\":91,\"keep\":false},{\"id\":98,\"keep\":false},{\"id\":102,\"keep\":false},{\"id\":103,\"keep\":false},{\"id\":105,\"keep\":false},{\"id\":106,\"keep\":false},{\"id\":109,\"keep\":false},{\"id\":118,\"keep\":false},{\"id\":120,\"keep\":false},{\"id\":121,\"keep\":true},{\"id\":125,\"keep\":false},{\"id\":126,\"keep\":true},{\"id\":128,\"keep\":false},{\"id\":129,\"keep\":false},{\"id\":130,\"keep\":false},{\"id\":131,\"keep\":true},{\"id\":132,\"keep\":true},{\"id\":133,\"keep\":true},{\"id\":134,\"keep\":true},{\"id\":135,\"keep\":true},{\"id\":138,\"keep\":true},{\"id\":139,\"keep\":true},{\"id\":141,\"keep\":true},{\"id\":144,\"keep\":true},{\"id\":146,\"keep\":true},{\"id\":147,\"keep\":true},{\"id\":148,\"keep\":true},{\"id\":149,\"keep\":true},{\"id\":150,\"keep\":true},{\"id\":151,\"keep\":false},{\"id\":153,\"keep\":true},{\"id\":154,\"keep\":false},{\"id\":155,\"keep\":true},{\"id\":157,\"keep\":true}]}",
+      "usage": {
+        "completion_tokens": 424,
+        "prompt_tokens": 5057,
+        "total_tokens": 5481,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null
+        },
+        "prompt_tokens_details": null
+      },
+      "extra": 0,
+      "unresolved": []
+    }
+  ]
+}

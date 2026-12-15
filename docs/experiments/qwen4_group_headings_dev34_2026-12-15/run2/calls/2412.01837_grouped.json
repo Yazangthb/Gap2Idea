@@ -1,0 +1,28 @@
+{
+  "pid": "2412.01837",
+  "arm": "grouped",
+  "plan": "9b9ef67af6723ab176306b2abfcb277112920209d8a204ff9ebb406594b2141a",
+  "attempts": [
+    {
+      "model": "qwen4-35b-a3b",
+      "request": "79b2101feb63ec4f9d9e3fe76bc19c0eb994c4c2981d729c24f75e2cea832573",
+      "seconds": 1.433,
+      "finish": "stop",
+      "response": "{\"results\":[{\"id\":6,\"keep\":false},{\"id\":8,\"keep\":true},{\"id\":13,\"keep\":true},{\"id\":14,\"keep\":true},{\"id\":24,\"keep\":true},{\"id\":43,\"keep\":false},{\"id\":48,\"keep\":false},{\"id\":55,\"keep\":false},{\"id\":93,\"keep\":true},{\"id\":116,\"keep\":true},{\"id\":122,\"keep\":true},{\"id\":152,\"keep\":true},{\"id\":153,\"keep\":true}]}",
+      "usage": {
+        "completion_tokens": 124,
+        "prompt_tokens": 1922,
+        "total_tokens": 2046,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null
+        },
+        "prompt_tokens_details": null
+      },
+      "extra": 0,
+      "unresolved": []
+    }
+  ]
+}

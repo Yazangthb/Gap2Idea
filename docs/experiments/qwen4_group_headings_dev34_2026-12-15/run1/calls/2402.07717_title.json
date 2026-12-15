@@ -1,0 +1,28 @@
+{
+  "pid": "2402.07717",
+  "arm": "title",
+  "plan": "9b9ef67af6723ab176306b2abfcb277112920209d8a204ff9ebb406594b2141a",
+  "attempts": [
+    {
+      "model": "qwen4-35b-a3b",
+      "request": "e8f2f73835bb48d4008c42f8550f117de5317d70152b8d69de83694b8b730aed",
+      "seconds": 7.835,
+      "finish": "stop",
+      "response": "{\"results\":[{\"id\":13,\"keep\":true},{\"id\":29,\"keep\":false},{\"id\":32,\"keep\":false},{\"id\":34,\"keep\":false},{\"id\":38,\"keep\":false},{\"id\":43,\"keep\":false},{\"id\":49,\"keep\":true},{\"id\":55,\"keep\":true},{\"id\":57,\"keep\":true},{\"id\":58,\"keep\":true},{\"id\":59,\"keep\":true},{\"id\":64,\"keep\":false},{\"id\":78,\"keep\":true},{\"id\":83,\"keep\":true},{\"id\":111,\"keep\":false},{\"id\":123,\"keep\":true},{\"id\":135,\"keep\":false},{\"id\":174,\"keep\":true},{\"id\":188,\"keep\":false},{\"id\":196,\"keep\":false},{\"id\":200,\"keep\":false},{\"id\":226,\"keep\":false},{\"id\":227,\"keep\":true},{\"id\":237,\"keep\":true},{\"id\":240,\"keep\":false},{\"id\":244,\"keep\":false},{\"id\":249,\"keep\":false},{\"id\":280,\"keep\":false},{\"id\":294,\"keep\":false},{\"id\":313,\"keep\":false},{\"id\":315,\"keep\":true},{\"id\":316,\"keep\":true},{\"id\":318,\"keep\":true},{\"id\":327,\"keep\":false},{\"id\":329,\"keep\":false},{\"id\":370,\"keep\":true},{\"id\":379,\"keep\":true},{\"id\":383,\"keep\":false},{\"id\":423,\"keep\":false},{\"id\":434,\"keep\":false},{\"id\":441,\"keep\":false},{\"id\":442,\"keep\":true},{\"id\":444,\"keep\":true},{\"id\":462,\"keep\":true},{\"id\":463,\"keep\":true},{\"id\":465,\"keep\":true},{\"id\":466,\"keep\":true},{\"id\":467,\"keep\":true},{\"id\":471,\"keep\":true},{\"id\":472,\"keep\":true},{\"id\":476,\"keep\":true},{\"id\":479,\"keep\":true},{\"id\":480,\"keep\":true},{\"id\":481,\"keep\":true},{\"id\":483,\"keep\":true},{\"id\":484,\"keep\":true},{\"id\":515,\"keep\":true}]}",
+      "usage": {
+        "completion_tokens": 561,
+        "prompt_tokens": 8626,
+        "total_tokens": 9187,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null
+        },
+        "prompt_tokens_details": null
+      },
+      "extra": 0,
+      "unresolved": []
+    }
+  ]
+}
