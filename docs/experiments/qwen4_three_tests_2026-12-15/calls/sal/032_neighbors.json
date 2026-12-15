@@ -1,0 +1,31 @@
+{
+  "plan": "63dd610abc400e735c08bc994acaa23b8915f3f9f8b45ac0268cf6e8cf3110f9",
+  "pid": "PMC5718075",
+  "method": "neighbors",
+  "attempts": [
+    {
+      "model": "qwen4-35b-a3b",
+      "request": "d24c1527fafe7e3be072ca6280f8938b18071266b5a8657a47f593afe579a2fe",
+      "seconds": 1.765,
+      "finish": "stop",
+      "response": "{\"results\":[{\"id\":120,\"keep\":true},{\"id\":125,\"keep\":false},{\"id\":126,\"keep\":false},{\"id\":127,\"keep\":false},{\"id\":128,\"keep\":false},{\"id\":131,\"keep\":false},{\"id\":132,\"keep\":true},{\"id\":133,\"keep\":false},{\"id\":134,\"keep\":true},{\"id\":136,\"keep\":true},{\"id\":137,\"keep\":true},{\"id\":138,\"keep\":true},{\"id\":139,\"keep\":true},{\"id\":140,\"keep\":true},{\"id\":141,\"keep\":true},{\"id\":142,\"keep\":true},{\"id\":145,\"keep\":false},{\"id\":146,\"keep\":false},{\"id\":148,\"keep\":false}]}",
+      "usage": {
+        "completion_tokens": 195,
+        "prompt_tokens": 2839,
+        "total_tokens": 3034,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null
+        },
+        "prompt_tokens_details": null
+      },
+      "stage": "baseline",
+      "trial": 0,
+      "targets": 19,
+      "extra": 0,
+      "unresolved": []
+    }
+  ]
+}

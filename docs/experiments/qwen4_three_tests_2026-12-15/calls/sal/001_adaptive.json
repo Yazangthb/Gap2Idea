@@ -1,0 +1,31 @@
+{
+  "plan": "63dd610abc400e735c08bc994acaa23b8915f3f9f8b45ac0268cf6e8cf3110f9",
+  "pid": "PMC116603",
+  "method": "adaptive",
+  "attempts": [
+    {
+      "model": "qwen4-35b-a3b",
+      "request": "7209d86f513c857186a93611224ac52707774ee2662f90de4475bd9b437ef5fe",
+      "seconds": 1.361,
+      "finish": "stop",
+      "response": "{\"results\":[{\"id\":69,\"keep\":true,\"needs_more_context\":false},{\"id\":70,\"keep\":true,\"needs_more_context\":false},{\"id\":72,\"keep\":true,\"needs_more_context\":false},{\"id\":73,\"keep\":true,\"needs_more_context\":false},{\"id\":75,\"keep\":false,\"needs_more_context\":false},{\"id\":76,\"keep\":false,\"needs_more_context\":false},{\"id\":77,\"keep\":true,\"needs_more_context\":false},{\"id\":78,\"keep\":true,\"needs_more_context\":false},{\"id\":84,\"keep\":false,\"needs_more_context\":false},{\"id\":88,\"keep\":false,\"needs_more_context\":false},{\"id\":90,\"keep\":false,\"needs_more_context\":false}]}",
+      "usage": {
+        "completion_tokens": 170,
+        "prompt_tokens": 912,
+        "total_tokens": 1082,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null
+        },
+        "prompt_tokens_details": null
+      },
+      "stage": "first",
+      "trial": 0,
+      "targets": 11,
+      "extra": 0,
+      "unresolved": []
+    }
+  ]
+}

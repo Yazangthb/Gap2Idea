@@ -1,0 +1,55 @@
+{
+  "plan": "63dd610abc400e735c08bc994acaa23b8915f3f9f8b45ac0268cf6e8cf3110f9",
+  "pid": "n12-1002",
+  "method": "adaptive",
+  "attempts": [
+    {
+      "model": "qwen4-35b-a3b",
+      "request": "12af896772e62886217fd59a89c262b74f0b86a3debffe4834683591628d07cf",
+      "seconds": 0.88,
+      "finish": "stop",
+      "response": "{\"results\":[{\"id\":5,\"keep\":true,\"needs_more_context\":false},{\"id\":7,\"keep\":false,\"needs_more_context\":true},{\"id\":9,\"keep\":true,\"needs_more_context\":false}]}",
+      "usage": {
+        "completion_tokens": 47,
+        "prompt_tokens": 530,
+        "total_tokens": 577,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null
+        },
+        "prompt_tokens_details": null
+      },
+      "stage": "first",
+      "trial": 0,
+      "targets": 3,
+      "extra": 0,
+      "unresolved": []
+    },
+    {
+      "model": "qwen4-35b-a3b",
+      "request": "ccc2ea5147854270cf949351b12c7fb5e717a1ba1af1728e5121555cf6afcfc9",
+      "seconds": 0.866,
+      "finish": "stop",
+      "response": "{\"results\":[{\"id\":7,\"keep\":false}]}",
+      "usage": {
+        "completion_tokens": 13,
+        "prompt_tokens": 555,
+        "total_tokens": 568,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null
+        },
+        "prompt_tokens_details": null
+      },
+      "stage": "followup",
+      "trial": 0,
+      "targets": 1,
+      "extra": 0,
+      "unresolved": []
+    }
+  ]
+}

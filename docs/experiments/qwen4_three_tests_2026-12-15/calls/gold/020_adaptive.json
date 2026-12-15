@@ -1,0 +1,55 @@
+{
+  "plan": "63dd610abc400e735c08bc994acaa23b8915f3f9f8b45ac0268cf6e8cf3110f9",
+  "pid": "2410.16340",
+  "method": "adaptive",
+  "attempts": [
+    {
+      "model": "qwen4-35b-a3b",
+      "request": "5091282d5d69b59853cfd1f8f6eb6d9ab21f39c9e0507b2cfff00aef547d48cd",
+      "seconds": 6.123,
+      "finish": "stop",
+      "response": "{\"results\":[{\"id\":1,\"keep\":true,\"needs_more_context\":false},{\"id\":3,\"keep\":true,\"needs_more_context\":false},{\"id\":8,\"keep\":true,\"needs_more_context\":false},{\"id\":19,\"keep\":true,\"needs_more_context\":false},{\"id\":29,\"keep\":true,\"needs_more_context\":false},{\"id\":33,\"keep\":true,\"needs_more_context\":false},{\"id\":39,\"keep\":true,\"needs_more_context\":false},{\"id\":40,\"keep\":true,\"needs_more_context\":false},{\"id\":41,\"keep\":true,\"needs_more_context\":false},{\"id\":42,\"keep\":true,\"needs_more_context\":false},{\"id\":45,\"keep\":true,\"needs_more_context\":false},{\"id\":46,\"keep\":true,\"needs_more_context\":false},{\"id\":47,\"keep\":true,\"needs_more_context\":false},{\"id\":49,\"keep\":true,\"needs_more_context\":false},{\"id\":51,\"keep\":true,\"needs_more_context\":false},{\"id\":52,\"keep\":true,\"needs_more_context\":false},{\"id\":53,\"keep\":true,\"needs_more_context\":false},{\"id\":54,\"keep\":true,\"needs_more_context\":false},{\"id\":55,\"keep\":true,\"needs_more_context\":false},{\"id\":56,\"keep\":true,\"needs_more_context\":false},{\"id\":57,\"keep\":true,\"needs_more_context\":false},{\"id\":65,\"keep\":false,\"needs_more_context\":false},{\"id\":69,\"keep\":true,\"needs_more_context\":false},{\"id\":70,\"keep\":true,\"needs_more_context\":false},{\"id\":71,\"keep\":true,\"needs_more_context\":false},{\"id\":98,\"keep\":false,\"needs_more_context\":false},{\"id\":128,\"keep\":false,\"needs_more_context\":false},{\"id\":138,\"keep\":false,\"needs_more_context\":false},{\"id\":149,\"keep\":false,\"needs_more_context\":false},{\"id\":172,\"keep\":false,\"needs_more_context\":false},{\"id\":189,\"keep\":false,\"needs_more_context\":false},{\"id\":190,\"keep\":false,\"needs_more_context\":false},{\"id\":191,\"keep\":false,\"needs_more_context\":false},{\"id\":194,\"keep\":false,\"needs_more_context\":false},{\"id\":195,\"keep\":false,\"needs_more_context\":false},{\"id\":196,\"keep\":true,\"needs_more_context\":false},{\"id\":200,\"keep\":false,\"needs_more_context\":false},{\"id\":236,\"keep\":false,\"needs_more_context\":false},{\"id\":237,\"keep\":false,\"needs_more_context\":false},{\"id\":238,\"keep\":false,\"needs_more_context\":false},{\"id\":239,\"keep\":false,\"needs_more_context\":false},{\"id\":439,\"keep\":false,\"needs_more_context\":false},{\"id\":515,\"keep\":false,\"needs_more_context\":true},{\"id\":575,\"keep\":true,\"needs_more_context\":false},{\"id\":576,\"keep\":true,\"needs_more_context\":false},{\"id\":577,\"keep\":true,\"needs_more_context\":false},{\"id\":578,\"keep\":true,\"needs_more_context\":false}]}",
+      "usage": {
+        "completion_tokens": 728,
+        "prompt_tokens": 2445,
+        "total_tokens": 3173,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null
+        },
+        "prompt_tokens_details": null
+      },
+      "stage": "first",
+      "trial": 0,
+      "targets": 47,
+      "extra": 0,
+      "unresolved": []
+    },
+    {
+      "model": "qwen4-35b-a3b",
+      "request": "87c0cfb4cb0f89cc29f88886e1ddcfdf5aa72c0ffb4395106367df509cd65fff",
+      "seconds": 0.453,
+      "finish": "stop",
+      "response": "{\"results\":[{\"id\":515,\"keep\":true}]}",
+      "usage": {
+        "completion_tokens": 15,
+        "prompt_tokens": 1109,
+        "total_tokens": 1124,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null
+        },
+        "prompt_tokens_details": null
+      },
+      "stage": "followup",
+      "trial": 0,
+      "targets": 1,
+      "extra": 0,
+      "unresolved": []
+    }
+  ]
+}

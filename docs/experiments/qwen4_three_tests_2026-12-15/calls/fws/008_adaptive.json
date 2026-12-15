@@ -1,0 +1,55 @@
+{
+  "plan": "63dd610abc400e735c08bc994acaa23b8915f3f9f8b45ac0268cf6e8cf3110f9",
+  "pid": "d06-1612",
+  "method": "adaptive",
+  "attempts": [
+    {
+      "model": "qwen4-35b-a3b",
+      "request": "5150fee10c1244d5bc76135b97126a5b1d99a31199f9ee41bf0c0686bcf51159",
+      "seconds": 1.965,
+      "finish": "stop",
+      "response": "{\"results\":[{\"id\":0,\"keep\":true,\"needs_more_context\":false},{\"id\":3,\"keep\":true,\"needs_more_context\":false},{\"id\":4,\"keep\":true,\"needs_more_context\":false},{\"id\":6,\"keep\":false,\"needs_more_context\":false},{\"id\":8,\"keep\":false,\"needs_more_context\":true},{\"id\":9,\"keep\":false,\"needs_more_context\":false},{\"id\":13,\"keep\":true,\"needs_more_context\":false},{\"id\":14,\"keep\":true,\"needs_more_context\":false},{\"id\":15,\"keep\":true,\"needs_more_context\":false},{\"id\":16,\"keep\":true,\"needs_more_context\":false}]}",
+      "usage": {
+        "completion_tokens": 149,
+        "prompt_tokens": 838,
+        "total_tokens": 987,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null
+        },
+        "prompt_tokens_details": null
+      },
+      "stage": "first",
+      "trial": 0,
+      "targets": 10,
+      "extra": 0,
+      "unresolved": []
+    },
+    {
+      "model": "qwen4-35b-a3b",
+      "request": "ea2b0af461b2a9b2f629548717a730e8b4c233b4f1396c08f409d59da6b5f856",
+      "seconds": 0.655,
+      "finish": "stop",
+      "response": "{\"results\":[{\"id\":8,\"keep\":false}]}",
+      "usage": {
+        "completion_tokens": 13,
+        "prompt_tokens": 668,
+        "total_tokens": 681,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null
+        },
+        "prompt_tokens_details": null
+      },
+      "stage": "followup",
+      "trial": 0,
+      "targets": 1,
+      "extra": 0,
+      "unresolved": []
+    }
+  ]
+}

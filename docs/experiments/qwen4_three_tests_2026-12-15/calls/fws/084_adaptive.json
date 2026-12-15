@@ -1,0 +1,55 @@
+{
+  "plan": "63dd610abc400e735c08bc994acaa23b8915f3f9f8b45ac0268cf6e8cf3110f9",
+  "pid": "n07-1024",
+  "method": "adaptive",
+  "attempts": [
+    {
+      "model": "qwen4-35b-a3b",
+      "request": "1fd4bd8b4dd8d2d5db8a7e099e6d8d2198f7f8a1a163a811faf189cbe0dabb66",
+      "seconds": 1.174,
+      "finish": "stop",
+      "response": "{\"results\":[{\"id\":2,\"keep\":true,\"needs_more_context\":false},{\"id\":3,\"keep\":false,\"needs_more_context\":true},{\"id\":4,\"keep\":true,\"needs_more_context\":false},{\"id\":7,\"keep\":true,\"needs_more_context\":false}]}",
+      "usage": {
+        "completion_tokens": 61,
+        "prompt_tokens": 531,
+        "total_tokens": 592,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null
+        },
+        "prompt_tokens_details": null
+      },
+      "stage": "first",
+      "trial": 0,
+      "targets": 4,
+      "extra": 0,
+      "unresolved": []
+    },
+    {
+      "model": "qwen4-35b-a3b",
+      "request": "a5dd3659c383d9496fa2e1b2dd6de0f052436e31389e88612a667458c9baf9d2",
+      "seconds": 0.853,
+      "finish": "stop",
+      "response": "{\"results\":[{\"id\":3,\"keep\":false}]}",
+      "usage": {
+        "completion_tokens": 13,
+        "prompt_tokens": 566,
+        "total_tokens": 579,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null
+        },
+        "prompt_tokens_details": null
+      },
+      "stage": "followup",
+      "trial": 0,
+      "targets": 1,
+      "extra": 0,
+      "unresolved": []
+    }
+  ]
+}

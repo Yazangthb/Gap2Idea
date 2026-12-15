@@ -1,0 +1,55 @@
+{
+  "plan": "63dd610abc400e735c08bc994acaa23b8915f3f9f8b45ac0268cf6e8cf3110f9",
+  "pid": "PMC2629563",
+  "method": "adaptive",
+  "attempts": [
+    {
+      "model": "qwen4-35b-a3b",
+      "request": "cf457fc4756988c4c17bc1966194f659309732913d216d7f69f069adf94d3085",
+      "seconds": 1.465,
+      "finish": "stop",
+      "response": "{\"results\":[{\"id\":66,\"keep\":false,\"needs_more_context\":true},{\"id\":73,\"keep\":false,\"needs_more_context\":false},{\"id\":74,\"keep\":false,\"needs_more_context\":false},{\"id\":77,\"keep\":false,\"needs_more_context\":false},{\"id\":79,\"keep\":false,\"needs_more_context\":false},{\"id\":81,\"keep\":false,\"needs_more_context\":false},{\"id\":82,\"keep\":false,\"needs_more_context\":false},{\"id\":84,\"keep\":false,\"needs_more_context\":false},{\"id\":85,\"keep\":true,\"needs_more_context\":false},{\"id\":86,\"keep\":false,\"needs_more_context\":false}]}",
+      "usage": {
+        "completion_tokens": 155,
+        "prompt_tokens": 838,
+        "total_tokens": 993,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null
+        },
+        "prompt_tokens_details": null
+      },
+      "stage": "first",
+      "trial": 0,
+      "targets": 10,
+      "extra": 0,
+      "unresolved": []
+    },
+    {
+      "model": "qwen4-35b-a3b",
+      "request": "f23f72f2e6e6dc279af7174b8d09d97bf997cefe20e62ec156cebe3271727a0b",
+      "seconds": 0.472,
+      "finish": "stop",
+      "response": "{\"results\":[{\"id\":66,\"keep\":true}]}",
+      "usage": {
+        "completion_tokens": 14,
+        "prompt_tokens": 632,
+        "total_tokens": 646,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null
+        },
+        "prompt_tokens_details": null
+      },
+      "stage": "followup",
+      "trial": 0,
+      "targets": 1,
+      "extra": 0,
+      "unresolved": []
+    }
+  ]
+}

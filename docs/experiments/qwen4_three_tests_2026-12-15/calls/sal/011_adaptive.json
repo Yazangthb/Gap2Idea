@@ -1,0 +1,31 @@
+{
+  "plan": "63dd610abc400e735c08bc994acaa23b8915f3f9f8b45ac0268cf6e8cf3110f9",
+  "pid": "PMC3542201",
+  "method": "adaptive",
+  "attempts": [
+    {
+      "model": "qwen4-35b-a3b",
+      "request": "fa5be71fa0514508f34dc5ea7d84e7abaf959c3c31c197a67b2b3ea70fcd1c2c",
+      "seconds": 3.334,
+      "finish": "stop",
+      "response": "{\"results\":[{\"id\":165,\"keep\":false,\"needs_more_context\":false},{\"id\":166,\"keep\":false,\"needs_more_context\":false},{\"id\":168,\"keep\":true,\"needs_more_context\":false},{\"id\":172,\"keep\":false,\"needs_more_context\":false},{\"id\":173,\"keep\":false,\"needs_more_context\":false},{\"id\":174,\"keep\":false,\"needs_more_context\":false},{\"id\":175,\"keep\":false,\"needs_more_context\":false},{\"id\":176,\"keep\":false,\"needs_more_context\":false},{\"id\":178,\"keep\":false,\"needs_more_context\":false},{\"id\":179,\"keep\":true,\"needs_more_context\":false},{\"id\":180,\"keep\":false,\"needs_more_context\":false},{\"id\":187,\"keep\":false,\"needs_more_context\":false},{\"id\":188,\"keep\":true,\"needs_more_context\":false},{\"id\":189,\"keep\":true,\"needs_more_context\":false},{\"id\":190,\"keep\":true,\"needs_more_context\":false},{\"id\":191,\"keep\":false,\"needs_more_context\":false},{\"id\":192,\"keep\":false,\"needs_more_context\":false},{\"id\":193,\"keep\":true,\"needs_more_context\":false},{\"id\":194,\"keep\":false,\"needs_more_context\":false},{\"id\":196,\"keep\":true,\"needs_more_context\":false},{\"id\":198,\"keep\":true,\"needs_more_context\":false},{\"id\":200,\"keep\":false,\"needs_more_context\":false},{\"id\":201,\"keep\":false,\"needs_more_context\":false},{\"id\":204,\"keep\":false,\"needs_more_context\":false},{\"id\":205,\"keep\":false,\"needs_more_context\":false}]}",
+      "usage": {
+        "completion_tokens": 405,
+        "prompt_tokens": 1404,
+        "total_tokens": 1809,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null
+        },
+        "prompt_tokens_details": null
+      },
+      "stage": "first",
+      "trial": 0,
+      "targets": 25,
+      "extra": 0,
+      "unresolved": []
+    }
+  ]
+}

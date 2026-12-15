@@ -1,0 +1,31 @@
+{
+  "plan": "63dd610abc400e735c08bc994acaa23b8915f3f9f8b45ac0268cf6e8cf3110f9",
+  "pid": "p15-1005",
+  "method": "direct",
+  "attempts": [
+    {
+      "model": "qwen4-35b-a3b",
+      "request": "b396119065cfd676e23edf57deb5151446d30978716d5b28aa537864118c5513",
+      "seconds": 3.189,
+      "finish": "stop",
+      "response": "{\"results\":[{\"id\":0,\"keep\":false},{\"id\":1,\"keep\":false},{\"id\":2,\"keep\":true},{\"id\":3,\"keep\":false},{\"id\":4,\"keep\":false},{\"id\":5,\"keep\":false},{\"id\":6,\"keep\":false},{\"id\":7,\"keep\":true},{\"id\":8,\"keep\":true},{\"id\":9,\"keep\":true},{\"id\":10,\"keep\":false},{\"id\":11,\"keep\":false},{\"id\":12,\"keep\":false},{\"id\":13,\"keep\":false},{\"id\":14,\"keep\":true},{\"id\":15,\"keep\":false},{\"id\":16,\"keep\":false},{\"id\":17,\"keep\":false},{\"id\":18,\"keep\":false},{\"id\":19,\"keep\":false},{\"id\":20,\"keep\":true}]}",
+      "usage": {
+        "completion_tokens": 184,
+        "prompt_tokens": 1076,
+        "total_tokens": 1260,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null
+        },
+        "prompt_tokens_details": null
+      },
+      "stage": "full",
+      "trial": 0,
+      "targets": 21,
+      "extra": 0,
+      "unresolved": []
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "plan": "63dd610abc400e735c08bc994acaa23b8915f3f9f8b45ac0268cf6e8cf3110f9",
+  "pid": "p07-1039",
+  "method": "adaptive",
+  "attempts": [
+    {
+      "model": "qwen4-35b-a3b",
+      "request": "6227b6962de827b1ad361e79b884e3514d9383cecdae235e1309303795a140b9",
+      "seconds": 1.506,
+      "finish": "stop",
+      "response": "{\"results\":[{\"id\":1,\"keep\":false,\"needs_more_context\":false},{\"id\":7,\"keep\":true,\"needs_more_context\":false},{\"id\":8,\"keep\":true,\"needs_more_context\":false},{\"id\":9,\"keep\":true,\"needs_more_context\":false}]}",
+      "usage": {
+        "completion_tokens": 61,
+        "prompt_tokens": 571,
+        "total_tokens": 632,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null
+        },
+        "prompt_tokens_details": null
+      },
+      "stage": "first",
+      "trial": 0,
+      "targets": 4,
+      "extra": 0,
+      "unresolved": []
+    }
+  ]
+}

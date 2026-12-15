@@ -1,0 +1,55 @@
+{
+  "plan": "63dd610abc400e735c08bc994acaa23b8915f3f9f8b45ac0268cf6e8cf3110f9",
+  "pid": "p15-1005",
+  "method": "adaptive",
+  "attempts": [
+    {
+      "model": "qwen4-35b-a3b",
+      "request": "5d079189355136ce9c467f3f168fe29b8c3da0695da4e3c3258dc6f938b57b2f",
+      "seconds": 3.031,
+      "finish": "stop",
+      "response": "{\"results\":[{\"id\":2,\"keep\":true,\"needs_more_context\":false},{\"id\":3,\"keep\":false,\"needs_more_context\":false},{\"id\":6,\"keep\":false,\"needs_more_context\":false},{\"id\":7,\"keep\":true,\"needs_more_context\":false},{\"id\":8,\"keep\":true,\"needs_more_context\":false},{\"id\":9,\"keep\":true,\"needs_more_context\":false},{\"id\":12,\"keep\":false,\"needs_more_context\":false},{\"id\":13,\"keep\":false,\"needs_more_context\":false},{\"id\":14,\"keep\":true,\"needs_more_context\":false},{\"id\":15,\"keep\":false,\"needs_more_context\":true},{\"id\":16,\"keep\":false,\"needs_more_context\":false},{\"id\":19,\"keep\":false,\"needs_more_context\":false},{\"id\":20,\"keep\":true,\"needs_more_context\":false}]}",
+      "usage": {
+        "completion_tokens": 194,
+        "prompt_tokens": 893,
+        "total_tokens": 1087,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null
+        },
+        "prompt_tokens_details": null
+      },
+      "stage": "first",
+      "trial": 0,
+      "targets": 13,
+      "extra": 0,
+      "unresolved": []
+    },
+    {
+      "model": "qwen4-35b-a3b",
+      "request": "257b5ee743e5ead96488ba6c05f838aab7e289b9507434b30a80e2396340e2a2",
+      "seconds": 0.78,
+      "finish": "stop",
+      "response": "{\"results\":[{\"id\":15,\"keep\":false}]}",
+      "usage": {
+        "completion_tokens": 14,
+        "prompt_tokens": 594,
+        "total_tokens": 608,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null
+        },
+        "prompt_tokens_details": null
+      },
+      "stage": "followup",
+      "trial": 0,
+      "targets": 1,
+      "extra": 0,
+      "unresolved": []
+    }
+  ]
+}

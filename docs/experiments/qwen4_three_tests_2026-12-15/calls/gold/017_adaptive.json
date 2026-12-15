@@ -1,0 +1,31 @@
+{
+  "plan": "63dd610abc400e735c08bc994acaa23b8915f3f9f8b45ac0268cf6e8cf3110f9",
+  "pid": "2407.04521",
+  "method": "adaptive",
+  "attempts": [
+    {
+      "model": "qwen4-35b-a3b",
+      "request": "46235edec9c3e222908f4ae1bb5d8f854f5e20805fec730fca725a81cf8c71f4",
+      "seconds": 2.627,
+      "finish": "stop",
+      "response": "{\"results\":[{\"id\":11,\"keep\":true,\"needs_more_context\":false},{\"id\":26,\"keep\":true,\"needs_more_context\":false},{\"id\":32,\"keep\":true,\"needs_more_context\":false},{\"id\":37,\"keep\":true,\"needs_more_context\":false},{\"id\":49,\"keep\":true,\"needs_more_context\":false},{\"id\":53,\"keep\":false,\"needs_more_context\":false},{\"id\":107,\"keep\":false,\"needs_more_context\":false},{\"id\":210,\"keep\":false,\"needs_more_context\":false},{\"id\":221,\"keep\":true,\"needs_more_context\":false},{\"id\":231,\"keep\":true,\"needs_more_context\":false},{\"id\":232,\"keep\":false,\"needs_more_context\":false},{\"id\":237,\"keep\":true,\"needs_more_context\":false},{\"id\":249,\"keep\":true,\"needs_more_context\":false},{\"id\":250,\"keep\":true,\"needs_more_context\":false},{\"id\":293,\"keep\":false,\"needs_more_context\":false},{\"id\":317,\"keep\":false,\"needs_more_context\":false},{\"id\":320,\"keep\":true,\"needs_more_context\":false},{\"id\":355,\"keep\":false,\"needs_more_context\":false},{\"id\":356,\"keep\":false,\"needs_more_context\":false},{\"id\":368,\"keep\":false,\"needs_more_context\":false}]}",
+      "usage": {
+        "completion_tokens": 319,
+        "prompt_tokens": 1298,
+        "total_tokens": 1617,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null
+        },
+        "prompt_tokens_details": null
+      },
+      "stage": "first",
+      "trial": 0,
+      "targets": 20,
+      "extra": 0,
+      "unresolved": []
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "plan": "63dd610abc400e735c08bc994acaa23b8915f3f9f8b45ac0268cf6e8cf3110f9",
+  "pid": "PMC4703201",
+  "method": "adaptive",
+  "attempts": [
+    {
+      "model": "qwen4-35b-a3b",
+      "request": "4b9ed78b7de21f6e9a0ade8b4f3651aff2b80ee79e24034ae8ae45a31abdb1f4",
+      "seconds": 1.853,
+      "finish": "stop",
+      "response": "{\"results\":[{\"id\":163,\"keep\":true,\"needs_more_context\":false},{\"id\":165,\"keep\":true,\"needs_more_context\":false},{\"id\":166,\"keep\":true,\"needs_more_context\":false},{\"id\":170,\"keep\":false,\"needs_more_context\":true},{\"id\":172,\"keep\":false,\"needs_more_context\":false},{\"id\":174,\"keep\":false,\"needs_more_context\":false},{\"id\":175,\"keep\":false,\"needs_more_context\":false},{\"id\":177,\"keep\":false,\"needs_more_context\":false},{\"id\":178,\"keep\":false,\"needs_more_context\":false},{\"id\":181,\"keep\":true,\"needs_more_context\":false},{\"id\":187,\"keep\":false,\"needs_more_context\":false}]}",
+      "usage": {
+        "completion_tokens": 181,
+        "prompt_tokens": 858,
+        "total_tokens": 1039,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null
+        },
+        "prompt_tokens_details": null
+      },
+      "stage": "first",
+      "trial": 0,
+      "targets": 11,
+      "extra": 0,
+      "unresolved": []
+    },
+    {
+      "model": "qwen4-35b-a3b",
+      "request": "5cfb0da7a87ca52218aff29bbfecd5dbc9eaafef8eb9c8e029da1853e3e2ee84",
+      "seconds": 0.592,
+      "finish": "stop",
+      "response": "{\"results\":[{\"id\":170,\"keep\":true}]}",
+      "usage": {
+        "completion_tokens": 15,
+        "prompt_tokens": 596,
+        "total_tokens": 611,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null
+        },
+        "prompt_tokens_details": null
+      },
+      "stage": "followup",
+      "trial": 0,
+      "targets": 1,
+      "extra": 0,
+      "unresolved": []
+    }
+  ]
+}

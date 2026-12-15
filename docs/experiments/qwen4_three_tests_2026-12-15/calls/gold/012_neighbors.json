@@ -1,0 +1,31 @@
+{
+  "plan": "63dd610abc400e735c08bc994acaa23b8915f3f9f8b45ac0268cf6e8cf3110f9",
+  "pid": "2310.01647",
+  "method": "neighbors",
+  "attempts": [
+    {
+      "model": "qwen4-35b-a3b",
+      "request": "f5079a2e59cc8504dbdac233318ccf923111821f5b6a512134ddbca944777565",
+      "seconds": 5.917,
+      "finish": "stop",
+      "response": "{\"results\":[{\"id\":1,\"keep\":true},{\"id\":4,\"keep\":true},{\"id\":14,\"keep\":true},{\"id\":17,\"keep\":true},{\"id\":23,\"keep\":true},{\"id\":24,\"keep\":true},{\"id\":26,\"keep\":true},{\"id\":27,\"keep\":true},{\"id\":52,\"keep\":false},{\"id\":53,\"keep\":false},{\"id\":54,\"keep\":false},{\"id\":55,\"keep\":false},{\"id\":56,\"keep\":false},{\"id\":58,\"keep\":false},{\"id\":59,\"keep\":false},{\"id\":60,\"keep\":false},{\"id\":61,\"keep\":true},{\"id\":73,\"keep\":true},{\"id\":75,\"keep\":false},{\"id\":77,\"keep\":false},{\"id\":78,\"keep\":true},{\"id\":79,\"keep\":false},{\"id\":80,\"keep\":true},{\"id\":81,\"keep\":false},{\"id\":82,\"keep\":false},{\"id\":88,\"keep\":false},{\"id\":89,\"keep\":true},{\"id\":127,\"keep\":true},{\"id\":154,\"keep\":false},{\"id\":155,\"keep\":false},{\"id\":157,\"keep\":false},{\"id\":158,\"keep\":false},{\"id\":160,\"keep\":false},{\"id\":164,\"keep\":false},{\"id\":165,\"keep\":false},{\"id\":166,\"keep\":true},{\"id\":167,\"keep\":true},{\"id\":168,\"keep\":true},{\"id\":179,\"keep\":false},{\"id\":183,\"keep\":true},{\"id\":198,\"keep\":false},{\"id\":205,\"keep\":true},{\"id\":206,\"keep\":false},{\"id\":210,\"keep\":true},{\"id\":212,\"keep\":true},{\"id\":213,\"keep\":true},{\"id\":214,\"keep\":true},{\"id\":215,\"keep\":true},{\"id\":216,\"keep\":true},{\"id\":217,\"keep\":true},{\"id\":218,\"keep\":true}]}",
+      "usage": {
+        "completion_tokens": 486,
+        "prompt_tokens": 5800,
+        "total_tokens": 6286,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null
+        },
+        "prompt_tokens_details": null
+      },
+      "stage": "baseline",
+      "trial": 0,
+      "targets": 51,
+      "extra": 0,
+      "unresolved": []
+    }
+  ]
+}

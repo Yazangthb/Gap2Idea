@@ -1,0 +1,31 @@
+{
+  "plan": "63dd610abc400e735c08bc994acaa23b8915f3f9f8b45ac0268cf6e8cf3110f9",
+  "pid": "2310.08891",
+  "method": "neighbors",
+  "attempts": [
+    {
+      "model": "qwen4-35b-a3b",
+      "request": "51104d1927a7d82aad1ff08215fb6b7e972a5576175ba8e3992f6f9fbfb82337",
+      "seconds": 8.469,
+      "finish": "stop",
+      "response": "{\"results\":[{\"id\":7,\"keep\":true},{\"id\":24,\"keep\":false},{\"id\":25,\"keep\":true},{\"id\":27,\"keep\":true},{\"id\":29,\"keep\":true},{\"id\":32,\"keep\":true},{\"id\":33,\"keep\":true},{\"id\":52,\"keep\":false},{\"id\":72,\"keep\":true},{\"id\":73,\"keep\":true},{\"id\":75,\"keep\":false},{\"id\":86,\"keep\":true},{\"id\":87,\"keep\":true},{\"id\":90,\"keep\":false},{\"id\":95,\"keep\":true},{\"id\":96,\"keep\":true},{\"id\":104,\"keep\":true},{\"id\":112,\"keep\":true},{\"id\":118,\"keep\":false},{\"id\":120,\"keep\":true},{\"id\":122,\"keep\":false},{\"id\":127,\"keep\":true},{\"id\":170,\"keep\":false},{\"id\":172,\"keep\":false},{\"id\":173,\"keep\":true},{\"id\":181,\"keep\":true},{\"id\":191,\"keep\":true},{\"id\":192,\"keep\":true},{\"id\":198,\"keep\":true},{\"id\":201,\"keep\":false},{\"id\":202,\"keep\":true},{\"id\":203,\"keep\":true},{\"id\":205,\"keep\":true},{\"id\":206,\"keep\":true},{\"id\":219,\"keep\":false},{\"id\":221,\"keep\":true},{\"id\":226,\"keep\":false},{\"id\":236,\"keep\":false},{\"id\":237,\"keep\":true},{\"id\":238,\"keep\":false},{\"id\":249,\"keep\":false},{\"id\":254,\"keep\":true},{\"id\":255,\"keep\":false},{\"id\":261,\"keep\":true},{\"id\":266,\"keep\":false},{\"id\":273,\"keep\":false},{\"id\":274,\"keep\":false},{\"id\":275,\"keep\":false},{\"id\":279,\"keep\":false},{\"id\":280,\"keep\":false},{\"id\":283,\"keep\":true},{\"id\":284,\"keep\":true},{\"id\":285,\"keep\":false},{\"id\":286,\"keep\":true},{\"id\":290,\"keep\":true},{\"id\":296,\"keep\":true},{\"id\":303,\"keep\":false},{\"id\":312,\"keep\":true},{\"id\":313,\"keep\":true},{\"id\":314,\"keep\":false},{\"id\":316,\"keep\":false}]}",
+      "usage": {
+        "completion_tokens": 598,
+        "prompt_tokens": 9309,
+        "total_tokens": 9907,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null
+        },
+        "prompt_tokens_details": null
+      },
+      "stage": "baseline",
+      "trial": 0,
+      "targets": 61,
+      "extra": 0,
+      "unresolved": []
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "plan": "63dd610abc400e735c08bc994acaa23b8915f3f9f8b45ac0268cf6e8cf3110f9",
+  "pid": "PMC5721882",
+  "method": "adaptive",
+  "attempts": [
+    {
+      "model": "qwen4-35b-a3b",
+      "request": "98ab950a650c45654bcb725e1d1e686b33d3912ff36a2ed0f10537517fad7f80",
+      "seconds": 1.969,
+      "finish": "stop",
+      "response": "{\"results\":[{\"id\":66,\"keep\":true,\"needs_more_context\":false},{\"id\":79,\"keep\":false,\"needs_more_context\":false},{\"id\":82,\"keep\":true,\"needs_more_context\":false},{\"id\":83,\"keep\":false,\"needs_more_context\":false},{\"id\":86,\"keep\":false,\"needs_more_context\":false},{\"id\":90,\"keep\":true,\"needs_more_context\":false},{\"id\":91,\"keep\":true,\"needs_more_context\":false},{\"id\":92,\"keep\":false,\"needs_more_context\":false},{\"id\":93,\"keep\":true,\"needs_more_context\":false},{\"id\":94,\"keep\":true,\"needs_more_context\":false},{\"id\":95,\"keep\":true,\"needs_more_context\":false},{\"id\":97,\"keep\":false,\"needs_more_context\":false},{\"id\":98,\"keep\":true,\"needs_more_context\":false},{\"id\":99,\"keep\":true,\"needs_more_context\":false},{\"id\":101,\"keep\":false,\"needs_more_context\":false},{\"id\":102,\"keep\":false,\"needs_more_context\":false}]}",
+      "usage": {
+        "completion_tokens": 247,
+        "prompt_tokens": 1023,
+        "total_tokens": 1270,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null
+        },
+        "prompt_tokens_details": null
+      },
+      "stage": "first",
+      "trial": 0,
+      "targets": 16,
+      "extra": 0,
+      "unresolved": []
+    }
+  ]
+}

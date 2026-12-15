@@ -1,0 +1,298 @@
+{
+  "gold": {
+    "papers": 34,
+    "sentences": 11741,
+    "direct": {
+      "tp": 553,
+      "fp": 172,
+      "positives": 664,
+      "precision": 0.7628,
+      "recall": 0.8328,
+      "f1": 0.7963,
+      "kept": 725,
+      "targets": 11741,
+      "flagged": 0,
+      "changed": 0,
+      "calls": 34,
+      "repairs": 0,
+      "extra": 0,
+      "input": 615200,
+      "output": 114418,
+      "total": 729618
+    },
+    "adaptive": {
+      "tp": 562,
+      "fp": 305,
+      "positives": 664,
+      "precision": 0.6482,
+      "recall": 0.8464,
+      "f1": 0.7342,
+      "kept": 867,
+      "targets": 1998,
+      "flagged": 19,
+      "changed": 5,
+      "calls": 46,
+      "repairs": 0,
+      "extra": 0,
+      "input": 104948,
+      "output": 32206,
+      "total": 137154,
+      "savings": 0.81202,
+      "paired": {
+        "f1_diff": -0.062,
+        "ci95": [
+          -0.107,
+          -0.025
+        ]
+      }
+    },
+    "neighbors": {
+      "tp": 554,
+      "fp": 269,
+      "positives": 664,
+      "precision": 0.6731,
+      "recall": 0.8343,
+      "f1": 0.7451,
+      "kept": 823,
+      "targets": 1998,
+      "flagged": 0,
+      "changed": 0,
+      "calls": 38,
+      "repairs": 4,
+      "extra": 0,
+      "input": 272894,
+      "output": 19616,
+      "total": 292510,
+      "savings": 0.59909,
+      "paired": {
+        "f1_diff": -0.051,
+        "ci95": [
+          -0.091,
+          -0.009
+        ]
+      }
+    }
+  },
+  "sal": {
+    "papers": 40,
+    "sentences": 7968,
+    "direct": {
+      "tp": 192,
+      "fp": 241,
+      "positives": 205,
+      "precision": 0.4434,
+      "recall": 0.9366,
+      "f1": 0.6019,
+      "kept": 433,
+      "targets": 7968,
+      "flagged": 0,
+      "changed": 0,
+      "calls": 40,
+      "repairs": 0,
+      "extra": 0,
+      "input": 347244,
+      "output": 75490,
+      "total": 422734
+    },
+    "adaptive": {
+      "tp": 183,
+      "fp": 199,
+      "positives": 205,
+      "precision": 0.4791,
+      "recall": 0.8927,
+      "f1": 0.6235,
+      "kept": 382,
+      "targets": 702,
+      "flagged": 31,
+      "changed": 15,
+      "calls": 63,
+      "repairs": 0,
+      "extra": 0,
+      "input": 61352,
+      "output": 11805,
+      "total": 73157,
+      "savings": 0.82694,
+      "paired": {
+        "f1_diff": 0.022,
+        "ci95": [
+          -0.021,
+          0.063
+        ]
+      }
+    },
+    "neighbors": {
+      "tp": 183,
+      "fp": 161,
+      "positives": 205,
+      "precision": 0.532,
+      "recall": 0.8927,
+      "f1": 0.6667,
+      "kept": 344,
+      "targets": 702,
+      "flagged": 0,
+      "changed": 0,
+      "calls": 41,
+      "repairs": 1,
+      "extra": 0,
+      "input": 91746,
+      "output": 7175,
+      "total": 98921,
+      "savings": 0.766,
+      "paired": {
+        "f1_diff": 0.065,
+        "ci95": [
+          0.028,
+          0.103
+        ]
+      }
+    }
+  },
+  "fws": {
+    "papers": 209,
+    "sentences": 1506,
+    "direct": {
+      "tp": 183,
+      "fp": 99,
+      "positives": 220,
+      "precision": 0.6489,
+      "recall": 0.8318,
+      "f1": 0.7291,
+      "kept": 282,
+      "targets": 1506,
+      "flagged": 0,
+      "changed": 0,
+      "calls": 209,
+      "repairs": 0,
+      "extra": 0,
+      "input": 124521,
+      "output": 13295,
+      "total": 137816
+    },
+    "adaptive": {
+      "tp": 178,
+      "fp": 94,
+      "positives": 220,
+      "precision": 0.6544,
+      "recall": 0.8091,
+      "f1": 0.7236,
+      "kept": 272,
+      "targets": 411,
+      "flagged": 22,
+      "changed": 5,
+      "calls": 161,
+      "repairs": 0,
+      "extra": 0,
+      "input": 87444,
+      "output": 6819,
+      "total": 94263,
+      "savings": 0.31602,
+      "paired": {
+        "f1_diff": -0.006,
+        "ci95": [
+          -0.033,
+          0.02
+        ]
+      }
+    },
+    "neighbors": {
+      "tp": 179,
+      "fp": 87,
+      "positives": 220,
+      "precision": 0.6729,
+      "recall": 0.8136,
+      "f1": 0.7366,
+      "kept": 266,
+      "targets": 411,
+      "flagged": 0,
+      "changed": 0,
+      "calls": 142,
+      "repairs": 0,
+      "extra": 0,
+      "input": 88443,
+      "output": 4077,
+      "total": 92520,
+      "savings": 0.32867,
+      "paired": {
+        "f1_diff": 0.008,
+        "ci95": [
+          -0.021,
+          0.037
+        ]
+      }
+    }
+  },
+  "arxiv": {
+    "papers": 28,
+    "sentences": 10388,
+    "direct": {
+      "tp": 439,
+      "fp": 160,
+      "positives": 527,
+      "precision": 0.7329,
+      "recall": 0.833,
+      "f1": 0.7798,
+      "kept": 599,
+      "targets": 10388,
+      "flagged": 0,
+      "changed": 0,
+      "calls": 28,
+      "repairs": 0,
+      "extra": 0,
+      "input": 553484,
+      "output": 101518,
+      "total": 655002
+    },
+    "adaptive": {
+      "tp": 448,
+      "fp": 288,
+      "positives": 527,
+      "precision": 0.6087,
+      "recall": 0.8501,
+      "f1": 0.7094,
+      "kept": 736,
+      "targets": 1670,
+      "flagged": 13,
+      "changed": 5,
+      "calls": 38,
+      "repairs": 0,
+      "extra": 0,
+      "input": 86878,
+      "output": 26966,
+      "total": 113844,
+      "savings": 0.82619,
+      "paired": {
+        "f1_diff": -0.07,
+        "ci95": [
+          -0.127,
+          -0.025
+        ]
+      }
+    },
+    "neighbors": {
+      "tp": 442,
+      "fp": 261,
+      "positives": 527,
+      "precision": 0.6287,
+      "recall": 0.8387,
+      "f1": 0.7187,
+      "kept": 703,
+      "targets": 1670,
+      "flagged": 0,
+      "changed": 0,
+      "calls": 31,
+      "repairs": 3,
+      "extra": 0,
+      "input": 234173,
+      "output": 16407,
+      "total": 250580,
+      "savings": 0.61744,
+      "paired": {
+        "f1_diff": -0.061,
+        "ci95": [
+          -0.107,
+          -0.012
+        ]
+      }
+    }
+  }
+}

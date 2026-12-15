@@ -1,0 +1,31 @@
+{
+  "plan": "63dd610abc400e735c08bc994acaa23b8915f3f9f8b45ac0268cf6e8cf3110f9",
+  "pid": "n09-2034",
+  "method": "neighbors",
+  "attempts": [
+    {
+      "model": "qwen4-35b-a3b",
+      "request": "84ba8a778a81c7d932b566eb47bb0417b10cb4bd0f54f6b2e7ff5d46d7775fa8",
+      "seconds": 0.671,
+      "finish": "stop",
+      "response": "{\"results\":[{\"id\":0,\"keep\":true},{\"id\":1,\"keep\":true},{\"id\":2,\"keep\":true}]}",
+      "usage": {
+        "completion_tokens": 29,
+        "prompt_tokens": 526,
+        "total_tokens": 555,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null
+        },
+        "prompt_tokens_details": null
+      },
+      "stage": "baseline",
+      "trial": 0,
+      "targets": 3,
+      "extra": 0,
+      "unresolved": []
+    }
+  ]
+}

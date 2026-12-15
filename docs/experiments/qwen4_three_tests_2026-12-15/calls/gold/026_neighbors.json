@@ -1,0 +1,58 @@
+{
+  "plan": "63dd610abc400e735c08bc994acaa23b8915f3f9f8b45ac0268cf6e8cf3110f9",
+  "pid": "2509.21923",
+  "method": "neighbors",
+  "attempts": [
+    {
+      "model": "qwen4-35b-a3b",
+      "request": "696b0eb6478923e7e954c67dd04e01ea643eb22529cff3100d7f01c2ab5be771",
+      "seconds": 2.558,
+      "finish": "stop",
+      "response": "{\"results\":[{\"id\":2,\"keep\":true},{\"id\":4,\"keep\":true},{\"id\":9,\"keep\":true},{\"id\":10,\"keep\":true},{\"id\":13,\"keep\":true},{\"id\":16,\"keep\":true},{\"id\":17,\"keep\":true},{\"id\":25,\"keep\":true},{\"id\":26,\"keep\":true},{\"id\":27,\"keep\":true},{\"id\":31,\"keep\":true},{\"id\":53,\"keep\":true},{\"id\":55,\"keep\":true},{\"id\":56,\"keep\":true},{\"id\":67,\"keep\":true},{\"id\":72,\"keep\":false},{\"id\":75,\"keep\":false},{\"id\":78,\"keep\":true},{\"id\":84,\"keep\":true},{\"id\":89,\"keep\":true},{\"id\":91,\"keep\":true},{\"id\":106,\"keep\":true},{\"id\":108,\"keep\":true},{\"id\":168,\"keep\":false},{\"id\":170,\"keep\":false},{\"id\":187,\"keep\":true},{\"id\":188,\"keep\":true},{\"id\":189,\"keep\":true},{\"id\":190,\"keep\":true},{\"id\":191,\"keep\":true},{\"id\":198,\"keep\":true},{\"id\":199,\"keep\":true},{\"id\":200,\"keep\":true},{\"id\":201,\"keep\":true},{\"id\":202,\"keep\":true}]}",
+      "usage": {
+        "completion_tokens": 331,
+        "prompt_tokens": 4505,
+        "total_tokens": 4836,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null
+        },
+        "prompt_tokens_details": null
+      },
+      "stage": "baseline",
+      "trial": 0,
+      "targets": 37,
+      "extra": 0,
+      "unresolved": [
+        77,
+        134
+      ]
+    },
+    {
+      "model": "qwen4-35b-a3b",
+      "request": "24f4ae153dca495fb860f8a09c9d597fe6013e3d915cd866997b0206a142a393",
+      "seconds": 0.515,
+      "finish": "stop",
+      "response": "{\"results\":[{\"id\":77,\"keep\":false},{\"id\":134,\"keep\":false}]}",
+      "usage": {
+        "completion_tokens": 24,
+        "prompt_tokens": 649,
+        "total_tokens": 673,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null
+        },
+        "prompt_tokens_details": null
+      },
+      "stage": "baseline",
+      "trial": 1,
+      "targets": 2,
+      "extra": 0,
+      "unresolved": []
+    }
+  ]
+}

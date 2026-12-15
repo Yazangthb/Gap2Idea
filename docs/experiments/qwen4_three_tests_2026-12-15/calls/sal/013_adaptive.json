@@ -1,0 +1,55 @@
+{
+  "plan": "63dd610abc400e735c08bc994acaa23b8915f3f9f8b45ac0268cf6e8cf3110f9",
+  "pid": "PMC3648471",
+  "method": "adaptive",
+  "attempts": [
+    {
+      "model": "qwen4-35b-a3b",
+      "request": "8f8909f912dc91898be2a9c061b9afa48fbf4670e608284ff8e4c0dbfc9baacf",
+      "seconds": 1.392,
+      "finish": "stop",
+      "response": "{\"results\":[{\"id\":175,\"keep\":true,\"needs_more_context\":false},{\"id\":176,\"keep\":false,\"needs_more_context\":false},{\"id\":177,\"keep\":false,\"needs_more_context\":false},{\"id\":186,\"keep\":false,\"needs_more_context\":false},{\"id\":188,\"keep\":false,\"needs_more_context\":true},{\"id\":189,\"keep\":true,\"needs_more_context\":false},{\"id\":191,\"keep\":true,\"needs_more_context\":false},{\"id\":192,\"keep\":false,\"needs_more_context\":false},{\"id\":193,\"keep\":false,\"needs_more_context\":false}]}",
+      "usage": {
+        "completion_tokens": 149,
+        "prompt_tokens": 880,
+        "total_tokens": 1029,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null
+        },
+        "prompt_tokens_details": null
+      },
+      "stage": "first",
+      "trial": 0,
+      "targets": 9,
+      "extra": 0,
+      "unresolved": []
+    },
+    {
+      "model": "qwen4-35b-a3b",
+      "request": "a2fda516ef46388e7679e4e4a3268d0099054fafc1538078742ed15f34f14e30",
+      "seconds": 0.466,
+      "finish": "stop",
+      "response": "{\"results\":[{\"id\":188,\"keep\":true}]}",
+      "usage": {
+        "completion_tokens": 15,
+        "prompt_tokens": 771,
+        "total_tokens": 786,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null
+        },
+        "prompt_tokens_details": null
+      },
+      "stage": "followup",
+      "trial": 0,
+      "targets": 1,
+      "extra": 0,
+      "unresolved": []
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "plan": "63dd610abc400e735c08bc994acaa23b8915f3f9f8b45ac0268cf6e8cf3110f9",
+  "pid": "2410.16340",
+  "method": "neighbors",
+  "attempts": [
+    {
+      "model": "qwen4-35b-a3b",
+      "request": "e9084ef9a2018c3365b9ad4f21173d6e562552db2b3d0daed5d412dab0d212dd",
+      "seconds": 4.206,
+      "finish": "stop",
+      "response": "{\"results\":[{\"id\":1,\"keep\":true},{\"id\":3,\"keep\":true},{\"id\":8,\"keep\":true},{\"id\":19,\"keep\":true},{\"id\":29,\"keep\":true},{\"id\":33,\"keep\":true},{\"id\":39,\"keep\":true},{\"id\":40,\"keep\":true},{\"id\":41,\"keep\":true},{\"id\":42,\"keep\":true},{\"id\":45,\"keep\":true},{\"id\":46,\"keep\":true},{\"id\":47,\"keep\":true},{\"id\":49,\"keep\":true},{\"id\":51,\"keep\":true},{\"id\":52,\"keep\":true},{\"id\":53,\"keep\":true},{\"id\":54,\"keep\":true},{\"id\":55,\"keep\":true},{\"id\":56,\"keep\":true},{\"id\":57,\"keep\":true},{\"id\":65,\"keep\":false},{\"id\":69,\"keep\":true},{\"id\":70,\"keep\":true},{\"id\":71,\"keep\":true},{\"id\":98,\"keep\":false},{\"id\":128,\"keep\":false},{\"id\":138,\"keep\":false},{\"id\":149,\"keep\":false},{\"id\":172,\"keep\":false},{\"id\":189,\"keep\":false},{\"id\":190,\"keep\":false},{\"id\":191,\"keep\":false},{\"id\":194,\"keep\":false},{\"id\":195,\"keep\":false},{\"id\":196,\"keep\":true},{\"id\":200,\"keep\":false},{\"id\":236,\"keep\":false},{\"id\":237,\"keep\":false},{\"id\":238,\"keep\":false},{\"id\":239,\"keep\":false},{\"id\":439,\"keep\":false},{\"id\":515,\"keep\":false},{\"id\":575,\"keep\":true},{\"id\":576,\"keep\":true},{\"id\":577,\"keep\":true},{\"id\":578,\"keep\":true}]}",
+      "usage": {
+        "completion_tokens": 446,
+        "prompt_tokens": 6354,
+        "total_tokens": 6800,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null
+        },
+        "prompt_tokens_details": null
+      },
+      "stage": "baseline",
+      "trial": 0,
+      "targets": 47,
+      "extra": 0,
+      "unresolved": []
+    }
+  ]
+}

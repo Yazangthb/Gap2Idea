@@ -1,0 +1,31 @@
+{
+  "plan": "63dd610abc400e735c08bc994acaa23b8915f3f9f8b45ac0268cf6e8cf3110f9",
+  "pid": "2412.13630",
+  "method": "neighbors",
+  "attempts": [
+    {
+      "model": "qwen4-35b-a3b",
+      "request": "d4a52174e9e9ef29fc824a6bc335de4dcb98eb36bfca0c62807ff458c91ba220",
+      "seconds": 9.129,
+      "finish": "stop",
+      "response": "{\"results\":[{\"id\":1,\"keep\":true},{\"id\":9,\"keep\":true},{\"id\":10,\"keep\":true},{\"id\":11,\"keep\":true},{\"id\":13,\"keep\":false},{\"id\":15,\"keep\":true},{\"id\":19,\"keep\":true},{\"id\":21,\"keep\":true},{\"id\":22,\"keep\":true},{\"id\":26,\"keep\":false},{\"id\":28,\"keep\":false},{\"id\":33,\"keep\":true},{\"id\":34,\"keep\":true},{\"id\":43,\"keep\":false},{\"id\":55,\"keep\":true},{\"id\":58,\"keep\":true},{\"id\":62,\"keep\":true},{\"id\":64,\"keep\":false},{\"id\":65,\"keep\":false},{\"id\":66,\"keep\":false},{\"id\":67,\"keep\":false},{\"id\":68,\"keep\":false},{\"id\":84,\"keep\":false},{\"id\":85,\"keep\":true},{\"id\":88,\"keep\":false},{\"id\":96,\"keep\":false},{\"id\":97,\"keep\":false},{\"id\":117,\"keep\":true},{\"id\":121,\"keep\":false},{\"id\":126,\"keep\":true},{\"id\":129,\"keep\":true},{\"id\":157,\"keep\":false},{\"id\":162,\"keep\":false},{\"id\":163,\"keep\":false},{\"id\":165,\"keep\":false},{\"id\":166,\"keep\":false},{\"id\":167,\"keep\":false},{\"id\":168,\"keep\":false},{\"id\":170,\"keep\":false},{\"id\":172,\"keep\":false},{\"id\":174,\"keep\":false},{\"id\":175,\"keep\":false},{\"id\":179,\"keep\":true},{\"id\":181,\"keep\":true},{\"id\":182,\"keep\":false},{\"id\":184,\"keep\":false},{\"id\":185,\"keep\":false},{\"id\":186,\"keep\":true},{\"id\":187,\"keep\":true},{\"id\":193,\"keep\":true},{\"id\":196,\"keep\":false},{\"id\":197,\"keep\":false},{\"id\":202,\"keep\":false},{\"id\":208,\"keep\":true},{\"id\":210,\"keep\":true},{\"id\":217,\"keep\":true},{\"id\":218,\"keep\":true},{\"id\":219,\"keep\":false},{\"id\":220,\"keep\":true},{\"id\":417,\"keep\":false},{\"id\":421,\"keep\":false},{\"id\":449,\"keep\":false},{\"id\":456,\"keep\":false},{\"id\":457,\"keep\":true},{\"id\":459,\"keep\":true},{\"id\":462,\"keep\":true},{\"id\":463,\"keep\":false},{\"id\":466,\"keep\":false},{\"id\":475,\"keep\":false},{\"id\":476,\"keep\":true},{\"id\":490,\"keep\":false},{\"id\":491,\"keep\":false},{\"id\":496,\"keep\":true},{\"id\":515,\"keep\":false},{\"id\":521,\"keep\":false},{\"id\":522,\"keep\":false},{\"id\":523,\"keep\":true},{\"id\":524,\"keep\":false},{\"id\":526,\"keep\":true},{\"id\":535,\"keep\":true},{\"id\":549,\"keep\":true},{\"id\":551,\"keep\":false},{\"id\":552,\"keep\":true},{\"id\":554,\"keep\":true},{\"id\":557,\"keep\":true},{\"id\":561,\"keep\":true},{\"id\":562,\"keep\":true},{\"id\":563,\"keep\":false},{\"id\":568,\"keep\":false},{\"id\":569,\"keep\":false},{\"id\":571,\"keep\":true},{\"id\":576,\"keep\":false},{\"id\":578,\"keep\":false},{\"id\":582,\"keep\":true},{\"id\":585,\"keep\":false},{\"id\":586,\"keep\":true},{\"id\":588,\"keep\":true},{\"id\":589,\"keep\":false},{\"id\":590,\"keep\":false},{\"id\":593,\"keep\":false},{\"id\":595,\"keep\":true},{\"id\":597,\"keep\":false},{\"id\":608,\"keep\":false},{\"id\":615,\"keep\":false},{\"id\":618,\"keep\":false},{\"id\":620,\"keep\":false},{\"id\":623,\"keep\":false},{\"id\":625,\"keep\":false},{\"id\":626,\"keep\":true},{\"id\":628,\"keep\":true},{\"id\":630,\"keep\":true},{\"id\":632,\"keep\":false},{\"id\":633,\"keep\":false},{\"id\":642,\"keep\":true},{\"id\":644,\"keep\":true},{\"id\":647,\"keep\":true},{\"id\":654,\"keep\":false},{\"id\":656,\"keep\":false},{\"id\":660,\"keep\":true},{\"id\":662,\"keep\":true},{\"id\":671,\"keep\":false}]}",
+      "usage": {
+        "completion_tokens": 1186,
+        "prompt_tokens": 15144,
+        "total_tokens": 16330,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null
+        },
+        "prompt_tokens_details": null
+      },
+      "stage": "baseline",
+      "trial": 0,
+      "targets": 121,
+      "extra": 0,
+      "unresolved": []
+    }
+  ]
+}

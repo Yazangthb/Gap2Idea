@@ -1,0 +1,55 @@
+{
+  "plan": "63dd610abc400e735c08bc994acaa23b8915f3f9f8b45ac0268cf6e8cf3110f9",
+  "pid": "PMC2924475",
+  "method": "adaptive",
+  "attempts": [
+    {
+      "model": "qwen4-35b-a3b",
+      "request": "dfa17c5e45e4223f164ed78d80eca4020d48f0c86d30b2e9624a4f42a8ac1540",
+      "seconds": 2.947,
+      "finish": "stop",
+      "response": "{\"results\":[{\"id\":172,\"keep\":false,\"needs_more_context\":false},{\"id\":175,\"keep\":false,\"needs_more_context\":false},{\"id\":177,\"keep\":false,\"needs_more_context\":false},{\"id\":179,\"keep\":false,\"needs_more_context\":false},{\"id\":180,\"keep\":true,\"needs_more_context\":false},{\"id\":181,\"keep\":true,\"needs_more_context\":false},{\"id\":183,\"keep\":true,\"needs_more_context\":false},{\"id\":185,\"keep\":true,\"needs_more_context\":false},{\"id\":187,\"keep\":true,\"needs_more_context\":false},{\"id\":189,\"keep\":true,\"needs_more_context\":false},{\"id\":190,\"keep\":true,\"needs_more_context\":false},{\"id\":191,\"keep\":true,\"needs_more_context\":true},{\"id\":192,\"keep\":true,\"needs_more_context\":true},{\"id\":194,\"keep\":true,\"needs_more_context\":false},{\"id\":195,\"keep\":true,\"needs_more_context\":false},{\"id\":198,\"keep\":false,\"needs_more_context\":false},{\"id\":200,\"keep\":false,\"needs_more_context\":false},{\"id\":201,\"keep\":false,\"needs_more_context\":false}]}",
+      "usage": {
+        "completion_tokens": 293,
+        "prompt_tokens": 1246,
+        "total_tokens": 1539,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null
+        },
+        "prompt_tokens_details": null
+      },
+      "stage": "first",
+      "trial": 0,
+      "targets": 18,
+      "extra": 0,
+      "unresolved": []
+    },
+    {
+      "model": "qwen4-35b-a3b",
+      "request": "0faf466c71b00cdad76c06aa3134883b2231bde288f0fc2d01a677e917fdeb1c",
+      "seconds": 0.732,
+      "finish": "stop",
+      "response": "{\"results\":[{\"id\":191,\"keep\":true},{\"id\":192,\"keep\":true}]}",
+      "usage": {
+        "completion_tokens": 25,
+        "prompt_tokens": 894,
+        "total_tokens": 919,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null
+        },
+        "prompt_tokens_details": null
+      },
+      "stage": "followup",
+      "trial": 0,
+      "targets": 2,
+      "extra": 0,
+      "unresolved": []
+    }
+  ]
+}
