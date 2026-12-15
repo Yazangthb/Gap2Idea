@@ -1,0 +1,31 @@
+{
+  "plan": "e6855e63963555305a06b9b159f171d3578919996f3bfa19a360d7abbd855fec",
+  "pid": "PMC2924475",
+  "method": "adaptive",
+  "attempts": [
+    {
+      "model": "qwen4-35b-a3b",
+      "request": "cfe3dbbf1844a16a88ebc414d963edf413cbe4aaeb7647bae42ade6a8a390159",
+      "seconds": 7.027,
+      "finish": "stop",
+      "response": "{\"results\":[{\"id\":9,\"keep\":false,\"needs_more_context\":false},{\"id\":14,\"keep\":true,\"needs_more_context\":false},{\"id\":16,\"keep\":true,\"needs_more_context\":false},{\"id\":19,\"keep\":false,\"needs_more_context\":false},{\"id\":21,\"keep\":true,\"needs_more_context\":false},{\"id\":22,\"keep\":false,\"needs_more_context\":false},{\"id\":23,\"keep\":false,\"needs_more_context\":false},{\"id\":24,\"keep\":true,\"needs_more_context\":false},{\"id\":25,\"keep\":true,\"needs_more_context\":false},{\"id\":27,\"keep\":false,\"needs_more_context\":false},{\"id\":28,\"keep\":false,\"needs_more_context\":false},{\"id\":38,\"keep\":false,\"needs_more_context\":false},{\"id\":51,\"keep\":true,\"needs_more_context\":false},{\"id\":68,\"keep\":false,\"needs_more_context\":false},{\"id\":69,\"keep\":true,\"needs_more_context\":false},{\"id\":70,\"keep\":false,\"needs_more_context\":false},{\"id\":71,\"keep\":false,\"needs_more_context\":false},{\"id\":72,\"keep\":false,\"needs_more_context\":false},{\"id\":73,\"keep\":false,\"needs_more_context\":false},{\"id\":78,\"keep\":false,\"needs_more_context\":false},{\"id\":81,\"keep\":false,\"needs_more_context\":false},{\"id\":83,\"keep\":false,\"needs_more_context\":false},{\"id\":85,\"keep\":false,\"needs_more_context\":false},{\"id\":103,\"keep\":false,\"needs_more_context\":false},{\"id\":120,\"keep\":false,\"needs_more_context\":false},{\"id\":125,\"keep\":false,\"needs_more_context\":false},{\"id\":126,\"keep\":false,\"needs_more_context\":false},{\"id\":131,\"keep\":false,\"needs_more_context\":false},{\"id\":133,\"keep\":false,\"needs_more_context\":false},{\"id\":141,\"keep\":false,\"needs_more_context\":false},{\"id\":142,\"keep\":false,\"needs_more_context\":false},{\"id\":147,\"keep\":false,\"needs_more_context\":false},{\"id\":149,\"keep\":false,\"needs_more_context\":false},{\"id\":152,\"keep\":false,\"needs_more_context\":false},{\"id\":154,\"keep\":false,\"needs_more_context\":false},{\"id\":155,\"keep\":false,\"needs_more_context\":false},{\"id\":165,\"keep\":false,\"needs_more_context\":false},{\"id\":166,\"keep\":false,\"needs_more_context\":false},{\"id\":167,\"keep\":false,\"needs_more_context\":false},{\"id\":172,\"keep\":false,\"needs_more_context\":false},{\"id\":175,\"keep\":false,\"needs_more_context\":false},{\"id\":177,\"keep\":false,\"needs_more_context\":false},{\"id\":181,\"keep\":true,\"needs_more_context\":false},{\"id\":183,\"keep\":true,\"needs_more_context\":false},{\"id\":184,\"keep\":false,\"needs_more_context\":false},{\"id\":185,\"keep\":false,\"needs_more_context\":false},{\"id\":186,\"keep\":false,\"needs_more_context\":false},{\"id\":187,\"keep\":true,\"needs_more_context\":false},{\"id\":189,\"keep\":true,\"needs_more_context\":false},{\"id\":190,\"keep\":true,\"needs_more_context\":false},{\"id\":191,\"keep\":true,\"needs_more_context\":false},{\"id\":192,\"keep\":true,\"needs_more_context\":false},{\"id\":193,\"keep\":true,\"needs_more_context\":false},{\"id\":194,\"keep\":true,\"needs_more_context\":false},{\"id\":195,\"keep\":true,\"needs_more_context\":false},{\"id\":197,\"keep\":false,\"needs_more_context\":false},{\"id\":198,\"keep\":false,\"needs_more_context\":false},{\"id\":199,\"keep\":false,\"needs_more_context\":false},{\"id\":200,\"keep\":false,\"needs_more_context\":false},{\"id\":201,\"keep\":true,\"needs_more_context\":false}]}",
+      "usage": {
+        "completion_tokens": 941,
+        "prompt_tokens": 3651,
+        "total_tokens": 4592,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null
+        },
+        "prompt_tokens_details": null
+      },
+      "stage": "first",
+      "trial": 0,
+      "targets": 60,
+      "extra": 0,
+      "unresolved": []
+    }
+  ]
+}

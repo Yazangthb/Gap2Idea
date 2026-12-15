@@ -1,0 +1,80 @@
+paper,sentence_index,manual_description,adaptive_kept,targeted_repair_any_method
+2004.12164,238,Background or property of existing data or methods,1,0
+2006.04492,62,Reported finding or comparison,1,0
+2006.04492,110,Reported finding or comparison,0,0
+2006.04492,133,Reported finding or comparison,0,0
+2006.04492,233,Reported finding or comparison,0,0
+2006.04492,239,Reported finding or comparison,0,0
+2006.04492,242,Proposed explanation or conjecture,1,0
+2006.04492,251,Reported finding or comparison,0,0
+2006.04492,252,Reported finding or comparison,0,0
+2006.04492,254,Reported finding or comparison,1,0
+2006.04492,257,Reported finding or comparison,0,0
+2006.04492,263,Reported finding or comparison,1,0
+2006.04492,266,Proposed explanation or conjecture,1,0
+2007.00128,479,Background or property of existing data or methods,0,0
+2007.00128,514,"Study setup, assumption or qualification",1,0
+2102.03018,16,Background or property of existing data or methods,1,0
+2102.03018,19,Background or property of existing data or methods,1,0
+2102.03018,20,Motivating question or transition,1,0
+2102.03018,29,Motivating question or transition,1,0
+2207.01725,39,"Forecast, application or proposed direction",0,0
+2207.09511,646,"Study setup, assumption or qualification",1,0
+2210.01489,30,Background or property of existing data or methods,1,0
+2210.01489,31,Background or property of existing data or methods,0,0
+2210.01489,170,Background or property of existing data or methods,1,0
+2210.01489,193,Background or property of existing data or methods,1,0
+2210.01489,206,"Study setup, assumption or qualification",0,0
+2301.03441,184,Reported finding or comparison,1,0
+2301.03441,195,Reported finding or comparison,1,0
+2305.14926,75,"Study setup, assumption or qualification",1,1
+2305.14926,149,Motivating question or transition,1,0
+2305.14926,432,"Study setup, assumption or qualification",0,0
+2305.14926,458,"Study setup, assumption or qualification",0,0
+2305.14926,459,"Study setup, assumption or qualification",0,0
+2305.14926,531,"Study setup, assumption or qualification",0,0
+2402.07717,83,Motivating question or transition,1,0
+2402.07717,442,Motivating question or transition,1,0
+2402.07717,515,"Study setup, assumption or qualification",1,0
+2405.02631,71,Background or property of existing data or methods,1,0
+2405.02631,289,Background or property of existing data or methods,1,0
+2405.02631,290,Background or property of existing data or methods,1,0
+2405.02631,535,"Forecast, application or proposed direction",0,0
+2405.02631,618,"Forecast, application or proposed direction",0,0
+2405.02631,619,"Forecast, application or proposed direction",0,0
+2408.08459,8,"Forecast, application or proposed direction",1,0
+2408.08459,61,Background or property of existing data or methods,1,0
+2408.08459,71,Background or property of existing data or methods,0,0
+2409.07415,179,Background or property of existing data or methods,1,0
+2409.07415,206,Proposed explanation or conjecture,0,0
+2409.07415,247,Background or property of existing data or methods,0,0
+2409.07415,273,Proposed explanation or conjecture,0,0
+2409.07415,315,Background or property of existing data or methods,0,0
+2409.07415,334,Proposed explanation or conjecture,0,0
+2409.07415,364,Reported finding or comparison,1,0
+2409.07415,375,Proposed explanation or conjecture,0,0
+2409.07415,429,Background or property of existing data or methods,0,0
+2411.17182,110,"Study setup, assumption or qualification",1,0
+2507.19233,28,Background or property of existing data or methods,1,0
+2507.19233,29,Motivating question or transition,1,0
+2510.05092,45,"Study setup, assumption or qualification",0,0
+2510.05092,148,Motivating question or transition,0,0
+2510.05092,163,Proposed explanation or conjecture,1,0
+2510.05092,164,Proposed explanation or conjecture,1,0
+2510.05092,166,Proposed explanation or conjecture,1,0
+2510.05092,189,Proposed explanation or conjecture,1,0
+2511.18843,30,Background or property of existing data or methods,1,0
+2511.18843,39,Background or property of existing data or methods,1,0
+2511.18843,200,Background or property of existing data or methods,1,0
+PMC2924475,183,"Study setup, assumption or qualification",1,0
+PMC2924475,192,Proposed explanation or conjecture,1,0
+PMC2924475,194,"Study setup, assumption or qualification",1,0
+PMC3551748,21,Background or property of existing data or methods,1,0
+PMC3551748,123,Background or property of existing data or methods,1,0
+PMC4797126,95,Reported finding or comparison,0,0
+PMC4797126,151,Proposed explanation or conjecture,1,0
+PMC4797126,152,Proposed explanation or conjecture,1,0
+PMC5381088,87,Reported finding or comparison,0,0
+PMC5704386,180,"Study setup, assumption or qualification",0,0
+PMC5704386,181,Proposed explanation or conjecture,1,0
+PMC5721882,96,Proposed explanation or conjecture,1,0
