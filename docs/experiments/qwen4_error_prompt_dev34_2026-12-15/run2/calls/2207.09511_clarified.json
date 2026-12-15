@@ -1,0 +1,28 @@
+{
+  "pid": "2207.09511",
+  "arm": "clarified",
+  "plan": "a6fb8a8e1efd6129c1714336bb0f7fa6cc24d68bdeab8f1bef41cbe0bb2fd1b5",
+  "attempts": [
+    {
+      "model": "qwen4-35b-a3b",
+      "request": "1c9600b2874175d56e5fabc2c43e493f9fdbcad0ee2e5fd1a5805cd43fc0a8ed",
+      "seconds": 7.412,
+      "finish": "stop",
+      "response": "{\"results\":[\n{\"id\":15,\"keep\":false},\n{\"id\":16,\"keep\":false},\n{\"id\":22,\"keep\":true},\n{\"id\":23,\"keep\":true},\n{\"id\":24,\"keep\":false},\n{\"id\":44,\"keep\":false},\n{\"id\":91,\"keep\":false},\n{\"id\":105,\"keep\":false},\n{\"id\":115,\"keep\":false},\n{\"id\":116,\"keep\":false},\n{\"id\":131,\"keep\":false},\n{\"id\":132,\"keep\":false},\n{\"id\":141,\"keep\":false},\n{\"id\":142,\"keep\":false},\n{\"id\":152,\"keep\":false},\n{\"id\":158,\"keep\":false},\n{\"id\":159,\"keep\":false},\n{\"id\":161,\"keep\":true},\n{\"id\":162,\"keep\":true},\n{\"id\":163,\"keep\":true},\n{\"id\":169,\"keep\":false},\n{\"id\":172,\"keep\":false},\n{\"id\":197,\"keep\":false},\n{\"id\":205,\"keep\":false},\n{\"id\":206,\"keep\":false},\n{\"id\":207,\"keep\":false},\n{\"id\":214,\"keep\":false},\n{\"id\":218,\"keep\":false},\n{\"id\":220,\"keep\":true},\n{\"id\":221,\"keep\":true},\n{\"id\":229,\"keep\":false},\n{\"id\":231,\"keep\":false},\n{\"id\":233,\"keep\":false},\n{\"id\":243,\"keep\":false},\n{\"id\":247,\"keep\":true},\n{\"id\":249,\"keep\":true},\n{\"id\":250,\"keep\":true},\n{\"id\":255,\"keep\":false},\n{\"id\":256,\"keep\":false},\n{\"id\":270,\"keep\":false},\n{\"id\":271,\"keep\":false},\n{\"id\":297,\"keep\":false},\n{\"id\":330,\"keep\":false},\n{\"id\":340,\"keep\":false},\n{\"id\":375,\"keep\":false},\n{\"id\":398,\"keep\":false},\n{\"id\":400,\"keep\":true},\n{\"id\":401,\"keep\":false},\n{\"id\":519,\"keep\":false},\n{\"id\":548,\"keep\":false},\n{\"id\":628,\"keep\":false},\n{\"id\":646,\"keep\":true},\n{\"id\":647,\"keep\":false},\n{\"id\":650,\"keep\":true},\n{\"id\":651,\"keep\":false},\n{\"id\":679,\"keep\":false},\n{\"id\":680,\"keep\":false},\n{\"id\":681,\"keep\":false},\n{\"id\":689,\"keep\":false},\n{\"id\":691,\"keep\":false},\n{\"id\":693,\"keep\":true},\n{\"id\":696,\"keep\":false},\n{\"id\":712,\"keep\":false},\n{\"id\":716,\"keep\":false},\n{\"id\":742,\"keep\":false},\n{\"id\":780,\"keep\":true},\n{\"id\":812,\"keep\":false},\n{\"id\":814,\"keep\":true},\n{\"id\":815,\"keep\":true},\n{\"id\":816,\"keep\":true},\n{\"id\":817,\"keep\":true},\n{\"id\":820,\"keep\":true},\n{\"id\":821,\"keep\":false},\n{\"id\":822,\"keep\":false},\n{\"id\":824,\"keep\":false},\n{\"id\":827,\"keep\":false},\n{\"id\":829,\"keep\":true},\n{\"id\":830,\"keep\":true},\n{\"id\":831,\"keep\":true},\n{\"id\":832,\"keep\":true},\n{\"id\":833,\"keep\":true}\n]}",
+      "usage": {
+        "completion_tokens": 971,
+        "prompt_tokens": 9642,
+        "total_tokens": 10613,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null
+        },
+        "prompt_tokens_details": null
+      },
+      "extra": 0,
+      "unresolved": []
+    }
+  ]
+}

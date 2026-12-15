@@ -1,0 +1,21 @@
+{
+  "model": "qwen4-35b-a3b",
+  "request": "eb66cd0712ba12594ae153d432b1f81d23bed10f4720a9ff67665c6761534cb9",
+  "seconds": 0.407,
+  "finish": "stop",
+  "response": "{\"results\":[{\"id\":2,\"keep\":true}]}",
+  "usage": {
+    "completion_tokens": 13,
+    "prompt_tokens": 591,
+    "total_tokens": 604,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": null
+  },
+  "extra": 0,
+  "unresolved": []
+}

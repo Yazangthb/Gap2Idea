@@ -1,0 +1,28 @@
+{
+  "pid": "PMC5721882",
+  "arm": "evidence",
+  "plan": "a6fb8a8e1efd6129c1714336bb0f7fa6cc24d68bdeab8f1bef41cbe0bb2fd1b5",
+  "attempts": [
+    {
+      "model": "qwen4-35b-a3b",
+      "request": "a9ac71d8f3e72807eb0e1f398b4667d95f978ac43dfb922e220aa72592ab28c4",
+      "seconds": 1.77,
+      "finish": "stop",
+      "response": "{\"results\":[{\"id\":1,\"keep\":true},{\"id\":13,\"keep\":false},{\"id\":14,\"keep\":false},{\"id\":18,\"keep\":false},{\"id\":20,\"keep\":true},{\"id\":63,\"keep\":false},{\"id\":66,\"keep\":true},{\"id\":70,\"keep\":false},{\"id\":79,\"keep\":true},{\"id\":81,\"keep\":false},{\"id\":82,\"keep\":false},{\"id\":83,\"keep\":true},{\"id\":84,\"keep\":false},{\"id\":85,\"keep\":false},{\"id\":86,\"keep\":true},{\"id\":87,\"keep\":false},{\"id\":88,\"keep\":false},{\"id\":89,\"keep\":true},{\"id\":90,\"keep\":true},{\"id\":91,\"keep\":true},{\"id\":92,\"keep\":true},{\"id\":93,\"keep\":true},{\"id\":94,\"keep\":true},{\"id\":95,\"keep\":true},{\"id\":96,\"keep\":false},{\"id\":97,\"keep\":true},{\"id\":98,\"keep\":true},{\"id\":99,\"keep\":true},{\"id\":101,\"keep\":false},{\"id\":102,\"keep\":false},{\"id\":103,\"keep\":false}]}",
+      "usage": {
+        "completion_tokens": 286,
+        "prompt_tokens": 4112,
+        "total_tokens": 4398,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null
+        },
+        "prompt_tokens_details": null
+      },
+      "extra": 0,
+      "unresolved": []
+    }
+  ]
+}

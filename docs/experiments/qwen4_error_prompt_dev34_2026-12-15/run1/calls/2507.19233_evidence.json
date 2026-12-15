@@ -1,0 +1,28 @@
+{
+  "pid": "2507.19233",
+  "arm": "evidence",
+  "plan": "a6fb8a8e1efd6129c1714336bb0f7fa6cc24d68bdeab8f1bef41cbe0bb2fd1b5",
+  "attempts": [
+    {
+      "model": "qwen4-35b-a3b",
+      "request": "a833b34056228faa3affcd38f5759d2f8b99df446f046cdfa7ede9f8587990eb",
+      "seconds": 7.086,
+      "finish": "stop",
+      "response": "{\"results\":[{\"id\":2,\"keep\":false},{\"id\":21,\"keep\":false},{\"id\":22,\"keep\":false},{\"id\":28,\"keep\":false},{\"id\":29,\"keep\":false},{\"id\":30,\"keep\":false},{\"id\":31,\"keep\":false},{\"id\":32,\"keep\":false},{\"id\":33,\"keep\":false},{\"id\":34,\"keep\":false},{\"id\":35,\"keep\":false},{\"id\":36,\"keep\":false},{\"id\":37,\"keep\":false},{\"id\":38,\"keep\":false},{\"id\":39,\"keep\":false},{\"id\":41,\"keep\":true},{\"id\":43,\"keep\":true},{\"id\":45,\"keep\":true},{\"id\":46,\"keep\":false},{\"id\":50,\"keep\":true},{\"id\":55,\"keep\":true},{\"id\":56,\"keep\":true},{\"id\":58,\"keep\":true},{\"id\":59,\"keep\":true},{\"id\":60,\"keep\":true},{\"id\":62,\"keep\":true},{\"id\":74,\"keep\":true},{\"id\":105,\"keep\":false},{\"id\":106,\"keep\":false},{\"id\":107,\"keep\":false},{\"id\":112,\"keep\":false},{\"id\":113,\"keep\":false},{\"id\":187,\"keep\":true},{\"id\":190,\"keep\":true},{\"id\":191,\"keep\":true},{\"id\":192,\"keep\":false},{\"id\":193,\"keep\":false},{\"id\":198,\"keep\":false},{\"id\":204,\"keep\":false},{\"id\":205,\"keep\":false},{\"id\":209,\"keep\":false},{\"id\":210,\"keep\":false},{\"id\":213,\"keep\":false},{\"id\":225,\"keep\":true},{\"id\":227,\"keep\":false},{\"id\":234,\"keep\":false},{\"id\":235,\"keep\":false},{\"id\":237,\"keep\":false},{\"id\":247,\"keep\":true},{\"id\":248,\"keep\":true},{\"id\":251,\"keep\":false},{\"id\":252,\"keep\":false},{\"id\":253,\"keep\":false},{\"id\":254,\"keep\":false},{\"id\":258,\"keep\":false},{\"id\":260,\"keep\":false},{\"id\":282,\"keep\":false},{\"id\":283,\"keep\":false},{\"id\":287,\"keep\":false},{\"id\":290,\"keep\":true},{\"id\":291,\"keep\":true},{\"id\":292,\"keep\":true}]}",
+      "usage": {
+        "completion_tokens": 597,
+        "prompt_tokens": 7583,
+        "total_tokens": 8180,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null
+        },
+        "prompt_tokens_details": null
+      },
+      "extra": 0,
+      "unresolved": []
+    }
+  ]
+}

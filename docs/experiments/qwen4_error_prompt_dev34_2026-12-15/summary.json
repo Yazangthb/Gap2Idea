@@ -1,0 +1,472 @@
+{
+  "direct": {
+    "tp": 550,
+    "fp": 124,
+    "positives": 699,
+    "precision": 0.816,
+    "recall": 0.7868,
+    "f1": 0.8012,
+    "fn": 149,
+    "kept": 674,
+    "targets": 11201,
+    "input": 629356,
+    "output": 108498,
+    "total": 737854,
+    "calls": 35,
+    "flags": 0,
+    "changed": 0,
+    "repairs": 1,
+    "extra": 0
+  },
+  "classes": {
+    "research_gap": {
+      "total": 309,
+      "shortlisted": 285,
+      "direct": 280
+    },
+    "limitation": {
+      "total": 268,
+      "shortlisted": 230,
+      "direct": 174
+    },
+    "future_work": {
+      "total": 122,
+      "shortlisted": 115,
+      "direct": 96
+    }
+  },
+  "review_counts": {
+    "Background or property of existing data or methods": 23,
+    "Forecast, application or proposed direction": 5,
+    "Motivating question or transition": 7,
+    "Proposed explanation or conjecture": 15,
+    "Reported finding or comparison": 15,
+    "Study setup, assumption or qualification": 14
+  },
+  "title": {
+    "positive_counts": {
+      "research_gap": [
+        262,
+        261,
+        263
+      ],
+      "limitation": [
+        179,
+        176,
+        176
+      ],
+      "future_work": [
+        98,
+        101,
+        101
+      ]
+    },
+    "review_kept": {
+      "Background or property of existing data or methods": [
+        16,
+        15,
+        17
+      ],
+      "Forecast, application or proposed direction": [
+        1,
+        4,
+        3
+      ],
+      "Motivating question or transition": [
+        5,
+        5,
+        5
+      ],
+      "Proposed explanation or conjecture": [
+        12,
+        12,
+        10
+      ],
+      "Reported finding or comparison": [
+        13,
+        4,
+        4
+      ],
+      "Study setup, assumption or qualification": [
+        7,
+        7,
+        7
+      ]
+    },
+    "mean": {
+      "tp": 539.0,
+      "fp": 154.66666667,
+      "fn": 160.0,
+      "kept": 693.66666667,
+      "precision": 0.77716725,
+      "recall": 0.77110157,
+      "f1": 0.77408574,
+      "input": 241280.33333333,
+      "output": 18629.66666667,
+      "total": 259910.0,
+      "savings": 0.64774874,
+      "calls": 38.0,
+      "extras": 165.33333333,
+      "fp_removed": 0.0,
+      "fp_added": 0.0,
+      "tp_lost": 0.0,
+      "tp_added": 0.0
+    },
+    "runs": [
+      {
+        "tp": 539,
+        "fp": 165,
+        "fn": 160,
+        "kept": 704,
+        "precision": 0.765625,
+        "recall": 0.771101573676681,
+        "f1": 0.7683535281539559,
+        "input": 241296,
+        "output": 17027,
+        "total": 258323,
+        "savings": 0.6498995736283872,
+        "calls": 38,
+        "extras": 0,
+        "fp_removed": 0,
+        "fp_added": 0,
+        "tp_lost": 0,
+        "tp_added": 0
+      },
+      {
+        "tp": 538,
+        "fp": 143,
+        "fn": 161,
+        "kept": 681,
+        "precision": 0.7900146842878121,
+        "recall": 0.7696709585121603,
+        "f1": 0.7797101449275362,
+        "input": 241331,
+        "output": 19431,
+        "total": 260762,
+        "savings": 0.646594041639674,
+        "calls": 38,
+        "extras": 248,
+        "fp_removed": 0,
+        "fp_added": 0,
+        "tp_lost": 0,
+        "tp_added": 0
+      },
+      {
+        "tp": 540,
+        "fp": 156,
+        "fn": 159,
+        "kept": 696,
+        "precision": 0.7758620689655172,
+        "recall": 0.7725321888412017,
+        "f1": 0.7741935483870968,
+        "input": 241214,
+        "output": 19431,
+        "total": 260645,
+        "savings": 0.6467526095948521,
+        "calls": 38,
+        "extras": 248,
+        "fp_removed": 0,
+        "fp_added": 0,
+        "tp_lost": 0,
+        "tp_added": 0
+      }
+    ],
+    "ci95_pp_vs_title_prf": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "varying": 100
+  },
+  "clarified": {
+    "positive_counts": {
+      "research_gap": [
+        260,
+        262,
+        257
+      ],
+      "limitation": [
+        186,
+        180,
+        181
+      ],
+      "future_work": [
+        105,
+        103,
+        103
+      ]
+    },
+    "review_kept": {
+      "Background or property of existing data or methods": [
+        5,
+        6,
+        6
+      ],
+      "Forecast, application or proposed direction": [
+        3,
+        2,
+        3
+      ],
+      "Motivating question or transition": [
+        5,
+        5,
+        5
+      ],
+      "Proposed explanation or conjecture": [
+        10,
+        10,
+        10
+      ],
+      "Reported finding or comparison": [
+        4,
+        13,
+        3
+      ],
+      "Study setup, assumption or qualification": [
+        8,
+        7,
+        5
+      ]
+    },
+    "mean": {
+      "tp": 545.66666667,
+      "fp": 154.66666667,
+      "fn": 153.33333333,
+      "kept": 700.33333333,
+      "precision": 0.77924221,
+      "recall": 0.78063901,
+      "f1": 0.7799064,
+      "input": 247069.0,
+      "output": 17071.33333333,
+      "total": 264140.33333333,
+      "savings": 0.64201545,
+      "calls": 36.0,
+      "extras": 0.0,
+      "fp_removed": 43.33333333,
+      "fp_added": 43.33333333,
+      "tp_lost": 17.0,
+      "tp_added": 23.66666667
+    },
+    "runs": [
+      {
+        "tp": 551,
+        "fp": 152,
+        "fn": 148,
+        "kept": 703,
+        "precision": 0.7837837837837838,
+        "recall": 0.7882689556509299,
+        "f1": 0.7860199714693296,
+        "input": 247073,
+        "output": 17017,
+        "total": 264090,
+        "savings": 0.6420836642479406,
+        "calls": 36,
+        "extras": 0,
+        "fp_removed": 52,
+        "fp_added": 39,
+        "tp_lost": 13,
+        "tp_added": 25
+      },
+      {
+        "tp": 545,
+        "fp": 165,
+        "fn": 154,
+        "kept": 710,
+        "precision": 0.7676056338028169,
+        "recall": 0.7796852646638054,
+        "f1": 0.7735982966643009,
+        "input": 246920,
+        "output": 17180,
+        "total": 264100,
+        "savings": 0.6420701114312588,
+        "calls": 36,
+        "extras": 0,
+        "fp_removed": 30,
+        "fp_added": 52,
+        "tp_lost": 16,
+        "tp_added": 23
+      },
+      {
+        "tp": 541,
+        "fp": 147,
+        "fn": 158,
+        "kept": 688,
+        "precision": 0.7863372093023255,
+        "recall": 0.7739628040057225,
+        "f1": 0.7801009372746935,
+        "input": 247214,
+        "output": 17017,
+        "total": 264231,
+        "savings": 0.641892569532726,
+        "calls": 36,
+        "extras": 0,
+        "fp_removed": 48,
+        "fp_added": 39,
+        "tp_lost": 22,
+        "tp_added": 23
+      }
+    ],
+    "ci95_pp_vs_title_prf": [
+      [
+        -3.4549,
+        -1.1405,
+        -0.9754
+      ],
+      [
+        3.7929,
+        3.3251,
+        2.1197
+      ]
+    ],
+    "varying": 63
+  },
+  "evidence": {
+    "positive_counts": {
+      "research_gap": [
+        211,
+        219,
+        202
+      ],
+      "limitation": [
+        147,
+        153,
+        144
+      ],
+      "future_work": [
+        86,
+        96,
+        86
+      ]
+    },
+    "review_kept": {
+      "Background or property of existing data or methods": [
+        5,
+        6,
+        5
+      ],
+      "Forecast, application or proposed direction": [
+        1,
+        3,
+        1
+      ],
+      "Motivating question or transition": [
+        3,
+        3,
+        3
+      ],
+      "Proposed explanation or conjecture": [
+        5,
+        5,
+        5
+      ],
+      "Reported finding or comparison": [
+        1,
+        1,
+        1
+      ],
+      "Study setup, assumption or qualification": [
+        4,
+        4,
+        5
+      ]
+    },
+    "mean": {
+      "tp": 448.0,
+      "fp": 95.0,
+      "fn": 251.0,
+      "kept": 543.0,
+      "precision": 0.82547614,
+      "recall": 0.64091559,
+      "f1": 0.72123941,
+      "input": 243327.66666667,
+      "output": 28455.33333333,
+      "total": 271783.0,
+      "savings": 0.63165748,
+      "calls": 44.66666667,
+      "extras": 1191.0,
+      "fp_removed": 88.66666667,
+      "fp_added": 29.0,
+      "tp_lost": 109.33333333,
+      "tp_added": 18.33333333
+    },
+    "runs": [
+      {
+        "tp": 444,
+        "fp": 84,
+        "fn": 255,
+        "kept": 528,
+        "precision": 0.8409090909090909,
+        "recall": 0.6351931330472103,
+        "f1": 0.7237163814180929,
+        "input": 243032,
+        "output": 28452,
+        "total": 271484,
+        "savings": 0.6320627115933504,
+        "calls": 44,
+        "extras": 1191,
+        "fp_removed": 103,
+        "fp_added": 22,
+        "tp_lost": 113,
+        "tp_added": 18
+      },
+      {
+        "tp": 468,
+        "fp": 109,
+        "fn": 231,
+        "kept": 577,
+        "precision": 0.8110918544194108,
+        "recall": 0.6695278969957081,
+        "f1": 0.7335423197492164,
+        "input": 242890,
+        "output": 28447,
+        "total": 271337,
+        "savings": 0.6322619379985742,
+        "calls": 43,
+        "extras": 1191,
+        "fp_removed": 74,
+        "fp_added": 40,
+        "tp_lost": 92,
+        "tp_added": 22
+      },
+      {
+        "tp": 432,
+        "fp": 92,
+        "fn": 267,
+        "kept": 524,
+        "precision": 0.8244274809160306,
+        "recall": 0.6180257510729614,
+        "f1": 0.7064595257563369,
+        "input": 244061,
+        "output": 28467,
+        "total": 272528,
+        "savings": 0.630647797531761,
+        "calls": 47,
+        "extras": 1191,
+        "fp_removed": 89,
+        "fp_added": 25,
+        "tp_lost": 123,
+        "tp_added": 15
+      }
+    ],
+    "ci95_pp_vs_title_prf": [
+      [
+        -0.5554,
+        -19.2418,
+        -9.3356
+      ],
+      [
+        11.0436,
+        -7.2277,
+        -1.7478
+      ]
+    ],
+    "varying": 106
+  }
+}
