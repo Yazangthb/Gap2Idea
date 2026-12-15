@@ -1,0 +1,400 @@
+{
+  "source": "47f9dc2c4bc1c69f4fa3fdc05d5c6b3c9b2fba3b55d0ffc5bb3a8239dd6f123f",
+  "script": "e0013cbbbd98b8bd4d6056131eaa306594b8e9e7f37e8d53b82681fb6d80b335",
+  "system": "You are reading sentences from scientific papers. Judge each sentence: does it genuinely state a research gap?\n\nThe input is sentences from scientific papers, in reading order, one per line as \"[id] sentence\". Judge every sentence on its own.\n\nDecision — answer YES (keep) if the sentence states ANY of:\n  (a) a limitation / weakness / caveat / bias / constraint / assumption of the authors' OWN work (e.g., small sample, no blinding, single setting, short follow-up, confounding, limited generalizability, unvalidated measure, \"we did not / could not ...\", \"a limitation is ...\");\n  (b) an explicit FUTURE-WORK direction the authors propose (\"in future work we will ...\", \"future research should ...\", \"it would be interesting to ...\");\n  (c) an unsolved problem / missing capability / open research gap in the field or prior work (\"it remains unknown ...\", \"no existing method ...\", \"current approaches struggle with ...\").\n\nAnswer NO (drop) if the sentence is instead: a result or finding, a method/experimental-setup description, a positive or contribution claim (\"we propose/show/achieve ...\"), background or related-work description, a citation or reference fragment, acknowledgements / funding / author contributions / competing interests, a figure or table caption, a dataset/metric definition, or a generic non-gap statement.\n\nJudge each sentence on the rules above, without favouring YES or NO.\n\nReturn JSON of the form {\"results\":[{\"id\":<id>,\"keep\":<bool>}, ...]} with EXACTLY one entry for every numbered input candidate, using its original id. Set keep to true for YES and false for NO, in input order.\n\nThere is one paper below. Lines starting \"PAPER \" are boundaries, not sentences. Judge each numbered sentence only in its own paper.",
+  "backend": {
+    "model": "Qwen/Qwen4-35B-A3B-FP8",
+    "revision": "4d35041fcd017a5608bd83bb65388757919d029c",
+    "service": "qwen4-35b-a3b",
+    "gpu": "H100 PCIe GPU 0",
+    "image": "vllm/vllm-openai@sha256:63a160daa7b2c7eac713d2097c6d84d52d4ccf9a935788acdd610a563d39d286",
+    "context": 262144,
+    "kv_cache": "nvfp4",
+    "speculation": "mtp 3",
+    "temperature": 0,
+    "seed": 0,
+    "thinking": false
+  },
+  "groups": [
+    {
+      "pid": "2004.12164",
+      "count": 64,
+      "labeled": 64,
+      "sections": "3b248108068f5928cc032c42dbb8d31d0fa596ea19a5a670041740831b7fb3db",
+      "requests": {
+        "title": "a9ca8ddae26199a30a24f9b6c9a3a856e4ce468407e9feca801cc08350ef4372",
+        "grouped": "4ae8e63014b1f1098250fa7e75f10f59091faaceb155b744c2c11feaab4e34b1"
+      },
+      "inserts": 50
+    },
+    {
+      "pid": "2006.04492",
+      "count": 78,
+      "labeled": 78,
+      "sections": "c8fdf4fd34165eb260ede55c8fd2501779b69f6453cc1743dc16ccbaab26a59a",
+      "requests": {
+        "title": "457fa8fe92a93f6d4de905f362909fa7007709b70d596b8c246caaae5e261416",
+        "grouped": "c05285a87927513110f6ba9296dd64a3f5191834938b86261dd848c85620a8c7"
+      },
+      "inserts": 50
+    },
+    {
+      "pid": "2007.00128",
+      "count": 43,
+      "labeled": 43,
+      "sections": "9547b40fc44825ff061dcb895aaf72850055b2db92702ca2fa9f5e8ba936eb5b",
+      "requests": {
+        "title": "2228991c3aa83baeb3e10d6a2cec883149e36e73cf49f710b731b0abcf6b0af1",
+        "grouped": "36b3750570e0ccfba70da7ee38280cd29d6dcf3d180b16f29d6a4ed71a2b19a8"
+      },
+      "inserts": 31
+    },
+    {
+      "pid": "2102.03018",
+      "count": 52,
+      "labeled": 52,
+      "sections": "4287ad6cb8970c83117330c5a94fd1b75789f8bb01918d4e3e15f6dfd17471c4",
+      "requests": {
+        "title": "746e1ca96e6059205d5185e1df66227263af342f692219c44e6752d9248fc01d",
+        "grouped": "157265ebc2394af7d6f647f06aefb3cec801a3bf8773ef4eba73860ce5a22988"
+      },
+      "inserts": 27
+    },
+    {
+      "pid": "2104.06303",
+      "count": 27,
+      "labeled": 27,
+      "sections": "78486d984080fc20c41851f4daff03b3befa2694c12d18f7b4e27b6e37003602",
+      "requests": {
+        "title": "6e3bfc6785764c7885001bca7aa9e29aacdcb77d4d281c07eac09ef44f0b38d6",
+        "grouped": "dec09acc5dd48de858a978a3e963021cf27d1dec6f82ebeffc6938dfde3d69b9"
+      },
+      "inserts": 21
+    },
+    {
+      "pid": "2201.02967",
+      "count": 23,
+      "labeled": 23,
+      "sections": "90a1f7c812513b53d128958f8fa2374085df71aff898e7f27262cfc5fc4f583d",
+      "requests": {
+        "title": "42313e4fbb32c672eba69c369e1e05746b58f61f2c76c6fd9efe4fe3fba55175",
+        "grouped": "a7c7e0c6c5bd0dea8fdff4305b38937a4a26fe93157bc8fe2d9bad5cb1bef037"
+      },
+      "inserts": 15
+    },
+    {
+      "pid": "2202.00740",
+      "count": 52,
+      "labeled": 52,
+      "sections": "0671eb65de4fe3c015c66cf0420d51bbd84b1b62706be18765f7bc49797007ad",
+      "requests": {
+        "title": "06c4ccaa2cca2d117881e64f7e035f602fd5d8134ecc33a5d56fea7dc63077ad",
+        "grouped": "4193c7e089aa22b17c4eb5110d19010fc6fc64eeb26d91f542512dc4b6c1f03e"
+      },
+      "inserts": 33
+    },
+    {
+      "pid": "2207.01725",
+      "count": 65,
+      "labeled": 65,
+      "sections": "9cef105aa6a3f86c0dc8723a96ceebddc49c413cfd28fe4d19b156cd79ca4b93",
+      "requests": {
+        "title": "cc6266d5b3f8aede53561a90e96d10f5541e743694f5b655b6910c418efa7ac6",
+        "grouped": "111d0db573260067204501a5d1a2af4f2b55edd162e3b0b896d8635e408a155b"
+      },
+      "inserts": 39
+    },
+    {
+      "pid": "2207.09511",
+      "count": 81,
+      "labeled": 81,
+      "sections": "3297cc9e87008d47f5c28e461106b79535a20c751e400c2e9ef672b912af9729",
+      "requests": {
+        "title": "9cae97cb5a40ffdc7fe3fe71bde22166bffb5a1df502aad702a64269c5e84a18",
+        "grouped": "69df3f6550f370d533ed05cf9e7e2e8022beb99dec84cee9b24a0a563519eba7"
+      },
+      "inserts": 53
+    },
+    {
+      "pid": "2210.01489",
+      "count": 28,
+      "labeled": 28,
+      "sections": "49ee46b3b0bc42fd6e24a6b632ff491bd753b90c7575d431a1e104a5e326026e",
+      "requests": {
+        "title": "c2e4e8bad725f8de82d16a9101134e3cd80e6f4d24d004b15cf4b423a88580d3",
+        "grouped": "277d4fbfa6f723d6e8c594eb564b86fab6cde34278bcc2ea1a0d26ac3b006207"
+      },
+      "inserts": 21
+    },
+    {
+      "pid": "2211.03489",
+      "count": 41,
+      "labeled": 41,
+      "sections": "0fb28485b0d231180c3237c4edfbbdc388f385170b2362e5bdaee20aac3787a8",
+      "requests": {
+        "title": "502966d085ea81e1a3d357376ed5131a033ff833f8f105c55ce9704133226555",
+        "grouped": "1413a34402f25b6ec79ef9428e3bbd62fb36144628573f861423ec42fd0da2c6"
+      },
+      "inserts": 31
+    },
+    {
+      "pid": "2301.03441",
+      "count": 37,
+      "labeled": 37,
+      "sections": "ebb6bc2d3da4e8f0f2fe4d749e5973b4b7c4dad88eb071eae3deb3a334c814f4",
+      "requests": {
+        "title": "8f338fb9f5a29457de9557856ecb9ca61d97286c3b47b8637b861cbb9c92274c",
+        "grouped": "a87fd4f97fa2ddfdd8e38ef457b0c4e35c11091c695696308c8f7fd1d250f04b"
+      },
+      "inserts": 25
+    },
+    {
+      "pid": "2302.04972",
+      "count": 34,
+      "labeled": 34,
+      "sections": "54bbd0d6e328a11264a8fdfbc12f3c139f5c8c071096f5a1a8e83f494da663e3",
+      "requests": {
+        "title": "5844d8f9a1307cd33056beb13bce777ae0bc3f35e5d7f4cd666340ded9644303",
+        "grouped": "aea2e5b6b539bce5fa21ac2d372969f2507295f4435b4723f023e8fa0922759f"
+      },
+      "inserts": 22
+    },
+    {
+      "pid": "2302.07477",
+      "count": 35,
+      "labeled": 35,
+      "sections": "54511b80e5c1339843d781d84e4b33cd9991e579f0ba811b70175b8749ddd53d",
+      "requests": {
+        "title": "bf27a74d60e7415e969d9176565e5ee985dfae4c29001c7e4a4600625c3d9903",
+        "grouped": "a23229917b62fb7ad80935016b5c86912a5971f30ab8d733cef4dd0833c34cfb"
+      },
+      "inserts": 27
+    },
+    {
+      "pid": "2305.14926",
+      "count": 58,
+      "labeled": 58,
+      "sections": "bba4243d1f87a5544b672ae4e768107dec83d015cc6d2bdb25dd3cf9051dff82",
+      "requests": {
+        "title": "f4ec3f13084665998a5ce8e431c4b3854ba27b09397094f8935d2dfddc905275",
+        "grouped": "a2ac59df0b3d2b645a064fb122159516af65801cf707ea7094c5b1318d64ac18"
+      },
+      "inserts": 34
+    },
+    {
+      "pid": "2310.15325",
+      "count": 7,
+      "labeled": 7,
+      "sections": "d7b3948eb4995f9f918be35c334f9d55e4a65fd8400bde7635c99431f830d65c",
+      "requests": {
+        "title": "72236445f49b87d936a4bf58b32b839c5b62c2ae40adde2e300e3289b3d7f4d3",
+        "grouped": "09f34173fed2ba39f6d8a0e68d69ea4c84508230313114546a61759f1fcbd3cb"
+      },
+      "inserts": 5
+    },
+    {
+      "pid": "2401.17544",
+      "count": 33,
+      "labeled": 33,
+      "sections": "d00eb6d2d086eb50c95eb8dcb67cff90c14b8102712504c631807e321b675a96",
+      "requests": {
+        "title": "da84eb8f61b763aa4320f282b94d8da7b278c8ea889c924651019f525ccfe12a",
+        "grouped": "808c7dc9b6234c21e43f939c4a6afb9509164bbe916258cf8ff8f59199787f27"
+      },
+      "inserts": 21
+    },
+    {
+      "pid": "2402.07717",
+      "count": 57,
+      "labeled": 57,
+      "sections": "ac36e5d78fcee938cd27ebaf750861602f64913a21ca9d066297dd56e059c112",
+      "requests": {
+        "title": "e8f2f73835bb48d4008c42f8550f117de5317d70152b8d69de83694b8b730aed",
+        "grouped": "f94f69e27278f67539acf41d5bb5eb1d0849d772e2b5560c959e00101a34a2bd"
+      },
+      "inserts": 46
+    },
+    {
+      "pid": "2405.02631",
+      "count": 169,
+      "labeled": 169,
+      "sections": "71f6016a5c1f6632f1c785cb6a1a39ea33c1c0693503c7eae2cf602f439a9bd1",
+      "requests": {
+        "title": "8e33bf8318bb09effcb58a10dc4d46c8413c80ccc9758a76294b56c7d7645f8b",
+        "grouped": "45f7f3f9309e5ad64d238b0405d278e6a8e9da6f974256b63b0b46c1256b43ac"
+      },
+      "inserts": 88
+    },
+    {
+      "pid": "2408.08459",
+      "count": 37,
+      "labeled": 37,
+      "sections": "ab5c00acdf95a1ad45f6c320537a17e78007f490038a20e443f80a14c9a81cd9",
+      "requests": {
+        "title": "918491e8e68915784121b86bb6794ee54416fff0bf85621f824ce8e9c5482a54",
+        "grouped": "8941cfc927208cb70f58753a50bf403ce9a6a4281255c3be42b1cfdfd919f0cb"
+      },
+      "inserts": 24
+    },
+    {
+      "pid": "2409.07415",
+      "count": 118,
+      "labeled": 118,
+      "sections": "b990fbd78aa34fb088ae69584d86bc55f54bcb98f14eec9b1657a60aaf9a0863",
+      "requests": {
+        "title": "40b54e28a86117e2ddbf95fa1718acd2dd631d43bcda3ba457f4dd3743609920",
+        "grouped": "6969662e2755248553e581d7f96569022987b0c3182ce57f780f4507177847e7"
+      },
+      "inserts": 69
+    },
+    {
+      "pid": "2411.17182",
+      "count": 42,
+      "labeled": 42,
+      "sections": "5f7920e1196afbba79de4328a3e3c38c753d8a3d084c1769d291a03cd418e321",
+      "requests": {
+        "title": "a4c3931ea7cf023646a1fde6a157e35c91c920514efa932b019c7dd33384f4c8",
+        "grouped": "8cb8f4648bc35215547696cc4b69c649d5073e3ac6fd326b91d3784de85f5099"
+      },
+      "inserts": 28
+    },
+    {
+      "pid": "2412.01837",
+      "count": 13,
+      "labeled": 13,
+      "sections": "0df4f39ad6c047d40f47993540992735db987f8d69bf75c81751be54492e6a85",
+      "requests": {
+        "title": "ce8b3e1733b1c14f30df7c3c945c4806f70a14084fa8d14c2891b0150827fd0a",
+        "grouped": "79b2101feb63ec4f9d9e3fe76bc19c0eb994c4c2981d729c24f75e2cea832573"
+      },
+      "inserts": 11
+    },
+    {
+      "pid": "2502.11517",
+      "count": 38,
+      "labeled": 38,
+      "sections": "fa35bf397ea04631ceedca66ca622f72791a73697531f30ded068a4283164254",
+      "requests": {
+        "title": "6f1ff6b597d8ac7195cf68e7a6698f6e15cebe1f2c7b8cbb98dbe6b0f336d62f",
+        "grouped": "4983a0a4c3b00d545916f45a4c56a9115d6554868ec1e04769cc81f88fffa4b0"
+      },
+      "inserts": 26
+    },
+    {
+      "pid": "2507.17931",
+      "count": 58,
+      "labeled": 52,
+      "sections": "0df01e30384e64cd07fa4c0d6b56a40c16e35a7838591226846ebd3ad7aa6582",
+      "requests": {
+        "title": "853e8c73f66cae30e5938c95c1042766b38a60e9acc33432e357cd6d18a63a41",
+        "grouped": "fbbcac57616f2723b981156427937bd72acfd8514da71e4415f8e86849307819"
+      },
+      "inserts": 37
+    },
+    {
+      "pid": "2507.19233",
+      "count": 62,
+      "labeled": 62,
+      "sections": "78ba41cdf6b39a603f36fb6642a96866a3a6e89a707dcdd338f4d51fa67dfa03",
+      "requests": {
+        "title": "5104d7737b16db38599e98716fd4574f952e5cf6b82a7b1708c101d9afd25afd",
+        "grouped": "864e7dc11f7774aee65bf55a3799e01957470210b5936fecb2a0c5e7f696177d"
+      },
+      "inserts": 30
+    },
+    {
+      "pid": "2510.05092",
+      "count": 38,
+      "labeled": 38,
+      "sections": "550455af5c6ec826c51b485befd3a1ada683589136b5744556b0ecd75c6ae9b2",
+      "requests": {
+        "title": "7e4ba32a5d62fca9c9fe67a3cae48dcd5177c8196fc3970b1022054c7f8e300b",
+        "grouped": "978367d340f9049f4e72bb224d2758e379ef84c2e3084a2edcb437c9447a4884"
+      },
+      "inserts": 23
+    },
+    {
+      "pid": "2511.18843",
+      "count": 71,
+      "labeled": 71,
+      "sections": "6a5040162d8ab41756c8e289fad817729a8a06a2f10c618e8a6ac0791d04ed02",
+      "requests": {
+        "title": "34570fe8cd1956eb775477c76a0bbe7a9381a0ad64d9ca2361f72847936e743b",
+        "grouped": "9771b1f24b401fd2f96edf89dda11643d13feafa35fa0dab877a66ee982982f7"
+      },
+      "inserts": 42
+    },
+    {
+      "pid": "PMC2924475",
+      "count": 60,
+      "labeled": 60,
+      "sections": "140be351a571e6ce3ace63fd5daee19556efb3547473d419df9cf0b29bd1a91e",
+      "requests": {
+        "title": "28a2079704ce8d750f1663f9edbc606dccca22fd9d66e34448487c10ae330c7b",
+        "grouped": "3379601ac8e4bd8b3babaf36431680c0b9153321751700c4bb4e7f4f7b12cabb"
+      },
+      "inserts": 31
+    },
+    {
+      "pid": "PMC3551748",
+      "count": 60,
+      "labeled": 60,
+      "sections": "26935705bd8dc3f4fecb00c0c4cf412c20aeee3f98d4602f86b4d598b0b1eaec",
+      "requests": {
+        "title": "39a68cc56985b63f67dc6296d9a5df0c8cba9aa7557cabb6626fe6aba82c9e44",
+        "grouped": "0cdce936f5e42ba680949d5b3f5d234b6b49268820842f03d23d11f8f25b5de6"
+      },
+      "inserts": 26
+    },
+    {
+      "pid": "PMC4797126",
+      "count": 35,
+      "labeled": 35,
+      "sections": "a5e111a619c6c3f08b14c6eb094184514a780589cc9b178e4f39bf4911a7dba3",
+      "requests": {
+        "title": "2bcee377df8fa67a64081aef80177b05aadde383a9bbd159b620449fd08cdb0f",
+        "grouped": "68d281ec79376278c828e77fac08ec1fd2a93ee20d11c55d146370ca68bd54dc"
+      },
+      "inserts": 19
+    },
+    {
+      "pid": "PMC5381088",
+      "count": 43,
+      "labeled": 42,
+      "sections": "2907344282b2884812bcab0cd08d802a07bbd93c02c6c9725804ccd41a56e5af",
+      "requests": {
+        "title": "3decdfb06266627501a811c5e45dd99275338bcb5471aabbd02371919380644a",
+        "grouped": "af617515758627f4155851fc58694083c9e0f60ee3e569ed9826c91487025ac2"
+      },
+      "inserts": 23
+    },
+    {
+      "pid": "PMC5704386",
+      "count": 56,
+      "labeled": 56,
+      "sections": "7b5c3ba02b2ca8a17ada87c92909a36439fa5d01af848237cd264a0f7ee47e15",
+      "requests": {
+        "title": "05ccd10766844b61e3c14fb0bbbc47b9c79f9b78541082c5924d611d0506bc72",
+        "grouped": "18c75a8be63f207513bda12d474dee4756ec310513097a9c4585601740dd5842"
+      },
+      "inserts": 27
+    },
+    {
+      "pid": "PMC5721882",
+      "count": 31,
+      "labeled": 31,
+      "sections": "faf3b76bf45c125b9db955db6717f0241a6b0785345745d80447c4f685d76f17",
+      "requests": {
+        "title": "ac95881f59ded91a26419b0220ee5331c0cebd90f6d53a9262c2570ae7e20907",
+        "grouped": "0588055c040fde3530ff9b421b8ff9ac5c31557587f04865e49408f251ef8795"
+      },
+      "inserts": 10
+    }
+  ],
+  "arms": [
+    "title",
+    "grouped"
+  ],
+  "runs": 3,
+  "design": "Development only. Fresh matched title control vs adding a section line before each contiguous candidate group, splitting on section changes. Fixed neighbors and order. Primary precision, also recall, F1 and all billed tokens. Mean of three micro scores, paired resampling by paper."
+}
