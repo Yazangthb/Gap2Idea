@@ -1,0 +1,6 @@
+{
+  "source": "47f9dc2c4bc1c69f4fa3fdc05d5c6b3c9b2fba3b55d0ffc5bb3a8239dd6f123f",
+  "script": "5dbeee2da16b859ff844a36764c6e8e09b9de01336b502a0a384242982f353e5",
+  "runs": 3,
+  "reason": "Identical neighbor requests in the first run differed from prior development outputs. Two extra matched repeats added after seeing this, with original settings. Rotate launch order. Summarize all three runs. No majority vote."
+}
