@@ -1,0 +1,171 @@
+{
+  "plan": "43dbdacbda159c9f05da3071a137d5974a0a3d79207e6b02207d2da01ebe90ff",
+  "ids": [
+    2,
+    9,
+    12,
+    19,
+    20,
+    25,
+    46,
+    57,
+    58,
+    59,
+    62,
+    63,
+    64,
+    67,
+    68,
+    78,
+    79,
+    81,
+    84,
+    86,
+    90,
+    94,
+    95
+  ],
+  "decisions": [
+    {
+      "id": 64,
+      "keep": false
+    },
+    {
+      "id": 2,
+      "keep": true
+    },
+    {
+      "id": 67,
+      "keep": false
+    },
+    {
+      "id": 68,
+      "keep": false
+    },
+    {
+      "id": 9,
+      "keep": true
+    },
+    {
+      "id": 12,
+      "keep": true
+    },
+    {
+      "id": 78,
+      "keep": false
+    },
+    {
+      "id": 79,
+      "keep": false
+    },
+    {
+      "id": 81,
+      "keep": false
+    },
+    {
+      "id": 19,
+      "keep": true
+    },
+    {
+      "id": 20,
+      "keep": true
+    },
+    {
+      "id": 84,
+      "keep": false
+    },
+    {
+      "id": 86,
+      "keep": false
+    },
+    {
+      "id": 25,
+      "keep": false
+    },
+    {
+      "id": 90,
+      "keep": false
+    },
+    {
+      "id": 94,
+      "keep": false
+    },
+    {
+      "id": 95,
+      "keep": false
+    },
+    {
+      "id": 46,
+      "keep": false
+    },
+    {
+      "id": 57,
+      "keep": false
+    },
+    {
+      "id": 58,
+      "keep": false
+    },
+    {
+      "id": 59,
+      "keep": false
+    },
+    {
+      "id": 62,
+      "keep": false
+    },
+    {
+      "id": 63,
+      "keep": false
+    }
+  ],
+  "attempts": [
+    {
+      "input_sha256": "553fb4ccf9f8e9a4c4dfd8794af5fbe4e84ae400111df39e72a783f9275e5c3c",
+      "request_sha256": "259d556dc62b483509597b67a54d47f0abb5c8f588f5e01b0cbdb599daa88c32",
+      "ids": [
+        2,
+        9,
+        12,
+        19,
+        20,
+        25,
+        46,
+        57,
+        58,
+        59,
+        62,
+        63,
+        64,
+        67,
+        68,
+        78,
+        79,
+        81,
+        84,
+        86,
+        90,
+        94,
+        95
+      ],
+      "seconds": 2.23,
+      "finish": "stop",
+      "usage": {
+        "completion_tokens": 210,
+        "prompt_tokens": 1295,
+        "total_tokens": 1505,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null
+        },
+        "prompt_tokens_details": null
+      },
+      "response": "{\"results\":[{\"id\":2,\"keep\":true},{\"id\":9,\"keep\":true},{\"id\":12,\"keep\":true},{\"id\":19,\"keep\":true},{\"id\":20,\"keep\":true},{\"id\":25,\"keep\":false},{\"id\":46,\"keep\":false},{\"id\":57,\"keep\":false},{\"id\":58,\"keep\":false},{\"id\":59,\"keep\":false},{\"id\":62,\"keep\":false},{\"id\":63,\"keep\":false},{\"id\":64,\"keep\":false},{\"id\":67,\"keep\":false},{\"id\":68,\"keep\":false},{\"id\":78,\"keep\":false},{\"id\":79,\"keep\":false},{\"id\":81,\"keep\":false},{\"id\":84,\"keep\":false},{\"id\":86,\"keep\":false},{\"id\":90,\"keep\":false},{\"id\":94,\"keep\":false},{\"id\":95,\"keep\":false}]}",
+      "model": "qwen4-35b-a3b",
+      "extra": 0,
+      "unresolved": []
+    }
+  ]
+}

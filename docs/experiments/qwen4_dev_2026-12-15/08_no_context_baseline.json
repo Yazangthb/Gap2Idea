@@ -1,0 +1,741 @@
+{
+  "plan": "43dbdacbda159c9f05da3071a137d5974a0a3d79207e6b02207d2da01ebe90ff",
+  "ids": [
+    1,
+    2,
+    12,
+    13,
+    14,
+    15,
+    22,
+    25,
+    27,
+    29,
+    30,
+    31,
+    32,
+    39,
+    40,
+    42,
+    46,
+    54,
+    56,
+    59,
+    74,
+    87,
+    89,
+    91,
+    92,
+    95,
+    98,
+    99,
+    100,
+    101,
+    135,
+    136,
+    137,
+    138,
+    139,
+    153,
+    156,
+    165,
+    166,
+    174,
+    176,
+    177,
+    179,
+    181,
+    182,
+    195,
+    196,
+    198,
+    203,
+    204,
+    206,
+    212,
+    214,
+    223,
+    224,
+    225,
+    226,
+    229,
+    232,
+    233,
+    234,
+    235,
+    237,
+    241,
+    244,
+    245,
+    247,
+    248,
+    249,
+    254,
+    266,
+    272,
+    273,
+    275,
+    287,
+    292,
+    293,
+    295,
+    296,
+    300,
+    303,
+    310,
+    312,
+    315,
+    316,
+    333,
+    334,
+    337,
+    338,
+    364,
+    368,
+    369,
+    370,
+    375,
+    377,
+    394,
+    405,
+    406,
+    407,
+    411,
+    412,
+    413,
+    415,
+    417,
+    418,
+    419,
+    420,
+    422,
+    423,
+    424,
+    425,
+    427,
+    428,
+    429,
+    431,
+    432,
+    434,
+    435
+  ],
+  "decisions": [
+    {
+      "id": 1,
+      "keep": true
+    },
+    {
+      "id": 2,
+      "keep": true
+    },
+    {
+      "id": 266,
+      "keep": false
+    },
+    {
+      "id": 12,
+      "keep": true
+    },
+    {
+      "id": 13,
+      "keep": true
+    },
+    {
+      "id": 14,
+      "keep": true
+    },
+    {
+      "id": 15,
+      "keep": true
+    },
+    {
+      "id": 272,
+      "keep": false
+    },
+    {
+      "id": 273,
+      "keep": false
+    },
+    {
+      "id": 275,
+      "keep": false
+    },
+    {
+      "id": 22,
+      "keep": true
+    },
+    {
+      "id": 25,
+      "keep": true
+    },
+    {
+      "id": 27,
+      "keep": true
+    },
+    {
+      "id": 29,
+      "keep": true
+    },
+    {
+      "id": 30,
+      "keep": true
+    },
+    {
+      "id": 31,
+      "keep": true
+    },
+    {
+      "id": 32,
+      "keep": false
+    },
+    {
+      "id": 287,
+      "keep": false
+    },
+    {
+      "id": 292,
+      "keep": false
+    },
+    {
+      "id": 293,
+      "keep": false
+    },
+    {
+      "id": 39,
+      "keep": false
+    },
+    {
+      "id": 40,
+      "keep": false
+    },
+    {
+      "id": 295,
+      "keep": false
+    },
+    {
+      "id": 42,
+      "keep": false
+    },
+    {
+      "id": 296,
+      "keep": false
+    },
+    {
+      "id": 300,
+      "keep": true
+    },
+    {
+      "id": 46,
+      "keep": false
+    },
+    {
+      "id": 303,
+      "keep": false
+    },
+    {
+      "id": 54,
+      "keep": false
+    },
+    {
+      "id": 310,
+      "keep": false
+    },
+    {
+      "id": 56,
+      "keep": false
+    },
+    {
+      "id": 312,
+      "keep": false
+    },
+    {
+      "id": 59,
+      "keep": false
+    },
+    {
+      "id": 315,
+      "keep": false
+    },
+    {
+      "id": 316,
+      "keep": true
+    },
+    {
+      "id": 74,
+      "keep": false
+    },
+    {
+      "id": 333,
+      "keep": false
+    },
+    {
+      "id": 334,
+      "keep": false
+    },
+    {
+      "id": 337,
+      "keep": false
+    },
+    {
+      "id": 338,
+      "keep": false
+    },
+    {
+      "id": 87,
+      "keep": false
+    },
+    {
+      "id": 89,
+      "keep": false
+    },
+    {
+      "id": 91,
+      "keep": false
+    },
+    {
+      "id": 92,
+      "keep": true
+    },
+    {
+      "id": 95,
+      "keep": false
+    },
+    {
+      "id": 98,
+      "keep": false
+    },
+    {
+      "id": 99,
+      "keep": false
+    },
+    {
+      "id": 100,
+      "keep": false
+    },
+    {
+      "id": 101,
+      "keep": false
+    },
+    {
+      "id": 364,
+      "keep": true
+    },
+    {
+      "id": 368,
+      "keep": false
+    },
+    {
+      "id": 369,
+      "keep": false
+    },
+    {
+      "id": 370,
+      "keep": true
+    },
+    {
+      "id": 375,
+      "keep": false
+    },
+    {
+      "id": 377,
+      "keep": false
+    },
+    {
+      "id": 135,
+      "keep": true
+    },
+    {
+      "id": 136,
+      "keep": true
+    },
+    {
+      "id": 137,
+      "keep": true
+    },
+    {
+      "id": 138,
+      "keep": true
+    },
+    {
+      "id": 139,
+      "keep": true
+    },
+    {
+      "id": 394,
+      "keep": true
+    },
+    {
+      "id": 405,
+      "keep": false
+    },
+    {
+      "id": 406,
+      "keep": false
+    },
+    {
+      "id": 407,
+      "keep": true
+    },
+    {
+      "id": 153,
+      "keep": false
+    },
+    {
+      "id": 411,
+      "keep": false
+    },
+    {
+      "id": 156,
+      "keep": false
+    },
+    {
+      "id": 412,
+      "keep": true
+    },
+    {
+      "id": 413,
+      "keep": true
+    },
+    {
+      "id": 415,
+      "keep": true
+    },
+    {
+      "id": 417,
+      "keep": true
+    },
+    {
+      "id": 418,
+      "keep": true
+    },
+    {
+      "id": 419,
+      "keep": true
+    },
+    {
+      "id": 420,
+      "keep": true
+    },
+    {
+      "id": 165,
+      "keep": true
+    },
+    {
+      "id": 166,
+      "keep": true
+    },
+    {
+      "id": 422,
+      "keep": true
+    },
+    {
+      "id": 423,
+      "keep": true
+    },
+    {
+      "id": 424,
+      "keep": true
+    },
+    {
+      "id": 425,
+      "keep": true
+    },
+    {
+      "id": 427,
+      "keep": true
+    },
+    {
+      "id": 428,
+      "keep": true
+    },
+    {
+      "id": 429,
+      "keep": false
+    },
+    {
+      "id": 174,
+      "keep": false
+    },
+    {
+      "id": 431,
+      "keep": false
+    },
+    {
+      "id": 176,
+      "keep": false
+    },
+    {
+      "id": 177,
+      "keep": true
+    },
+    {
+      "id": 432,
+      "keep": true
+    },
+    {
+      "id": 179,
+      "keep": true
+    },
+    {
+      "id": 434,
+      "keep": true
+    },
+    {
+      "id": 181,
+      "keep": true
+    },
+    {
+      "id": 182,
+      "keep": false
+    },
+    {
+      "id": 435,
+      "keep": true
+    },
+    {
+      "id": 195,
+      "keep": false
+    },
+    {
+      "id": 196,
+      "keep": true
+    },
+    {
+      "id": 198,
+      "keep": false
+    },
+    {
+      "id": 203,
+      "keep": true
+    },
+    {
+      "id": 204,
+      "keep": true
+    },
+    {
+      "id": 206,
+      "keep": false
+    },
+    {
+      "id": 212,
+      "keep": true
+    },
+    {
+      "id": 214,
+      "keep": true
+    },
+    {
+      "id": 223,
+      "keep": true
+    },
+    {
+      "id": 224,
+      "keep": false
+    },
+    {
+      "id": 225,
+      "keep": true
+    },
+    {
+      "id": 226,
+      "keep": false
+    },
+    {
+      "id": 229,
+      "keep": false
+    },
+    {
+      "id": 232,
+      "keep": true
+    },
+    {
+      "id": 233,
+      "keep": false
+    },
+    {
+      "id": 234,
+      "keep": false
+    },
+    {
+      "id": 235,
+      "keep": true
+    },
+    {
+      "id": 237,
+      "keep": true
+    },
+    {
+      "id": 241,
+      "keep": true
+    },
+    {
+      "id": 244,
+      "keep": false
+    },
+    {
+      "id": 245,
+      "keep": true
+    },
+    {
+      "id": 247,
+      "keep": false
+    },
+    {
+      "id": 248,
+      "keep": true
+    },
+    {
+      "id": 249,
+      "keep": true
+    },
+    {
+      "id": 254,
+      "keep": true
+    }
+  ],
+  "attempts": [
+    {
+      "input_sha256": "7ae689f8729c5d50a44f49f8de97a57fb030aea86108a36273a31c8a122dea18",
+      "request_sha256": "68c0e5ab351019a23ba2732573e3b339990a257ab7a41a5434e323827475711b",
+      "ids": [
+        1,
+        2,
+        12,
+        13,
+        14,
+        15,
+        22,
+        25,
+        27,
+        29,
+        30,
+        31,
+        32,
+        39,
+        40,
+        42,
+        46,
+        54,
+        56,
+        59,
+        74,
+        87,
+        89,
+        91,
+        92,
+        95,
+        98,
+        99,
+        100,
+        101,
+        135,
+        136,
+        137,
+        138,
+        139,
+        153,
+        156,
+        165,
+        166,
+        174,
+        176,
+        177,
+        179,
+        181,
+        182,
+        195,
+        196,
+        198,
+        203,
+        204,
+        206,
+        212,
+        214,
+        223,
+        224,
+        225,
+        226,
+        229,
+        232,
+        233,
+        234,
+        235,
+        237,
+        241,
+        244,
+        245,
+        247,
+        248,
+        249,
+        254,
+        266,
+        272,
+        273,
+        275,
+        287,
+        292,
+        293,
+        295,
+        296,
+        300,
+        303,
+        310,
+        312,
+        315,
+        316,
+        333,
+        334,
+        337,
+        338,
+        364,
+        368,
+        369,
+        370,
+        375,
+        377,
+        394,
+        405,
+        406,
+        407,
+        411,
+        412,
+        413,
+        415,
+        417,
+        418,
+        419,
+        420,
+        422,
+        423,
+        424,
+        425,
+        427,
+        428,
+        429,
+        431,
+        432,
+        434,
+        435
+      ],
+      "seconds": 12.29,
+      "finish": "stop",
+      "usage": {
+        "completion_tokens": 1155,
+        "prompt_tokens": 4939,
+        "total_tokens": 6094,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null
+        },
+        "prompt_tokens_details": null
+      },
+      "response": "{\"results\":[{\"id\":1,\"keep\":true},{\"id\":2,\"keep\":true},{\"id\":12,\"keep\":true},{\"id\":13,\"keep\":true},{\"id\":14,\"keep\":true},{\"id\":15,\"keep\":true},{\"id\":22,\"keep\":true},{\"id\":25,\"keep\":true},{\"id\":27,\"keep\":true},{\"id\":29,\"keep\":true},{\"id\":30,\"keep\":true},{\"id\":31,\"keep\":true},{\"id\":32,\"keep\":false},{\"id\":39,\"keep\":false},{\"id\":40,\"keep\":false},{\"id\":42,\"keep\":false},{\"id\":46,\"keep\":false},{\"id\":54,\"keep\":false},{\"id\":56,\"keep\":false},{\"id\":59,\"keep\":false},{\"id\":74,\"keep\":false},{\"id\":87,\"keep\":false},{\"id\":89,\"keep\":false},{\"id\":91,\"keep\":false},{\"id\":92,\"keep\":true},{\"id\":95,\"keep\":false},{\"id\":98,\"keep\":false},{\"id\":99,\"keep\":false},{\"id\":100,\"keep\":false},{\"id\":101,\"keep\":false},{\"id\":135,\"keep\":true},{\"id\":136,\"keep\":true},{\"id\":137,\"keep\":true},{\"id\":138,\"keep\":true},{\"id\":139,\"keep\":true},{\"id\":153,\"keep\":false},{\"id\":156,\"keep\":false},{\"id\":165,\"keep\":true},{\"id\":166,\"keep\":true},{\"id\":174,\"keep\":false},{\"id\":176,\"keep\":false},{\"id\":177,\"keep\":true},{\"id\":179,\"keep\":true},{\"id\":181,\"keep\":true},{\"id\":182,\"keep\":false},{\"id\":195,\"keep\":false},{\"id\":196,\"keep\":true},{\"id\":198,\"keep\":false},{\"id\":203,\"keep\":true},{\"id\":204,\"keep\":true},{\"id\":206,\"keep\":false},{\"id\":212,\"keep\":true},{\"id\":214,\"keep\":true},{\"id\":223,\"keep\":true},{\"id\":224,\"keep\":false},{\"id\":225,\"keep\":true},{\"id\":226,\"keep\":false},{\"id\":229,\"keep\":false},{\"id\":232,\"keep\":true},{\"id\":233,\"keep\":false},{\"id\":234,\"keep\":false},{\"id\":235,\"keep\":true},{\"id\":237,\"keep\":true},{\"id\":241,\"keep\":true},{\"id\":244,\"keep\":false},{\"id\":245,\"keep\":true},{\"id\":247,\"keep\":false},{\"id\":248,\"keep\":true},{\"id\":249,\"keep\":true},{\"id\":254,\"keep\":true},{\"id\":266,\"keep\":false},{\"id\":272,\"keep\":false},{\"id\":273,\"keep\":false},{\"id\":275,\"keep\":false},{\"id\":287,\"keep\":false},{\"id\":292,\"keep\":false},{\"id\":293,\"keep\":false},{\"id\":295,\"keep\":false},{\"id\":296,\"keep\":false},{\"id\":300,\"keep\":true},{\"id\":303,\"keep\":false},{\"id\":310,\"keep\":false},{\"id\":312,\"keep\":false},{\"id\":315,\"keep\":false},{\"id\":316,\"keep\":true},{\"id\":333,\"keep\":false},{\"id\":334,\"keep\":false},{\"id\":337,\"keep\":false},{\"id\":338,\"keep\":false},{\"id\":364,\"keep\":true},{\"id\":368,\"keep\":false},{\"id\":369,\"keep\":false},{\"id\":370,\"keep\":true},{\"id\":375,\"keep\":false},{\"id\":377,\"keep\":false},{\"id\":394,\"keep\":true},{\"id\":405,\"keep\":false},{\"id\":406,\"keep\":false},{\"id\":407,\"keep\":true},{\"id\":411,\"keep\":false},{\"id\":412,\"keep\":true},{\"id\":413,\"keep\":true},{\"id\":415,\"keep\":true},{\"id\":417,\"keep\":true},{\"id\":418,\"keep\":true},{\"id\":419,\"keep\":true},{\"id\":420,\"keep\":true},{\"id\":422,\"keep\":true},{\"id\":423,\"keep\":true},{\"id\":424,\"keep\":true},{\"id\":425,\"keep\":true},{\"id\":427,\"keep\":true},{\"id\":428,\"keep\":true},{\"id\":429,\"keep\":false},{\"id\":431,\"keep\":false},{\"id\":432,\"keep\":true},{\"id\":434,\"keep\":true},{\"id\":435,\"keep\":true}]}",
+      "model": "qwen4-35b-a3b",
+      "extra": 0,
+      "unresolved": []
+    }
+  ]
+}

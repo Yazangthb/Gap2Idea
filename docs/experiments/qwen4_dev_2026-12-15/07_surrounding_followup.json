@@ -1,0 +1,39 @@
+{
+  "plan": "43dbdacbda159c9f05da3071a137d5974a0a3d79207e6b02207d2da01ebe90ff",
+  "ids": [
+    25
+  ],
+  "decisions": [
+    {
+      "id": 25,
+      "keep": false
+    }
+  ],
+  "attempts": [
+    {
+      "input_sha256": "9651fd53544e6c7493775ca10121db8f2c564354f6f433282ecbe13fbb39c841",
+      "request_sha256": "2825d3b7dc098cd21ac8f66b11e724a47861bc3948daa913ee85917899082285",
+      "ids": [
+        25
+      ],
+      "seconds": 0.45,
+      "finish": "stop",
+      "usage": {
+        "completion_tokens": 14,
+        "prompt_tokens": 622,
+        "total_tokens": 636,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null
+        },
+        "prompt_tokens_details": null
+      },
+      "response": "{\"results\":[{\"id\":25,\"keep\":false}]}",
+      "model": "qwen4-35b-a3b",
+      "extra": 0,
+      "unresolved": []
+    }
+  ]
+}

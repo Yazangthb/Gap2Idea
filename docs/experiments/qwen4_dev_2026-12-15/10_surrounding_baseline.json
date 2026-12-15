@@ -1,0 +1,564 @@
+{
+  "plan": "43dbdacbda159c9f05da3071a137d5974a0a3d79207e6b02207d2da01ebe90ff",
+  "ids": [
+    3,
+    10,
+    15,
+    20,
+    21,
+    24,
+    25,
+    26,
+    28,
+    29,
+    30,
+    31,
+    32,
+    34,
+    35,
+    37,
+    38,
+    39,
+    41,
+    42,
+    43,
+    44,
+    45,
+    47,
+    49,
+    51,
+    52,
+    54,
+    56,
+    60,
+    61,
+    62,
+    67,
+    69,
+    71,
+    72,
+    73,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    99,
+    113,
+    118,
+    147,
+    156,
+    166,
+    182,
+    187,
+    188,
+    190,
+    239,
+    240,
+    241,
+    258,
+    262,
+    281,
+    282,
+    286,
+    289,
+    290,
+    291,
+    295,
+    297,
+    298,
+    303,
+    306,
+    307,
+    350,
+    352,
+    353,
+    359,
+    360,
+    361,
+    367,
+    384,
+    391,
+    400
+  ],
+  "decisions": [
+    {
+      "id": 3,
+      "keep": true
+    },
+    {
+      "id": 262,
+      "keep": false
+    },
+    {
+      "id": 10,
+      "keep": false
+    },
+    {
+      "id": 15,
+      "keep": false
+    },
+    {
+      "id": 20,
+      "keep": false
+    },
+    {
+      "id": 21,
+      "keep": false
+    },
+    {
+      "id": 24,
+      "keep": true
+    },
+    {
+      "id": 25,
+      "keep": true
+    },
+    {
+      "id": 26,
+      "keep": false
+    },
+    {
+      "id": 281,
+      "keep": false
+    },
+    {
+      "id": 28,
+      "keep": false
+    },
+    {
+      "id": 29,
+      "keep": true
+    },
+    {
+      "id": 30,
+      "keep": true
+    },
+    {
+      "id": 31,
+      "keep": true
+    },
+    {
+      "id": 32,
+      "keep": true
+    },
+    {
+      "id": 282,
+      "keep": false
+    },
+    {
+      "id": 34,
+      "keep": true
+    },
+    {
+      "id": 35,
+      "keep": true
+    },
+    {
+      "id": 286,
+      "keep": false
+    },
+    {
+      "id": 37,
+      "keep": true
+    },
+    {
+      "id": 38,
+      "keep": true
+    },
+    {
+      "id": 39,
+      "keep": true
+    },
+    {
+      "id": 289,
+      "keep": true
+    },
+    {
+      "id": 41,
+      "keep": true
+    },
+    {
+      "id": 42,
+      "keep": true
+    },
+    {
+      "id": 43,
+      "keep": true
+    },
+    {
+      "id": 44,
+      "keep": true
+    },
+    {
+      "id": 45,
+      "keep": true
+    },
+    {
+      "id": 295,
+      "keep": false
+    },
+    {
+      "id": 47,
+      "keep": true
+    },
+    {
+      "id": 297,
+      "keep": false
+    },
+    {
+      "id": 49,
+      "keep": true
+    },
+    {
+      "id": 298,
+      "keep": false
+    },
+    {
+      "id": 51,
+      "keep": true
+    },
+    {
+      "id": 52,
+      "keep": false
+    },
+    {
+      "id": 303,
+      "keep": false
+    },
+    {
+      "id": 54,
+      "keep": true
+    },
+    {
+      "id": 306,
+      "keep": true
+    },
+    {
+      "id": 56,
+      "keep": true
+    },
+    {
+      "id": 307,
+      "keep": true
+    },
+    {
+      "id": 60,
+      "keep": true
+    },
+    {
+      "id": 61,
+      "keep": true
+    },
+    {
+      "id": 62,
+      "keep": false
+    },
+    {
+      "id": 67,
+      "keep": true
+    },
+    {
+      "id": 69,
+      "keep": false
+    },
+    {
+      "id": 71,
+      "keep": true
+    },
+    {
+      "id": 72,
+      "keep": true
+    },
+    {
+      "id": 73,
+      "keep": true
+    },
+    {
+      "id": 80,
+      "keep": true
+    },
+    {
+      "id": 81,
+      "keep": true
+    },
+    {
+      "id": 82,
+      "keep": false
+    },
+    {
+      "id": 83,
+      "keep": true
+    },
+    {
+      "id": 84,
+      "keep": true
+    },
+    {
+      "id": 85,
+      "keep": true
+    },
+    {
+      "id": 86,
+      "keep": true
+    },
+    {
+      "id": 87,
+      "keep": true
+    },
+    {
+      "id": 88,
+      "keep": true
+    },
+    {
+      "id": 89,
+      "keep": true
+    },
+    {
+      "id": 350,
+      "keep": false
+    },
+    {
+      "id": 352,
+      "keep": true
+    },
+    {
+      "id": 353,
+      "keep": true
+    },
+    {
+      "id": 99,
+      "keep": false
+    },
+    {
+      "id": 359,
+      "keep": false
+    },
+    {
+      "id": 360,
+      "keep": false
+    },
+    {
+      "id": 361,
+      "keep": false
+    },
+    {
+      "id": 367,
+      "keep": false
+    },
+    {
+      "id": 113,
+      "keep": false
+    },
+    {
+      "id": 118,
+      "keep": false
+    },
+    {
+      "id": 384,
+      "keep": false
+    },
+    {
+      "id": 391,
+      "keep": false
+    },
+    {
+      "id": 400,
+      "keep": false
+    },
+    {
+      "id": 147,
+      "keep": false
+    },
+    {
+      "id": 156,
+      "keep": false
+    },
+    {
+      "id": 166,
+      "keep": false
+    },
+    {
+      "id": 290,
+      "keep": true
+    },
+    {
+      "id": 182,
+      "keep": false
+    },
+    {
+      "id": 291,
+      "keep": false
+    },
+    {
+      "id": 187,
+      "keep": false
+    },
+    {
+      "id": 188,
+      "keep": false
+    },
+    {
+      "id": 190,
+      "keep": false
+    },
+    {
+      "id": 239,
+      "keep": false
+    },
+    {
+      "id": 240,
+      "keep": false
+    },
+    {
+      "id": 241,
+      "keep": false
+    },
+    {
+      "id": 258,
+      "keep": false
+    }
+  ],
+  "attempts": [
+    {
+      "input_sha256": "2109fb583a68883ec778f3047f40a01940860cbade5d87f9e8cd6a9b22273a5b",
+      "request_sha256": "51522740dc48ef518455c9b15519870c1c0f873a7d0c9c01172023eef862171f",
+      "ids": [
+        3,
+        10,
+        15,
+        20,
+        21,
+        24,
+        25,
+        26,
+        28,
+        29,
+        30,
+        31,
+        32,
+        34,
+        35,
+        37,
+        38,
+        39,
+        41,
+        42,
+        43,
+        44,
+        45,
+        47,
+        49,
+        51,
+        52,
+        54,
+        56,
+        60,
+        61,
+        62,
+        67,
+        69,
+        71,
+        72,
+        73,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        99,
+        113,
+        118,
+        147,
+        156,
+        166,
+        182,
+        187,
+        188,
+        190,
+        239,
+        240,
+        241,
+        258,
+        262,
+        281,
+        282,
+        286,
+        289,
+        290,
+        291,
+        295,
+        297,
+        298,
+        303,
+        306,
+        307,
+        350,
+        352,
+        353,
+        359,
+        360,
+        361,
+        367,
+        384,
+        391,
+        400
+      ],
+      "seconds": 6.78,
+      "finish": "stop",
+      "usage": {
+        "completion_tokens": 786,
+        "prompt_tokens": 12605,
+        "total_tokens": 13391,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null
+        },
+        "prompt_tokens_details": null
+      },
+      "response": "{\"results\":[{\"id\":3,\"keep\":true},{\"id\":10,\"keep\":false},{\"id\":15,\"keep\":false},{\"id\":20,\"keep\":false},{\"id\":21,\"keep\":false},{\"id\":24,\"keep\":true},{\"id\":25,\"keep\":true},{\"id\":26,\"keep\":false},{\"id\":28,\"keep\":false},{\"id\":29,\"keep\":true},{\"id\":30,\"keep\":true},{\"id\":31,\"keep\":true},{\"id\":32,\"keep\":true},{\"id\":34,\"keep\":true},{\"id\":35,\"keep\":true},{\"id\":37,\"keep\":true},{\"id\":38,\"keep\":true},{\"id\":39,\"keep\":true},{\"id\":41,\"keep\":true},{\"id\":42,\"keep\":true},{\"id\":43,\"keep\":true},{\"id\":44,\"keep\":true},{\"id\":45,\"keep\":true},{\"id\":47,\"keep\":true},{\"id\":49,\"keep\":true},{\"id\":51,\"keep\":true},{\"id\":52,\"keep\":false},{\"id\":54,\"keep\":true},{\"id\":56,\"keep\":true},{\"id\":60,\"keep\":true},{\"id\":61,\"keep\":true},{\"id\":62,\"keep\":false},{\"id\":67,\"keep\":true},{\"id\":69,\"keep\":false},{\"id\":71,\"keep\":true},{\"id\":72,\"keep\":true},{\"id\":73,\"keep\":true},{\"id\":80,\"keep\":true},{\"id\":81,\"keep\":true},{\"id\":82,\"keep\":false},{\"id\":83,\"keep\":true},{\"id\":84,\"keep\":true},{\"id\":85,\"keep\":true},{\"id\":86,\"keep\":true},{\"id\":87,\"keep\":true},{\"id\":88,\"keep\":true},{\"id\":89,\"keep\":true},{\"id\":99,\"keep\":false},{\"id\":113,\"keep\":false},{\"id\":118,\"keep\":false},{\"id\":147,\"keep\":false},{\"id\":156,\"keep\":false},{\"id\":166,\"keep\":false},{\"id\":182,\"keep\":false},{\"id\":187,\"keep\":false},{\"id\":188,\"keep\":false},{\"id\":190,\"keep\":false},{\"id\":239,\"keep\":false},{\"id\":240,\"keep\":false},{\"id\":241,\"keep\":false},{\"id\":262,\"keep\":false},{\"id\":281,\"keep\":false},{\"id\":282,\"keep\":false},{\"id\":286,\"keep\":false},{\"id\":289,\"keep\":true},{\"id\":290,\"keep\":true},{\"id\":291,\"keep\":false},{\"id\":295,\"keep\":false},{\"id\":297,\"keep\":false},{\"id\":298,\"keep\":false},{\"id\":303,\"keep\":false},{\"id\":306,\"keep\":true},{\"id\":307,\"keep\":true},{\"id\":350,\"keep\":false},{\"id\":352,\"keep\":true},{\"id\":353,\"keep\":true},{\"id\":359,\"keep\":false},{\"id\":360,\"keep\":false},{\"id\":361,\"keep\":false},{\"id\":367,\"keep\":false},{\"id\":384,\"keep\":false},{\"id\":391,\"keep\":false},{\"id\":400,\"keep\":false}]}",
+      "model": "qwen4-35b-a3b",
+      "extra": 0,
+      "unresolved": [
+        258
+      ]
+    },
+    {
+      "input_sha256": "a093ab14c876770e88f753704f493b67a18a4b8380496204caf229344fdb96fd",
+      "request_sha256": "d684dc9c6319ce18866c10ae6cf39015a8d004806f26bb098a0bcb188b1daf9f",
+      "ids": [
+        258
+      ],
+      "seconds": 0.54,
+      "finish": "stop",
+      "usage": {
+        "completion_tokens": 15,
+        "prompt_tokens": 556,
+        "total_tokens": 571,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null
+        },
+        "prompt_tokens_details": null
+      },
+      "response": "{\"results\":[{\"id\":258,\"keep\":false}]}",
+      "model": "qwen4-35b-a3b",
+      "extra": 0,
+      "unresolved": []
+    }
+  ]
+}

@@ -1,0 +1,261 @@
+{
+  "plan": "43dbdacbda159c9f05da3071a137d5974a0a3d79207e6b02207d2da01ebe90ff",
+  "ids": [
+    2,
+    3,
+    9,
+    10,
+    25,
+    32,
+    45,
+    96,
+    109,
+    118,
+    122,
+    126,
+    130,
+    147,
+    148,
+    151,
+    152,
+    153,
+    154,
+    159,
+    163,
+    164,
+    166,
+    167,
+    168,
+    170,
+    171,
+    189,
+    190,
+    195,
+    196,
+    200,
+    201,
+    202,
+    203,
+    392,
+    438,
+    461
+  ],
+  "decisions": [
+    {
+      "id": 2,
+      "keep": true
+    },
+    {
+      "id": 3,
+      "keep": true
+    },
+    {
+      "id": 130,
+      "keep": false
+    },
+    {
+      "id": 392,
+      "keep": false
+    },
+    {
+      "id": 9,
+      "keep": true
+    },
+    {
+      "id": 10,
+      "keep": false
+    },
+    {
+      "id": 147,
+      "keep": false
+    },
+    {
+      "id": 148,
+      "keep": true
+    },
+    {
+      "id": 151,
+      "keep": true
+    },
+    {
+      "id": 152,
+      "keep": true
+    },
+    {
+      "id": 153,
+      "keep": true
+    },
+    {
+      "id": 154,
+      "keep": true
+    },
+    {
+      "id": 25,
+      "keep": true
+    },
+    {
+      "id": 159,
+      "keep": false
+    },
+    {
+      "id": 32,
+      "keep": true
+    },
+    {
+      "id": 163,
+      "keep": true
+    },
+    {
+      "id": 164,
+      "keep": true
+    },
+    {
+      "id": 166,
+      "keep": true
+    },
+    {
+      "id": 167,
+      "keep": true
+    },
+    {
+      "id": 168,
+      "keep": true
+    },
+    {
+      "id": 170,
+      "keep": true
+    },
+    {
+      "id": 171,
+      "keep": true
+    },
+    {
+      "id": 45,
+      "keep": true
+    },
+    {
+      "id": 438,
+      "keep": false
+    },
+    {
+      "id": 189,
+      "keep": true
+    },
+    {
+      "id": 190,
+      "keep": true
+    },
+    {
+      "id": 195,
+      "keep": false
+    },
+    {
+      "id": 196,
+      "keep": false
+    },
+    {
+      "id": 200,
+      "keep": false
+    },
+    {
+      "id": 201,
+      "keep": true
+    },
+    {
+      "id": 202,
+      "keep": false
+    },
+    {
+      "id": 203,
+      "keep": true
+    },
+    {
+      "id": 461,
+      "keep": false
+    },
+    {
+      "id": 96,
+      "keep": false
+    },
+    {
+      "id": 109,
+      "keep": false
+    },
+    {
+      "id": 118,
+      "keep": false
+    },
+    {
+      "id": 122,
+      "keep": false
+    },
+    {
+      "id": 126,
+      "keep": false
+    }
+  ],
+  "attempts": [
+    {
+      "input_sha256": "a78645eb87246bb1b7fc89b021facb0aee17f6f2c3aacb3bbe982dccde005a63",
+      "request_sha256": "3fac2fdbfa709a7845ab5342b8d4494745b4091db8880fdfeff34e513b06f167",
+      "ids": [
+        2,
+        3,
+        9,
+        10,
+        25,
+        32,
+        45,
+        96,
+        109,
+        118,
+        122,
+        126,
+        130,
+        147,
+        148,
+        151,
+        152,
+        153,
+        154,
+        159,
+        163,
+        164,
+        166,
+        167,
+        168,
+        170,
+        171,
+        189,
+        190,
+        195,
+        196,
+        200,
+        201,
+        202,
+        203,
+        392,
+        438,
+        461
+      ],
+      "seconds": 5.6,
+      "finish": "stop",
+      "usage": {
+        "completion_tokens": 374,
+        "prompt_tokens": 5309,
+        "total_tokens": 5683,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null
+        },
+        "prompt_tokens_details": null
+      },
+      "response": "{\"results\":[{\"id\":2,\"keep\":true},{\"id\":3,\"keep\":true},{\"id\":9,\"keep\":true},{\"id\":10,\"keep\":false},{\"id\":25,\"keep\":true},{\"id\":32,\"keep\":true},{\"id\":45,\"keep\":true},{\"id\":96,\"keep\":false},{\"id\":109,\"keep\":false},{\"id\":118,\"keep\":false},{\"id\":122,\"keep\":false},{\"id\":126,\"keep\":false},{\"id\":130,\"keep\":false},{\"id\":147,\"keep\":false},{\"id\":148,\"keep\":true},{\"id\":151,\"keep\":true},{\"id\":152,\"keep\":true},{\"id\":153,\"keep\":true},{\"id\":154,\"keep\":true},{\"id\":159,\"keep\":false},{\"id\":163,\"keep\":true},{\"id\":164,\"keep\":true},{\"id\":166,\"keep\":true},{\"id\":167,\"keep\":true},{\"id\":168,\"keep\":true},{\"id\":170,\"keep\":true},{\"id\":171,\"keep\":true},{\"id\":189,\"keep\":true},{\"id\":190,\"keep\":true},{\"id\":195,\"keep\":false},{\"id\":196,\"keep\":false},{\"id\":200,\"keep\":false},{\"id\":201,\"keep\":true},{\"id\":202,\"keep\":false},{\"id\":203,\"keep\":true},{\"id\":392,\"keep\":false},{\"id\":438,\"keep\":false},{\"id\":461,\"keep\":false}]}",
+      "model": "qwen4-35b-a3b",
+      "extra": 0,
+      "unresolved": []
+    }
+  ]
+}

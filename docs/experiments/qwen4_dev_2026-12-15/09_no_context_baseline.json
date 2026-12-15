@@ -1,0 +1,345 @@
+{
+  "plan": "43dbdacbda159c9f05da3071a137d5974a0a3d79207e6b02207d2da01ebe90ff",
+  "ids": [
+    4,
+    14,
+    20,
+    21,
+    22,
+    45,
+    61,
+    62,
+    63,
+    69,
+    78,
+    105,
+    135,
+    138,
+    156,
+    168,
+    180,
+    186,
+    188,
+    189,
+    190,
+    195,
+    197,
+    198,
+    205,
+    208,
+    209,
+    210,
+    212,
+    213,
+    214,
+    222,
+    225,
+    228,
+    234,
+    236,
+    238,
+    241,
+    242,
+    243,
+    246,
+    247,
+    248,
+    250,
+    252,
+    263,
+    264,
+    266,
+    267,
+    268,
+    269,
+    276
+  ],
+  "decisions": [
+    {
+      "id": 4,
+      "keep": true
+    },
+    {
+      "id": 135,
+      "keep": true
+    },
+    {
+      "id": 263,
+      "keep": false
+    },
+    {
+      "id": 264,
+      "keep": false
+    },
+    {
+      "id": 138,
+      "keep": true
+    },
+    {
+      "id": 266,
+      "keep": false
+    },
+    {
+      "id": 267,
+      "keep": true
+    },
+    {
+      "id": 268,
+      "keep": true
+    },
+    {
+      "id": 14,
+      "keep": false
+    },
+    {
+      "id": 269,
+      "keep": true
+    },
+    {
+      "id": 20,
+      "keep": true
+    },
+    {
+      "id": 21,
+      "keep": true
+    },
+    {
+      "id": 22,
+      "keep": true
+    },
+    {
+      "id": 276,
+      "keep": false
+    },
+    {
+      "id": 156,
+      "keep": false
+    },
+    {
+      "id": 168,
+      "keep": false
+    },
+    {
+      "id": 45,
+      "keep": true
+    },
+    {
+      "id": 180,
+      "keep": false
+    },
+    {
+      "id": 186,
+      "keep": false
+    },
+    {
+      "id": 188,
+      "keep": false
+    },
+    {
+      "id": 61,
+      "keep": true
+    },
+    {
+      "id": 62,
+      "keep": true
+    },
+    {
+      "id": 63,
+      "keep": false
+    },
+    {
+      "id": 189,
+      "keep": false
+    },
+    {
+      "id": 190,
+      "keep": false
+    },
+    {
+      "id": 195,
+      "keep": false
+    },
+    {
+      "id": 69,
+      "keep": true
+    },
+    {
+      "id": 197,
+      "keep": false
+    },
+    {
+      "id": 198,
+      "keep": false
+    },
+    {
+      "id": 205,
+      "keep": false
+    },
+    {
+      "id": 78,
+      "keep": false
+    },
+    {
+      "id": 208,
+      "keep": false
+    },
+    {
+      "id": 209,
+      "keep": true
+    },
+    {
+      "id": 210,
+      "keep": true
+    },
+    {
+      "id": 212,
+      "keep": false
+    },
+    {
+      "id": 213,
+      "keep": true
+    },
+    {
+      "id": 214,
+      "keep": false
+    },
+    {
+      "id": 222,
+      "keep": false
+    },
+    {
+      "id": 225,
+      "keep": false
+    },
+    {
+      "id": 228,
+      "keep": false
+    },
+    {
+      "id": 105,
+      "keep": false
+    },
+    {
+      "id": 234,
+      "keep": true
+    },
+    {
+      "id": 236,
+      "keep": false
+    },
+    {
+      "id": 238,
+      "keep": false
+    },
+    {
+      "id": 241,
+      "keep": false
+    },
+    {
+      "id": 242,
+      "keep": false
+    },
+    {
+      "id": 243,
+      "keep": false
+    },
+    {
+      "id": 246,
+      "keep": false
+    },
+    {
+      "id": 247,
+      "keep": false
+    },
+    {
+      "id": 248,
+      "keep": false
+    },
+    {
+      "id": 250,
+      "keep": true
+    },
+    {
+      "id": 252,
+      "keep": false
+    }
+  ],
+  "attempts": [
+    {
+      "input_sha256": "b3ae0a2a52b8cc48b76cd113c9a22ec4a52a9b7a624911063fd5080e01b05598",
+      "request_sha256": "cfeeb6eb0fa0ed74d01c5f5c5fa757323a5e200f48ef121c5d24326a7cf5b9dc",
+      "ids": [
+        4,
+        14,
+        20,
+        21,
+        22,
+        45,
+        61,
+        62,
+        63,
+        69,
+        78,
+        105,
+        135,
+        138,
+        156,
+        168,
+        180,
+        186,
+        188,
+        189,
+        190,
+        195,
+        197,
+        198,
+        205,
+        208,
+        209,
+        210,
+        212,
+        213,
+        214,
+        222,
+        225,
+        228,
+        234,
+        236,
+        238,
+        241,
+        242,
+        243,
+        246,
+        247,
+        248,
+        250,
+        252,
+        263,
+        264,
+        266,
+        267,
+        268,
+        269,
+        276
+      ],
+      "seconds": 7.31,
+      "finish": "stop",
+      "usage": {
+        "completion_tokens": 513,
+        "prompt_tokens": 2290,
+        "total_tokens": 2803,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null
+        },
+        "prompt_tokens_details": null
+      },
+      "response": "{\"results\":[{\"id\":4,\"keep\":true},{\"id\":14,\"keep\":false},{\"id\":20,\"keep\":true},{\"id\":21,\"keep\":true},{\"id\":22,\"keep\":true},{\"id\":45,\"keep\":true},{\"id\":61,\"keep\":true},{\"id\":62,\"keep\":true},{\"id\":63,\"keep\":false},{\"id\":69,\"keep\":true},{\"id\":78,\"keep\":false},{\"id\":105,\"keep\":false},{\"id\":135,\"keep\":true},{\"id\":138,\"keep\":true},{\"id\":156,\"keep\":false},{\"id\":168,\"keep\":false},{\"id\":180,\"keep\":false},{\"id\":186,\"keep\":false},{\"id\":188,\"keep\":false},{\"id\":189,\"keep\":false},{\"id\":190,\"keep\":false},{\"id\":195,\"keep\":false},{\"id\":197,\"keep\":false},{\"id\":198,\"keep\":false},{\"id\":205,\"keep\":false},{\"id\":208,\"keep\":false},{\"id\":209,\"keep\":true},{\"id\":210,\"keep\":true},{\"id\":212,\"keep\":false},{\"id\":213,\"keep\":true},{\"id\":214,\"keep\":false},{\"id\":222,\"keep\":false},{\"id\":225,\"keep\":false},{\"id\":228,\"keep\":false},{\"id\":234,\"keep\":true},{\"id\":236,\"keep\":false},{\"id\":238,\"keep\":false},{\"id\":241,\"keep\":false},{\"id\":242,\"keep\":false},{\"id\":243,\"keep\":false},{\"id\":246,\"keep\":false},{\"id\":247,\"keep\":false},{\"id\":248,\"keep\":false},{\"id\":250,\"keep\":true},{\"id\":252,\"keep\":false},{\"id\":263,\"keep\":false},{\"id\":264,\"keep\":false},{\"id\":266,\"keep\":false},{\"id\":267,\"keep\":true},{\"id\":268,\"keep\":true},{\"id\":269,\"keep\":true},{\"id\":276,\"keep\":false}]}",
+      "model": "qwen4-35b-a3b",
+      "extra": 0,
+      "unresolved": []
+    }
+  ]
+}

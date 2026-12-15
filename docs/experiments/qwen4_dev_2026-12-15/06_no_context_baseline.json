@@ -1,0 +1,459 @@
+{
+  "plan": "43dbdacbda159c9f05da3071a137d5974a0a3d79207e6b02207d2da01ebe90ff",
+  "ids": [
+    5,
+    12,
+    13,
+    18,
+    19,
+    22,
+    30,
+    32,
+    36,
+    39,
+    41,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    72,
+    95,
+    100,
+    115,
+    117,
+    121,
+    123,
+    124,
+    127,
+    135,
+    137,
+    138,
+    144,
+    146,
+    155,
+    159,
+    160,
+    163,
+    168,
+    169,
+    172,
+    173,
+    178,
+    184,
+    187,
+    188,
+    189,
+    190,
+    191,
+    192,
+    193,
+    194,
+    195,
+    196,
+    197,
+    198,
+    199,
+    200,
+    203,
+    204,
+    205,
+    206,
+    213,
+    215,
+    218,
+    220,
+    230,
+    231,
+    232,
+    234,
+    236,
+    238,
+    241,
+    244
+  ],
+  "decisions": [
+    {
+      "id": 5,
+      "keep": false
+    },
+    {
+      "id": 12,
+      "keep": true
+    },
+    {
+      "id": 13,
+      "keep": true
+    },
+    {
+      "id": 18,
+      "keep": true
+    },
+    {
+      "id": 19,
+      "keep": false
+    },
+    {
+      "id": 22,
+      "keep": false
+    },
+    {
+      "id": 30,
+      "keep": true
+    },
+    {
+      "id": 32,
+      "keep": false
+    },
+    {
+      "id": 36,
+      "keep": false
+    },
+    {
+      "id": 39,
+      "keep": true
+    },
+    {
+      "id": 41,
+      "keep": true
+    },
+    {
+      "id": 48,
+      "keep": true
+    },
+    {
+      "id": 49,
+      "keep": true
+    },
+    {
+      "id": 50,
+      "keep": true
+    },
+    {
+      "id": 51,
+      "keep": true
+    },
+    {
+      "id": 52,
+      "keep": true
+    },
+    {
+      "id": 53,
+      "keep": true
+    },
+    {
+      "id": 72,
+      "keep": false
+    },
+    {
+      "id": 95,
+      "keep": false
+    },
+    {
+      "id": 100,
+      "keep": false
+    },
+    {
+      "id": 115,
+      "keep": false
+    },
+    {
+      "id": 117,
+      "keep": false
+    },
+    {
+      "id": 121,
+      "keep": false
+    },
+    {
+      "id": 123,
+      "keep": false
+    },
+    {
+      "id": 124,
+      "keep": false
+    },
+    {
+      "id": 127,
+      "keep": false
+    },
+    {
+      "id": 135,
+      "keep": false
+    },
+    {
+      "id": 137,
+      "keep": false
+    },
+    {
+      "id": 138,
+      "keep": false
+    },
+    {
+      "id": 144,
+      "keep": false
+    },
+    {
+      "id": 146,
+      "keep": false
+    },
+    {
+      "id": 155,
+      "keep": false
+    },
+    {
+      "id": 159,
+      "keep": true
+    },
+    {
+      "id": 160,
+      "keep": true
+    },
+    {
+      "id": 163,
+      "keep": false
+    },
+    {
+      "id": 168,
+      "keep": false
+    },
+    {
+      "id": 169,
+      "keep": false
+    },
+    {
+      "id": 172,
+      "keep": false
+    },
+    {
+      "id": 173,
+      "keep": false
+    },
+    {
+      "id": 178,
+      "keep": false
+    },
+    {
+      "id": 184,
+      "keep": false
+    },
+    {
+      "id": 187,
+      "keep": true
+    },
+    {
+      "id": 188,
+      "keep": true
+    },
+    {
+      "id": 189,
+      "keep": true
+    },
+    {
+      "id": 190,
+      "keep": true
+    },
+    {
+      "id": 191,
+      "keep": true
+    },
+    {
+      "id": 192,
+      "keep": true
+    },
+    {
+      "id": 193,
+      "keep": true
+    },
+    {
+      "id": 194,
+      "keep": true
+    },
+    {
+      "id": 195,
+      "keep": true
+    },
+    {
+      "id": 196,
+      "keep": true
+    },
+    {
+      "id": 197,
+      "keep": true
+    },
+    {
+      "id": 198,
+      "keep": true
+    },
+    {
+      "id": 199,
+      "keep": true
+    },
+    {
+      "id": 200,
+      "keep": true
+    },
+    {
+      "id": 203,
+      "keep": false
+    },
+    {
+      "id": 204,
+      "keep": false
+    },
+    {
+      "id": 205,
+      "keep": false
+    },
+    {
+      "id": 206,
+      "keep": false
+    },
+    {
+      "id": 213,
+      "keep": false
+    },
+    {
+      "id": 215,
+      "keep": false
+    },
+    {
+      "id": 218,
+      "keep": false
+    },
+    {
+      "id": 220,
+      "keep": false
+    },
+    {
+      "id": 230,
+      "keep": false
+    },
+    {
+      "id": 231,
+      "keep": false
+    },
+    {
+      "id": 232,
+      "keep": false
+    },
+    {
+      "id": 234,
+      "keep": false
+    },
+    {
+      "id": 236,
+      "keep": false
+    },
+    {
+      "id": 238,
+      "keep": false
+    },
+    {
+      "id": 241,
+      "keep": false
+    },
+    {
+      "id": 244,
+      "keep": false
+    }
+  ],
+  "attempts": [
+    {
+      "input_sha256": "c0ae65a54f4f0fa220783931b1629b48d6b7af2811b1ba5c2f125915ede9e9b7",
+      "request_sha256": "37b15805914de6ca39adc571fe1e8e403cc3b4138d521b18203a37491e5df8cb",
+      "ids": [
+        5,
+        12,
+        13,
+        18,
+        19,
+        22,
+        30,
+        32,
+        36,
+        39,
+        41,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        72,
+        95,
+        100,
+        115,
+        117,
+        121,
+        123,
+        124,
+        127,
+        135,
+        137,
+        138,
+        144,
+        146,
+        155,
+        159,
+        160,
+        163,
+        168,
+        169,
+        172,
+        173,
+        178,
+        184,
+        187,
+        188,
+        189,
+        190,
+        191,
+        192,
+        193,
+        194,
+        195,
+        196,
+        197,
+        198,
+        199,
+        200,
+        203,
+        204,
+        205,
+        206,
+        213,
+        215,
+        218,
+        220,
+        230,
+        231,
+        232,
+        234,
+        236,
+        238,
+        241,
+        244
+      ],
+      "seconds": 8.7,
+      "finish": "stop",
+      "usage": {
+        "completion_tokens": 695,
+        "prompt_tokens": 3286,
+        "total_tokens": 3981,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null
+        },
+        "prompt_tokens_details": null
+      },
+      "response": "{\"results\":[{\"id\":5,\"keep\":false},{\"id\":12,\"keep\":true},{\"id\":13,\"keep\":true},{\"id\":18,\"keep\":true},{\"id\":19,\"keep\":false},{\"id\":22,\"keep\":false},{\"id\":30,\"keep\":true},{\"id\":32,\"keep\":false},{\"id\":36,\"keep\":false},{\"id\":39,\"keep\":true},{\"id\":41,\"keep\":true},{\"id\":48,\"keep\":true},{\"id\":49,\"keep\":true},{\"id\":50,\"keep\":true},{\"id\":51,\"keep\":true},{\"id\":52,\"keep\":true},{\"id\":53,\"keep\":true},{\"id\":72,\"keep\":false},{\"id\":95,\"keep\":false},{\"id\":100,\"keep\":false},{\"id\":115,\"keep\":false},{\"id\":117,\"keep\":false},{\"id\":121,\"keep\":false},{\"id\":123,\"keep\":false},{\"id\":124,\"keep\":false},{\"id\":127,\"keep\":false},{\"id\":135,\"keep\":false},{\"id\":137,\"keep\":false},{\"id\":138,\"keep\":false},{\"id\":144,\"keep\":false},{\"id\":146,\"keep\":false},{\"id\":155,\"keep\":false},{\"id\":159,\"keep\":true},{\"id\":160,\"keep\":true},{\"id\":163,\"keep\":false},{\"id\":168,\"keep\":false},{\"id\":169,\"keep\":false},{\"id\":172,\"keep\":false},{\"id\":173,\"keep\":false},{\"id\":178,\"keep\":false},{\"id\":184,\"keep\":false},{\"id\":187,\"keep\":true},{\"id\":188,\"keep\":true},{\"id\":189,\"keep\":true},{\"id\":190,\"keep\":true},{\"id\":191,\"keep\":true},{\"id\":192,\"keep\":true},{\"id\":193,\"keep\":true},{\"id\":194,\"keep\":true},{\"id\":195,\"keep\":true},{\"id\":196,\"keep\":true},{\"id\":197,\"keep\":true},{\"id\":198,\"keep\":true},{\"id\":199,\"keep\":true},{\"id\":200,\"keep\":true},{\"id\":203,\"keep\":false},{\"id\":204,\"keep\":false},{\"id\":205,\"keep\":false},{\"id\":206,\"keep\":false},{\"id\":213,\"keep\":false},{\"id\":215,\"keep\":false},{\"id\":218,\"keep\":false},{\"id\":220,\"keep\":false},{\"id\":230,\"keep\":false},{\"id\":231,\"keep\":false},{\"id\":232,\"keep\":false},{\"id\":234,\"keep\":false},{\"id\":236,\"keep\":false},{\"id\":238,\"keep\":false},{\"id\":241,\"keep\":false},{\"id\":244,\"keep\":false}]}",
+      "model": "qwen4-35b-a3b",
+      "extra": 0,
+      "unresolved": []
+    }
+  ]
+}

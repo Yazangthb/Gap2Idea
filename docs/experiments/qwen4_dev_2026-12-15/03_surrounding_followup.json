@@ -1,0 +1,57 @@
+{
+  "plan": "43dbdacbda159c9f05da3071a137d5974a0a3d79207e6b02207d2da01ebe90ff",
+  "ids": [
+    118,
+    122,
+    126,
+    130
+  ],
+  "decisions": [
+    {
+      "id": 130,
+      "keep": false
+    },
+    {
+      "id": 126,
+      "keep": false
+    },
+    {
+      "id": 118,
+      "keep": false
+    },
+    {
+      "id": 122,
+      "keep": false
+    }
+  ],
+  "attempts": [
+    {
+      "input_sha256": "b37ce8e4befefe887af4bea1f6e0dcdadadbf1e7162d4fa9560b87790764a816",
+      "request_sha256": "97b7412397ea71e42959ad0b3a14788aa26693cf208813604ad5eb3eee25cc8a",
+      "ids": [
+        118,
+        122,
+        126,
+        130
+      ],
+      "seconds": 0.77,
+      "finish": "stop",
+      "usage": {
+        "completion_tokens": 45,
+        "prompt_tokens": 970,
+        "total_tokens": 1015,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null
+        },
+        "prompt_tokens_details": null
+      },
+      "response": "{\"results\":[{\"id\":118,\"keep\":false},{\"id\":122,\"keep\":false},{\"id\":126,\"keep\":false},{\"id\":130,\"keep\":false}]}",
+      "model": "qwen4-35b-a3b",
+      "extra": 0,
+      "unresolved": []
+    }
+  ]
+}
