@@ -1,0 +1,129 @@
+{
+  "direct": {
+    "tp": 550,
+    "fp": 124,
+    "positives": 699,
+    "precision": 0.816,
+    "recall": 0.7868,
+    "f1": 0.8012,
+    "fn": 149,
+    "kept": 674,
+    "targets": 11201,
+    "input": 629356,
+    "output": 108498,
+    "total": 737854,
+    "calls": 35,
+    "flags": 0,
+    "changed": 0,
+    "repairs": 1,
+    "extra": 0
+  },
+  "neighbors": {
+    "tp": 559,
+    "fp": 194,
+    "positives": 699,
+    "precision": 0.7424,
+    "recall": 0.7997,
+    "f1": 0.77,
+    "kept": 753,
+    "fn": 140,
+    "calls": 36,
+    "extras": 0,
+    "input": 238950,
+    "output": 17017,
+    "total": 255967,
+    "savings": 0.65309,
+    "fp_removed": 0,
+    "fp_added": 0,
+    "tp_lost": 0,
+    "tp_added": 0,
+    "f1_vs_neighbors": {
+      "f1_diff": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "title": {
+    "tp": 534,
+    "fp": 145,
+    "positives": 699,
+    "precision": 0.7865,
+    "recall": 0.7639,
+    "f1": 0.775,
+    "kept": 679,
+    "fn": 165,
+    "calls": 42,
+    "extras": 0,
+    "input": 243495,
+    "output": 17047,
+    "total": 260542,
+    "savings": 0.64689,
+    "fp_removed": 61,
+    "fp_added": 12,
+    "tp_lost": 29,
+    "tp_added": 4,
+    "f1_vs_neighbors": {
+      "f1_diff": 0.005,
+      "ci95": [
+        -0.021,
+        0.03
+      ]
+    }
+  },
+  "abstract": {
+    "tp": 552,
+    "fp": 171,
+    "positives": 699,
+    "precision": 0.7635,
+    "recall": 0.7897,
+    "f1": 0.7764,
+    "kept": 723,
+    "fn": 147,
+    "calls": 37,
+    "extras": 0,
+    "input": 250673,
+    "output": 17022,
+    "total": 267695,
+    "savings": 0.6372,
+    "fp_removed": 45,
+    "fp_added": 22,
+    "tp_lost": 21,
+    "tp_added": 14,
+    "f1_vs_neighbors": {
+      "f1_diff": 0.006,
+      "ci95": [
+        -0.013,
+        0.026
+      ]
+    }
+  },
+  "outline": {
+    "tp": 558,
+    "fp": 174,
+    "positives": 699,
+    "precision": 0.7623,
+    "recall": 0.7983,
+    "f1": 0.7799,
+    "kept": 732,
+    "fn": 141,
+    "calls": 37,
+    "extras": 0,
+    "input": 253087,
+    "output": 17022,
+    "total": 270109,
+    "savings": 0.63393,
+    "fp_removed": 38,
+    "fp_added": 18,
+    "tp_lost": 10,
+    "tp_added": 9,
+    "f1_vs_neighbors": {
+      "f1_diff": 0.01,
+      "ci95": [
+        -0.006,
+        0.027
+      ]
+    }
+  }
+}
