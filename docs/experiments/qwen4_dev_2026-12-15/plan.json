@@ -1,0 +1,25 @@
+{
+  "model": "Qwen/Qwen4-35B-A3B-FP8",
+  "revision": "4d35041fcd017a5608bd83bb65388757919d029c",
+  "service": "qwen4-35b-a3b",
+  "gpu": "H100 PCIe GPU 0",
+  "image": "vllm/vllm-openai@sha256:63a160daa7b2c7eac713d2097c6d84d52d4ccf9a935788acdd610a563d39d286",
+  "context": 262144,
+  "kv_cache": "nvfp4",
+  "speculation": "mtp 3",
+  "temperature": 0,
+  "seed": 0,
+  "thinking": false,
+  "methods": [
+    "surrounding",
+    "no_context",
+    "full",
+    "flag_no_context",
+    "flag_surrounding"
+  ],
+  "reference_plan": "d323a3029ccae003e853f73bd73d612694919da372186c06e4a092a0c2866c69",
+  "full_plan": "6a7d08d3abd1cda958914d6345a43bb8216e448ee2a4f18828065794aa2eb6ca",
+  "runner": "2ea3e3aa0d6f06a4b4e329ca0cd15a6bd2d7d499da714564664cf53758d68a76",
+  "sample": "Same ten development papers, full text once per paper, funnel split paper ten as previously.",
+  "recovery": "Up to two extra calls for missing or duplicate IDs only. Use immediate neighbors for full-paper repairs. Count all calls."
+}
