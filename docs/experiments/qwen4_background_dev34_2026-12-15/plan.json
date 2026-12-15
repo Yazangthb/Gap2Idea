@@ -1,0 +1,778 @@
+{
+  "development_plan": "e6855e63963555305a06b9b159f171d3578919996f3bfa19a360d7abbd855fec",
+  "runner": "faa2bafcbeabb8cd2075f3a618b1fcb4ee72c51e9b778c88c00e0fba15785f69",
+  "arms": [
+    "neighbors",
+    "title",
+    "abstract",
+    "outline"
+  ],
+  "system": "You are reading sentences from scientific papers. Judge each sentence: does it genuinely state a research gap?\n\nThe input is sentences from scientific papers, in reading order, one per line as \"[id] sentence\". Judge every sentence on its own.\n\nDecision — answer YES (keep) if the sentence states ANY of:\n  (a) a limitation / weakness / caveat / bias / constraint / assumption of the authors' OWN work (e.g., small sample, no blinding, single setting, short follow-up, confounding, limited generalizability, unvalidated measure, \"we did not / could not ...\", \"a limitation is ...\");\n  (b) an explicit FUTURE-WORK direction the authors propose (\"in future work we will ...\", \"future research should ...\", \"it would be interesting to ...\");\n  (c) an unsolved problem / missing capability / open research gap in the field or prior work (\"it remains unknown ...\", \"no existing method ...\", \"current approaches struggle with ...\").\n\nAnswer NO (drop) if the sentence is instead: a result or finding, a method/experimental-setup description, a positive or contribution claim (\"we propose/show/achieve ...\"), background or related-work description, a citation or reference fragment, acknowledgements / funding / author contributions / competing interests, a figure or table caption, a dataset/metric definition, or a generic non-gap statement.\n\nJudge each sentence on the rules above, without favouring YES or NO.\n\nReturn JSON of the form {\"results\":[{\"id\":<id>,\"keep\":<bool>}, ...]} with EXACTLY one entry for every numbered input candidate, using its original id. Set keep to true for YES and false for NO, in input order.\n\nThere is one paper below. Lines starting \"PAPER \" are boundaries, not sentences. Judge each numbered sentence only in its own paper.",
+  "groups": [
+    {
+      "pid": "2004.12164",
+      "count": 64,
+      "title_hash": "321dbc06eb1bd9f6bf9f5622d82e891c0e7ea2db652105017e609c8eb714c017",
+      "abstract_hash": "ab0cf8c118d031ea4b58cf5b3abb02cccd2ffc91463ec5e7394d8c54365c6a1d",
+      "headings": [
+        "Abstract",
+        "Introduction",
+        "Randomized spectral co-clustering",
+        "Theoretical analysis",
+        "Discussions",
+        "Numerical studies",
+        "Real data analysis",
+        "Conclusion",
+        "Appendix",
+        "Proofs for ScBMs",
+        "Proofs for auxiliary theorems",
+        "Auxiliary lemmas",
+        "Additional experimental results"
+      ],
+      "requests": {
+        "neighbors": "23b3185aae8b0aa496a4286b06d3e50f65361171bd86e5e532e87e97fef16128",
+        "title": "a9ca8ddae26199a30a24f9b6c9a3a856e4ce468407e9feca801cc08350ef4372",
+        "abstract": "abcf91642d4464a38c7ce9d58e07c8793c40de94e6de8bd27b3219a4f3435003",
+        "outline": "8d1ca9bb38af25a95787e45f611bcdd4ce32f663fb1f97089a3d5a7027e3a76b"
+      }
+    },
+    {
+      "pid": "2006.04492",
+      "count": 78,
+      "title_hash": "d3f27dcd05cc18f90a1a9a99441c6b13467413fa15708b82b64487b31d4e99b2",
+      "abstract_hash": "65fe68ebe6ffc86a067d09398e75d0b413d8432000b52d45d24ec2cb010ef429",
+      "headings": [
+        "Abstract",
+        "Introduction",
+        "Method",
+        "Related Work",
+        "Experiments",
+        "Conclusion",
+        "Appendix",
+        "Hardware and Datasets Description",
+        "Training Losses vs Validation Losses",
+        "TSE Estimator Hyperparameters",
+        "Architecture Generator Selection",
+        "Effective Training Budget for Our TSE Estimators",
+        "Additional NAS experiments"
+      ],
+      "requests": {
+        "neighbors": "ecb9da3091939c0a08f13442dc9abf1aa9fd54e36a09c0b9bb2a568571f8d261",
+        "title": "457fa8fe92a93f6d4de905f362909fa7007709b70d596b8c246caaae5e261416",
+        "abstract": "4be516aa7f7904704ce69b1fda2673ad04c59615820c18253c9a9135cf76235e",
+        "outline": "0b8956c710922ee3e78aeb3ad88990240dfdca73b8d556306eafd5dbc5ceeb09"
+      }
+    },
+    {
+      "pid": "2007.00128",
+      "count": 43,
+      "title_hash": "bd73a859f5061851122b0e0f216f5efe1f23646b2f385e330f0b49e43103da2f",
+      "abstract_hash": "1c0b90e450bd9dc231dea91e98534dec7a76e755654046faf45a76be2712e18d",
+      "headings": [
+        "Abstract",
+        "Introduction",
+        "Recalling Results of Part I",
+        "Main Results of This Work",
+        "Encoding Classical Approximation Tools",
+        "Direct and Inverse Estimates",
+        "The Roles of Depth and Sparse Connectivity"
+      ],
+      "requests": {
+        "neighbors": "e7580db2fa2d06d30c3d01a0ab8dc4ae436d42027938dca9c95875b761d65378",
+        "title": "2228991c3aa83baeb3e10d6a2cec883149e36e73cf49f710b731b0abcf6b0af1",
+        "abstract": "9c5fac8fac80542a54f5b348af55b8cf6fbf9390ef43c5d2ca49da7418663694",
+        "outline": "521768d302b33459846f1c78363f883477d11a15d20ed7d621701c732aae6ef2"
+      }
+    },
+    {
+      "pid": "2102.03018",
+      "count": 52,
+      "title_hash": "d6d23f705538efe51ab63041f4435239d691b22530c1eebff365c5feaa8713ae",
+      "abstract_hash": "2a7e1c561353ddb415e87699984006902bb18cf383facc83fe8a51ad667c9b1b",
+      "headings": [
+        "Abstract",
+        "Introduction",
+        "Related Work",
+        "Methodology",
+        "Experimental Evaluation",
+        "Conclusion",
+        "Future Work and Challenges"
+      ],
+      "requests": {
+        "neighbors": "9ca9d5fcf75707876fb89b191306ff06d8995ee27ef824be6ace6c452a27b312",
+        "title": "746e1ca96e6059205d5185e1df66227263af342f692219c44e6752d9248fc01d",
+        "abstract": "f71f960ef639f92f1a81f0f02da14c20db2c07b8da260817282dd9c9d6824401",
+        "outline": "4bf3108585e35ac80730657a31c63837e4868a2a2763ffc0c5204b676ed10c0a"
+      }
+    },
+    {
+      "pid": "2104.06303",
+      "count": 27,
+      "title_hash": "0dd662251f50e61c0cf79ec15c1256e5be6f9805c334d2c45f83a02a33e6bf9c",
+      "abstract_hash": "9336b4fd28ec8a2856a811b8f3771d3967188e82ecba9c5728fd664fd02825b8",
+      "headings": [
+        "Abstract",
+        "Introduction",
+        "Related Work",
+        "Background",
+        "Sample-based Policy Iteration",
+        "Sampled MuZero",
+        "Experiments",
+        "Conclusions",
+        "Acknowledgements"
+      ],
+      "requests": {
+        "neighbors": "8f02396b24a66b244ffbfac8097003607b0381cc8f991011e1316ac5e70ff57c",
+        "title": "6e3bfc6785764c7885001bca7aa9e29aacdcb77d4d281c07eac09ef44f0b38d6",
+        "abstract": "c9d7a7dcec73968735b885022aabcf54710008bde20f3068fcfe458e34e2ae90",
+        "outline": "e324c41ab320074883f6c7e14d9e951574d5b863bfff42707543fb507e102ab1"
+      }
+    },
+    {
+      "pid": "2201.02967",
+      "count": 23,
+      "title_hash": "af1fcaffbd456d8d0fdcc01941cfdcd97316bbf566ae4b6080503b19b84b8735",
+      "abstract_hash": "05080f8ee6692492c819242cd681ce90360bb6beea31a94f635b49c2102f24aa",
+      "headings": [
+        "Abstract",
+        "Introduction",
+        "Flexible EM-inspired discriminant analysis",
+        "Experiments on synthetic data",
+        "Results on real datasets",
+        "Conclusion"
+      ],
+      "requests": {
+        "neighbors": "81c7e631b4e41902d55c74111584e6c233a67202b2e073cd31a0fffd954934d0",
+        "title": "42313e4fbb32c672eba69c369e1e05746b58f61f2c76c6fd9efe4fe3fba55175",
+        "abstract": "8e745d71a808da5f2ac67c7b5a770d8c629c3bf723c2b5abfc5e04921c47f027",
+        "outline": "33112ae5d363f1ce5579cd597a2a556cbb7f9542a07ed8fdb393a167726dc7aa"
+      }
+    },
+    {
+      "pid": "2202.00740",
+      "count": 52,
+      "title_hash": "cc668628bd9c268a0ffa7177bab30c32f0b334995e3eab688eec28f592cfe2cc",
+      "abstract_hash": "56af2f5350de3f545c17d8832aa8a2ec59587214536cd3b487a7c5f04d76e0b0",
+      "headings": [
+        "Abstract",
+        "Introduction",
+        "Materials and Methods",
+        "Results",
+        "Discussion",
+        "Conclusions",
+        "Appendix"
+      ],
+      "requests": {
+        "neighbors": "2526c682fb07dff8c1cfd6a0de6b61be5fa3cd0346a02efb2e80932e8aad19cd",
+        "title": "06c4ccaa2cca2d117881e64f7e035f602fd5d8134ecc33a5d56fea7dc63077ad",
+        "abstract": "0871cec231fe087e234c2bb3522c528b7856b91bc2b2b061541260497f7cca24",
+        "outline": "32b14f3221576ed9dcea4cdd85efaf131edc996e14107d72e035336b8b4ae126"
+      }
+    },
+    {
+      "pid": "2207.01725",
+      "count": 65,
+      "title_hash": "0339bcd4dc8d62eeb12871b8594f9c2ac9dd0215193d6e70855a66502f232a25",
+      "abstract_hash": "795e5506ff9d0ca671a1b9d660c6c631ebe64a1af2d49c121f7243598fe8ddd3",
+      "headings": [
+        "Abstract",
+        "Introduction",
+        "Related work",
+        "Main problem",
+        "Empirical findings",
+        "Towards better estimates of data",
+        "Discussion",
+        "Supplementary Content"
+      ],
+      "requests": {
+        "neighbors": "c7f47061360c76031899d30a858e4666481b0dbdfd96c077ea737c88bd4690ba",
+        "title": "cc6266d5b3f8aede53561a90e96d10f5541e743694f5b655b6910c418efa7ac6",
+        "abstract": "9f47bab16f284ba974d12b4e0a0707071a211350f4c91688b69b5e2d72a2f690",
+        "outline": "9b4431df5a0f0d679439b8000b63c90c903088a2f9f6f5bce9d90eb5d0e4fffc"
+      }
+    },
+    {
+      "pid": "2207.09511",
+      "count": 81,
+      "title_hash": "e91e9a6ae1ae81435df1a2d8cb06b7915df9f051fd4e24120e92de8d61d9503d",
+      "abstract_hash": "1cb31886392b6e0622ea698baeb2c8eb7803a7a5f7eb4f83028671f5336d90bf",
+      "headings": [
+        "Abstract",
+        "Feed-forward neural networks",
+        "Applications of neural networks",
+        "Network training as an optimization problem",
+        "Solving the optimization problem",
+        "Activation functions",
+        "Loss functions",
+        "Overfitting and regularization",
+        "Validation and hyper-parameter tuning",
+        "Procedure summary",
+        "Main questions of approximation theory",
+        "Density in the space of continuous functions",
+        "Density of shallow networks",
+        "Deep ReLU networks with uniform width",
+        "Density of deep ReLU networks",
+        "The power of depth",
+        "Target function space",
+        "Fourier networks",
+        "Deep ReLU networks"
+      ],
+      "requests": {
+        "neighbors": "b73b37f41c16d4c34f92c8c09dd6f22f0dbae059de738f24208578a970361602",
+        "title": "9cae97cb5a40ffdc7fe3fe71bde22166bffb5a1df502aad702a64269c5e84a18",
+        "abstract": "db2424e37076b8b8f58d269c4b77ba3885da0a581dfa2fa35fe82e5a150dadf5",
+        "outline": "cfe981a4029465654fc3024bf0cccfd0643f57ff009bb1e835c1b2edfdb3d685"
+      }
+    },
+    {
+      "pid": "2210.01489",
+      "count": 28,
+      "title_hash": "59fc2577f32cf000dccf08f29c37b1c719afd348be2fe6c14d5717f4f4bac47a",
+      "abstract_hash": "7ba373b7da50c628796b047f1188e1ed52ed0dfecefae14b4085215c059c4a19",
+      "headings": [
+        "Abstract",
+        "Introduction",
+        "Modeling Core Scores",
+        "Affine Models",
+        "Nonlinear Models",
+        "Numerical Experiments",
+        "Conclusions",
+        "Appendix"
+      ],
+      "requests": {
+        "neighbors": "5d1a15a703427348c0a8cce7406880df578bb7fd3ae0b9e297243adfa64eac2f",
+        "title": "c2e4e8bad725f8de82d16a9101134e3cd80e6f4d24d004b15cf4b423a88580d3",
+        "abstract": "3b6943716def3659acd1c96df97b1d15215437e88c8cc6774743880a029443af",
+        "outline": "28a3a41d6a1899efe5cb7dddc7a835f2bc1d9b4ae78c73e0a1a0c7047131d0d3"
+      }
+    },
+    {
+      "pid": "2211.03489",
+      "count": 41,
+      "title_hash": "96225129a4681ae3cc3e7524d3ed4a439203630527cd297afce2027d6e46d371",
+      "abstract_hash": "0c052fee1f53b701c92f2f1a8ada5793678f2f5819babbf0ce6ed7bdc04f95da",
+      "headings": [
+        "Abstract",
+        "Introduction",
+        "Related Work",
+        "Resilience against Model Poisoning Attack",
+        "Evaluation",
+        "Future Research Directions",
+        "Conclusion",
+        "Acknowledgment"
+      ],
+      "requests": {
+        "neighbors": "e5620575836ceb4c4f135aaee7dc91bcc2350b6c6745bc21a307901e1426bfef",
+        "title": "502966d085ea81e1a3d357376ed5131a033ff833f8f105c55ce9704133226555",
+        "abstract": "2ff01f5051545d1c77ed7fdf0b17d400cc3f0b6e8fb601852138440f1573f78c",
+        "outline": "39413dd621974429d2dfd9818ad1cb9f948ae22e10ce8efefa500cb5953c7022"
+      }
+    },
+    {
+      "pid": "2301.03441",
+      "count": 37,
+      "title_hash": "2404e9d1427d19edc2b9540c638afdf9866c237f162a9116c008a815cdef8298",
+      "abstract_hash": "794bf4278de8b3113bbbdc332bdc9d4abc5eba52302dc7386d40a6cb586f3031",
+      "headings": [
+        "Abstract",
+        "Introduction",
+        "Materials",
+        "L-SeqSleepNet with long sequence modelling capability",
+        "Experiments",
+        "Discussion",
+        "Conclusions",
+        "Acknowledgment"
+      ],
+      "requests": {
+        "neighbors": "e72fd4d68c0816b8f1b003dda392fd6d29654470b3a3db073f3f81d88d08e82a",
+        "title": "8f338fb9f5a29457de9557856ecb9ca61d97286c3b47b8637b861cbb9c92274c",
+        "abstract": "88bbe5024004f5a3a50eb17983bce3cbf735f39d9cb2422a832d7e3ba062d1ac",
+        "outline": "900e8925539a1f17b5038fa93a59d1f49fbebe1a2c8b6cf8278b3c1ea1c51d4d"
+      }
+    },
+    {
+      "pid": "2302.04972",
+      "count": 34,
+      "title_hash": "dbd82dc75613b7d5c519db7f6e02de7264501355d23bf095f00c2ad86259e837",
+      "abstract_hash": "09dec23e3a02cab6c20fceb7508d9915011f74fcd18daca0bcc651337616cdf5",
+      "headings": [
+        "Abstract",
+        "Introduction",
+        "Preliminaries",
+        "Algorithms and their Properties",
+        "Experiments",
+        "Conclusion"
+      ],
+      "requests": {
+        "neighbors": "ee046c76ff1571373a632deb71efcf3162773af30ecf26bf43785b9c9e2c2b8d",
+        "title": "5844d8f9a1307cd33056beb13bce777ae0bc3f35e5d7f4cd666340ded9644303",
+        "abstract": "aa4d1af6d98d8e29685113c8db33c82cfea5ca466503d446f70f174ec33b9742",
+        "outline": "980f432a1f35f4b7cf4fd6df5ed1296209cfa9eae6b81d20567b0614072604c3"
+      }
+    },
+    {
+      "pid": "2302.07477",
+      "count": 35,
+      "title_hash": "c9229888e494f61d0db939459f8d1ae26a7b44866cbf6ac314f86b919d45cbed",
+      "abstract_hash": "d1a5cc04dd41087de3f5d0367e6384558313040c787fb5c56cd8f1eb6f45c14e",
+      "headings": [
+        "Abstract",
+        "Introduction",
+        "Markov Decision Processes: Definitions",
+        "Uniformly Ergodic Markov Chains and Mixing Metrics",
+        "Uniformly Ergodic MDPs: Algorithms and Sample Complexity",
+        "Minimax Lower Bounds",
+        "Cumulative Reward of a (m, p)-Doeblin Chain",
+        "Acknowledgements"
+      ],
+      "requests": {
+        "neighbors": "5a9b529c3a10331a3b47f9a8a59c17209e999a291c893fbd059beb2be2e50233",
+        "title": "bf27a74d60e7415e969d9176565e5ee985dfae4c29001c7e4a4600625c3d9903",
+        "abstract": "0ed2b142026c105ea1cb9f97675223ac1dfe01cbcf1a0f0c0b9f7dc0795af999",
+        "outline": "c7a9166a5a41718bd18ba3aa2901c70947013dbb6561b66c48a49a36ebba72d8"
+      }
+    },
+    {
+      "pid": "2305.14926",
+      "count": 58,
+      "title_hash": "92a74401578d326bb837feb93ec4c858885cb21a68d098e56e1cb62efdc54eb2",
+      "abstract_hash": "977611964d3bbe34238d8ed81c4ee985388fd2201a9c82087a65f7c05d052a0f",
+      "headings": [
+        "Abstract",
+        "Introduction",
+        "Preliminaries",
+        "Universal Self-Adaptive Prompting",
+        "Related Works",
+        "Experiments",
+        "Conclusion",
+        "Limitations"
+      ],
+      "requests": {
+        "neighbors": "4284472333ed0a64e5b871d0d32d8ee56ab8593fab9a2261761d7bc4c56011fe",
+        "title": "f4ec3f13084665998a5ce8e431c4b3854ba27b09397094f8935d2dfddc905275",
+        "abstract": "21641061cdd538216031aad7fd4eb8591ec2cbc12a854f28d35e17af22fed6d7",
+        "outline": "3ae0dc1d5a96c382f218098c5b747433d374d5eb2c1b1c8fbd9222decbcdc002"
+      }
+    },
+    {
+      "pid": "2310.15325",
+      "count": 7,
+      "title_hash": "c87aec3122e96d9bc58b4303ef441624f74103c7804ebf6ea99096335c5be95d",
+      "abstract_hash": "ba650f17f27c472d426012f651718d184abf04d9ebf1a3d90ea6245052242fd4",
+      "headings": [
+        "Abstract",
+        "Introduction and Related Work",
+        "Methodology",
+        "Experimental Setups and Results",
+        "Conclusion"
+      ],
+      "requests": {
+        "neighbors": "f49ca25f93b6fc90c6ff36fec41dd9c08402cf574f0d1a074f1a6e7b3190b6e7",
+        "title": "72236445f49b87d936a4bf58b32b839c5b62c2ae40adde2e300e3289b3d7f4d3",
+        "abstract": "53943d658a059ac7a6f6a50732827cf6b6f829bc423c4eee6553a7a954bcded3",
+        "outline": "4ba36c266108ecf63ae1756d1aca2f26f2894eeb37095a367c197da898701349"
+      }
+    },
+    {
+      "pid": "2401.17544",
+      "count": 33,
+      "title_hash": "5c5ad93649b059cd3c7436af964d0b0efe0cbf0cd425edb53da90cb152d0058d",
+      "abstract_hash": "db1b351e255cedd5dbb0a29c923ea6a524257fa93af3aef0faa3188b01d30b8b",
+      "headings": [
+        "Abstract",
+        "Introduction",
+        "Background",
+        "Methodology",
+        "Evaluation",
+        "Related Work",
+        "Conclusion"
+      ],
+      "requests": {
+        "neighbors": "402212bace12de7a1695f1d633df06c2efc662f330b02bca3aab5ce6380376e3",
+        "title": "da84eb8f61b763aa4320f282b94d8da7b278c8ea889c924651019f525ccfe12a",
+        "abstract": "6dd926256fbe198220971e36c9818eb1d2722a592e306750cba950e60969bb77",
+        "outline": "623d79d5cbc30de94122287d217e06af33968a1dc87eb16bc8aa5e5a88a6644a"
+      }
+    },
+    {
+      "pid": "2402.07717",
+      "count": 57,
+      "title_hash": "96619c8fd7507031e11cc03ef3d99b7b2ba6ce09cdf3fb841b4afe0f7e2db15e",
+      "abstract_hash": "5adaa0a4a5fc713b5e4e4f9a939281fab8f60ceff53fa0bdb3e2c7c4c311de68",
+      "headings": [
+        "Abstract",
+        "Introduction",
+        "Background and preliminary observations",
+        "An oracle rejection sampling algorithm",
+        "Concrete reductions",
+        "Consequences",
+        "Discussion",
+        "Proofs",
+        "Appendix"
+      ],
+      "requests": {
+        "neighbors": "35fd1b1e64669063d5fc9d4c7339596691f39c56a998d296985d90d2e94ba9db",
+        "title": "e8f2f73835bb48d4008c42f8550f117de5317d70152b8d69de83694b8b730aed",
+        "abstract": "9df1793f62b63f89f596fe5613d20beb0e4c7292693a833a917afd461483ef17",
+        "outline": "91daf0a042a9c12c03212af1af711688a6c8201c576b054188d5bab798cd5b2d"
+      }
+    },
+    {
+      "pid": "2405.02631",
+      "count": 169,
+      "title_hash": "b50d940ab301c87f0ea1ba5e461350d137d02d65c238e4da24e69bd7b2de8f24",
+      "abstract_hash": "3cd84a95e950dac0f050b98fe9c9b20b3b7b830ffc8ad7ca1b3f333f34b2f9d4",
+      "headings": [
+        "Abstract",
+        "Introduction",
+        "Dataset and feature combinations",
+        "Methodology",
+        "Results and analysis",
+        "Discussion",
+        "Conclusions",
+        "Outlook and future research",
+        "Acknowledgement",
+        "Ethics declarations",
+        "Supplementary material"
+      ],
+      "requests": {
+        "neighbors": "52de513363fe02e2f57cb1c337cab91d507b720b93a0233b497268480c2ee49f",
+        "title": "8e33bf8318bb09effcb58a10dc4d46c8413c80ccc9758a76294b56c7d7645f8b",
+        "abstract": "9ac806715732f8d42be26758ff9ffd9424d60f6ecd44d7db108ee7303cf7a3e9",
+        "outline": "0dac7c2793c3f2a00854868d4b1b6e39b8186abcda1fdfc668f7a4de76be4282"
+      }
+    },
+    {
+      "pid": "2408.08459",
+      "count": 37,
+      "title_hash": "d8bcf05da26b2fb7d7d449cee380c4c201a00e0db5e9e9ed5d7a4674926cece9",
+      "abstract_hash": "955dca8a8f62d6c92332a59ed16fd2fa0631fa109abdd4ccddaf2cbdadb3c5fe",
+      "headings": [
+        "Abstract",
+        "Introduction",
+        "Background",
+        "JPEG-LM and AVC-LM",
+        "Experimental Setup",
+        "Results",
+        "Related Work",
+        "Conclusion"
+      ],
+      "requests": {
+        "neighbors": "ac510f336899ff9cf239caaafe5c445d91da52eef9868cc71df983317a6e1c0f",
+        "title": "918491e8e68915784121b86bb6794ee54416fff0bf85621f824ce8e9c5482a54",
+        "abstract": "315920b5af4426ec391078abc3d7890297d1f79ec19bc3ce3b4c0c691546ac01",
+        "outline": "faa06017e220a17ceb6392f39bea46f995f1228425ecda5f3d5f8ef5c1a3e10c"
+      }
+    },
+    {
+      "pid": "2409.07415",
+      "count": 118,
+      "title_hash": "d05dc74546ab462d71ab92b90a46cc51691354e03ad7afe16f7e21d36cbdcd39",
+      "abstract_hash": "c6fbddd8331f9e7eac2e5d6ff71bb311f026f0bd820181019af8b9c4e590a676",
+      "headings": [
+        "Abstract",
+        "Introduction",
+        "Taxonomy of Threats in Healthcare",
+        "Healthcare Diagnostics Systems",
+        "Clinical Decision Support",
+        "Therapeutics",
+        "Population Health",
+        "Patient Health Monitoring",
+        "Discussion and Conclusion"
+      ],
+      "requests": {
+        "neighbors": "a314131c3b23dcb820f344ad81f64ea7e1947101f3481547a47d0897f767b8b4",
+        "title": "40b54e28a86117e2ddbf95fa1718acd2dd631d43bcda3ba457f4dd3743609920",
+        "abstract": "f0a613af05ff510dc92bb421d20ccd4a942fa38a4b8689c12ceedd0a63b18844",
+        "outline": "e455726cc55ba6841a7cc5289c025514df6f7c2b982f1a59ca2d59d61c75b19b"
+      }
+    },
+    {
+      "pid": "2411.17182",
+      "count": 42,
+      "title_hash": "4f640bfd10515f8b0d3345ceae844cc44f686567a615b07f1d44d71979314ae9",
+      "abstract_hash": "177902e85cc2998452949155d703d8fd1d5eb17922c6993ed94d029e1f5b262a",
+      "headings": [
+        "Abstract",
+        "Introduction",
+        "Related Work",
+        "Revisiting Sparse Rate Reduction",
+        "Is Sparse Rate Reduction Optimized in Transformer-like Models?",
+        "Whether Sparse Rate Reduction Benefits Generalization?",
+        "Sparse Rate Reduction as Regularization",
+        "Conclusion",
+        "Limitations",
+        "Acknowledgments"
+      ],
+      "requests": {
+        "neighbors": "7147f2b478e9b9fe328273d29d9af6bf2810045c591c3851dac7d8891945f100",
+        "title": "a4c3931ea7cf023646a1fde6a157e35c91c920514efa932b019c7dd33384f4c8",
+        "abstract": "e5d517f7bd21fc665fd5683d7197d09b26c198453297a67e802bd4e57048df95",
+        "outline": "5b07a6096bf23457396dccc7e25e355fe6481dee5aea8689b281a9d17a31dd41"
+      }
+    },
+    {
+      "pid": "2412.01837",
+      "count": 13,
+      "title_hash": "8434dcf590e3b110b6d742538d793533a5595158567c244c0de85ee1b0d8549e",
+      "abstract_hash": "10a4f3075d2f6dc40cc791cdc8700c224dd57b9ee55ecd18b7ce464128db719d",
+      "headings": [
+        "Abstract",
+        "Introduction",
+        "Related Work",
+        "LLM-PKG",
+        "Experiments",
+        "Conclusion"
+      ],
+      "requests": {
+        "neighbors": "eef4b8380563f620596c63c6b8ee1dc3f9b2fcbbf5e5b2feb728115666da79a8",
+        "title": "ce8b3e1733b1c14f30df7c3c945c4806f70a14084fa8d14c2891b0150827fd0a",
+        "abstract": "5315528b9601f9530031188ee838f7c985898029cdc32726e4529f1df9cb0a3f",
+        "outline": "94ecfad6a148738e4951e2f376fb9423af8e736b3d8e8a0f9f0b091b92eb7003"
+      }
+    },
+    {
+      "pid": "2502.11517",
+      "count": 38,
+      "title_hash": "61b8721a6d587a192bf500e0c02821f20b8bb71f96460f91e054eb2c4946e279",
+      "abstract_hash": "8e805df3dd526b563ce0403179e2041e522737e4e7a6105e06c1813b9c64c17c",
+      "headings": [
+        "Abstract",
+        "Introduction",
+        "Asynchronous Decoding",
+        "Language and Interpreter Design",
+        "Training PASTA-LANG Capable Models",
+        "Experiment",
+        "Sensitivity Analysis",
+        "Related Work",
+        "Conclusion",
+        "Evaluation"
+      ],
+      "requests": {
+        "neighbors": "2c4124eb4cfbe2bffd91c04b3aeaf9c72abe5432d393fdd9b0ccdae657f2b23a",
+        "title": "6f1ff6b597d8ac7195cf68e7a6698f6e15cebe1f2c7b8cbb98dbe6b0f336d62f",
+        "abstract": "53c6eb4a0c50d93bb9d270e16c4cfd7fd40938145c991c2fec49091be100a4b2",
+        "outline": "8aa5aab08475e858a43974ce7f8344cf9e2461a8a385834e9e797e674e996a96"
+      }
+    },
+    {
+      "pid": "2507.17931",
+      "count": 58,
+      "title_hash": "c5957250d8cfe1786acc638b54a97bc09908315c614eeec5c849d6e78921218a",
+      "abstract_hash": "52a51a059f2cbf5d32ca718713c05a3da28fb4ecebd30d78fff3af57cfe8cc35",
+      "headings": [
+        "Abstract",
+        "BACKGROUND",
+        "QC AND ML VISUALIZATION METAPHORS",
+        "ALGORITHM VISUALIZATION CONCEPT",
+        "IMPLEMENTATION DETAILS",
+        "DIRECTIONS FOR FUTURE WORK",
+        "CONCLUSION",
+        "ACKNOWLEDGMENTS"
+      ],
+      "requests": {
+        "neighbors": "371bf4bc454d04505bdcf5f347adbb4438d5d84b3319f48063ea57db281a19dd",
+        "title": "853e8c73f66cae30e5938c95c1042766b38a60e9acc33432e357cd6d18a63a41",
+        "abstract": "42b053627e9c52a4af0a4ef28866fe8f20d65422c343d63988ad95f79454d3f0",
+        "outline": "7b246dacd273a4d2cefbd7ebcaae1f5a8682834aa6c5226411b9923721f0b9c6"
+      }
+    },
+    {
+      "pid": "2507.19233",
+      "count": 62,
+      "title_hash": "fec507b9d4bc683dd0ff894edf7ca3ac5410f7963cfce3d4b452bd4dfaa27ff9",
+      "abstract_hash": "2298e2912bbd7ab928f6e8f15a0e9648448e1d054186496752ec27e4315f9b83",
+      "headings": [
+        "Abstract",
+        "Introduction",
+        "Methodology",
+        "Results and discussion",
+        "Conclusion",
+        "Acknowledgement"
+      ],
+      "requests": {
+        "neighbors": "a25465e5fd1abe1719d24828c24b5c2b2b77f2eaa1f25b6ec3f13c6d2dddc102",
+        "title": "5104d7737b16db38599e98716fd4574f952e5cf6b82a7b1708c101d9afd25afd",
+        "abstract": "668a78815f053ea72b7886e79e0da0aae90219df77fce02ffc5b2d5157fb77e1",
+        "outline": "4773de077717df81c9a9884f272305ed2e5e2372061b486193389782a96adfcc"
+      }
+    },
+    {
+      "pid": "2510.05092",
+      "count": 38,
+      "title_hash": "c3d0799bc9f3164f3fd6e08ed9adba39cf5f5d13d52b524fcd494f2e4a61cee6",
+      "abstract_hash": "817712bf530bb7e4533dedb09327699e440216196555809cde3471f7b963f531",
+      "headings": [
+        "Abstract",
+        "Introduction",
+        "Problem statement",
+        "Diff Interpretation Tuning (DIT)",
+        "Evaluation #1: Reporting Hidden Behaviors in Weight Diffs",
+        "Evaluation #2: Summarizing Finetuned Knowledge in Weight Diffs",
+        "Limitations and future research",
+        "Related work",
+        "Appendix"
+      ],
+      "requests": {
+        "neighbors": "3fac2fdbfa709a7845ab5342b8d4494745b4091db8880fdfeff34e513b06f167",
+        "title": "7e4ba32a5d62fca9c9fe67a3cae48dcd5177c8196fc3970b1022054c7f8e300b",
+        "abstract": "88f9e53ab0e5f1a83d06c9275b00225320ea8183666cfc90fd0742281f5a9be1",
+        "outline": "0c9d4bebb975f63c1383d49b0ec7d4ced5e6c11def446ce47129afa7b10e20cc"
+      }
+    },
+    {
+      "pid": "2511.18843",
+      "count": 71,
+      "title_hash": "927e03743e46603a48ccb93d707dc7e627b98cd53a7ef12190dc3c5bb3c690ab",
+      "abstract_hash": "bb8c43fbed27f188ccc0ce8fcd45c4027ee85058ea8a7853989db67bdf9b96f5",
+      "headings": [
+        "Abstract",
+        "Introduction",
+        "Related Work",
+        "Methodology",
+        "Results",
+        "Discussion",
+        "Conclusion",
+        "Appendix"
+      ],
+      "requests": {
+        "neighbors": "dea2a7e886fa21892c7bdf8165eabed9ebf7ab3da65fd6056e96b92840b78e11",
+        "title": "34570fe8cd1956eb775477c76a0bbe7a9381a0ad64d9ca2361f72847936e743b",
+        "abstract": "a5f5a51cd1744ec2e7dd436a8fca594787efe31d727e1efc71e453bc6ddeec12",
+        "outline": "75b274b55d670dd74e13bbf137c5bf2ed5033e153f935c5a8a280b63d8aa3547"
+      }
+    },
+    {
+      "pid": "PMC2924475",
+      "count": 60,
+      "title_hash": "6765081e8502da4ac27ddcc75970783693d48b7975d15e0ee0d62475fdca2149",
+      "abstract_hash": "b4f371d94b28b56f55df81e99785bdc5dc96857ed5be70120681df2fa2f8293d",
+      "headings": [
+        "Abstract",
+        "Introduction",
+        "Methods",
+        "Results",
+        "Discussion"
+      ],
+      "requests": {
+        "neighbors": "ee7f46e0936bb2b92debb16050202fc7c16462e39eb86312893e0b753c5e2bec",
+        "title": "28a2079704ce8d750f1663f9edbc606dccca22fd9d66e34448487c10ae330c7b",
+        "abstract": "5155b6c0f25edcc9116d7fca4df55c3fab522e822aaa00ccd931f81653fb03d0",
+        "outline": "1deb2613a58466ad5a7e0552d592b3fba8a2f6beb2248533ff37b240705cdbee"
+      }
+    },
+    {
+      "pid": "PMC3551748",
+      "count": 60,
+      "title_hash": "6403fd98e36ffd018cc1b999d53533328e0f5117c3488d61e384664bc1995727",
+      "abstract_hash": "65c7f0d1a8f973750e25219a66e7a09856c06d52ac60e4d31a67bdd8caaeab02",
+      "headings": [
+        "Abstract",
+        "Introduction",
+        "Methods",
+        "Results",
+        "Discussion",
+        "Conclusion"
+      ],
+      "requests": {
+        "neighbors": "a845bdc71d0c4da3fff3996ac6d029505ddfcb5c1ee61be3050899f8087090e5",
+        "title": "39a68cc56985b63f67dc6296d9a5df0c8cba9aa7557cabb6626fe6aba82c9e44",
+        "abstract": "24e1c6d5a8c94c3a4a142d8fd13591a7ec286bb25ae275d3efecf80f41cc257a",
+        "outline": "a838a9d1cd6227d4b21f81155cd2bfad4b4fb00a8da3ec56b878840411dd4794"
+      }
+    },
+    {
+      "pid": "PMC4797126",
+      "count": 35,
+      "title_hash": "7ffa3052bf8197a4146c05801d7afe9a5d83f87ce91cb40eb999dfab2b645928",
+      "abstract_hash": "50d9def2c09c2021056c435e668a4dcb78ed1699c0cee91fcb09a21cd5c8ad3c",
+      "headings": [
+        "Abstract",
+        "Introduction",
+        "Methods",
+        "Results",
+        "Discussion",
+        "Conclusion"
+      ],
+      "requests": {
+        "neighbors": "3bbfe5cbe5d56fb69695e4e3e11c0d23cc22e3a82b7e6870718b19dcc15941cb",
+        "title": "2bcee377df8fa67a64081aef80177b05aadde383a9bbd159b620449fd08cdb0f",
+        "abstract": "bc0e1f7ef6a976e89b0f5c2529599df92ea6bbd8346431f5ad1d8fb1be4f6c99",
+        "outline": "43ddf92f198877859efdd2231277d3b217f9f35b37ea0259a1d17faed30a99c7"
+      }
+    },
+    {
+      "pid": "PMC5381088",
+      "count": 43,
+      "title_hash": "8c07e42fda1acf3a9c5e172ea8a81fb8694149abfd8fb87192d1286b90e8a702",
+      "abstract_hash": "e4a981f9a474fb624fcce098f03689e721afc46bc5f156a10f8e0a04dedc5da0",
+      "headings": [
+        "Abstract",
+        "Introduction",
+        "Methods",
+        "Results",
+        "Discussion",
+        "Conclusion"
+      ],
+      "requests": {
+        "neighbors": "1ae5a78a3d5c22b4988d0bb7af9973b4bc0cf4ceb5adb9965d5dd5fc057b59c0",
+        "title": "3decdfb06266627501a811c5e45dd99275338bcb5471aabbd02371919380644a",
+        "abstract": "e4336e4855b8e34bb6543fc1e0a11ec5efba2b2297219da665c5b2597ec4d076",
+        "outline": "18b44e5f27e3c6637599e236b00d5f3790f70f75124fbeab40f1c1e7c266080b"
+      }
+    },
+    {
+      "pid": "PMC5704386",
+      "count": 56,
+      "title_hash": "5c2d50a18f18e9a8d46fddd614da4081457a62ad9421da06653cef768127cf4e",
+      "abstract_hash": "243fb5a2c7a98db8acca2bff8611f12ab848ecd826057ff4090f509fc50cee27",
+      "headings": [
+        "Abstract",
+        "Introduction",
+        "Methods",
+        "Results",
+        "Discussion"
+      ],
+      "requests": {
+        "neighbors": "46734f4a50e2aedb98ce465e35e266410eca498e31f9bcf21969c00244f549f4",
+        "title": "05ccd10766844b61e3c14fb0bbbc47b9c79f9b78541082c5924d611d0506bc72",
+        "abstract": "71cfe28c2a29beca93b43187168bacd3aa7b0e3ed80dc8dc0c61b50701f10c75",
+        "outline": "e6ff762a9ae0f0e213287ef786bf7a4ed55bc6122b695bb7b8519e01c77378c5"
+      }
+    },
+    {
+      "pid": "PMC5721882",
+      "count": 31,
+      "title_hash": "12e5b50b5bd181096c5eb7a9d1da7f8838f97e7c4afeb81c53924af4e4c58247",
+      "abstract_hash": "3fa31c8b0bbb44d5a3928e9f270a4ef75ac53bb317b1058068f9fb4540fa5b06",
+      "headings": [
+        "Abstract",
+        "Introduction",
+        "Methods",
+        "Results",
+        "Discussion",
+        "Conclusion"
+      ],
+      "requests": {
+        "neighbors": "88567ca8ede42418fe10fb85e741e843c44ab1e2e6db60995bd8057112b9b86f",
+        "title": "ac95881f59ded91a26419b0220ee5331c0cebd90f6d53a9262c2570ae7e20907",
+        "abstract": "ecb903a5a5db35c84cde02a710a5c272ac3765bc16e872fa2dda091784cbd84b",
+        "outline": "d5a7412e969f81587df2baebe81244be4851326de67336e2c1a454eb25ac3236"
+      }
+    }
+  ],
+  "backend": {
+    "model": "Qwen/Qwen4-35B-A3B-FP8",
+    "revision": "4d35041fcd017a5608bd83bb65388757919d029c",
+    "service": "qwen4-35b-a3b",
+    "gpu": "H100 PCIe GPU 0",
+    "image": "vllm/vllm-openai@sha256:63a160daa7b2c7eac713d2097c6d84d52d4ccf9a935788acdd610a563d39d286",
+    "context": 262144,
+    "kv_cache": "nvfp4",
+    "speculation": "mtp 3",
+    "temperature": 0,
+    "seed": 0,
+    "thinking": false
+  },
+  "design": "Four fresh one-paper requests per development paper. Unmodified neighbors or prepend title, title and abstract, or all plus available section outline. Fixed shortlist, original rubric and schema. Count all repair calls. Compare to previously recorded direct development results."
+}
