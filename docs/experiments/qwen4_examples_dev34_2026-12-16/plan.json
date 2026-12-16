@@ -1,0 +1,335 @@
+{
+  "source": "a6fb8a8e1efd6129c1714336bb0f7fa6cc24d68bdeab8f1bef41cbe0bb2fd1b5",
+  "script": "b2640e8a63ca4d1b074ea53b12008fdecd24bd47cbc242b25f9c175bffed1178",
+  "system": "You are reading sentences from scientific papers. Judge each sentence: does it genuinely state a research gap?\n\nThe input is sentences from scientific papers, in reading order, one per line as \"[id] sentence\". Judge every sentence on its own.\n\nDecision — answer YES (keep) if the sentence states ANY of:\n  (a) a limitation / weakness / caveat / bias / constraint / assumption of the authors' OWN work (e.g., small sample, no blinding, single setting, short follow-up, confounding, limited generalizability, unvalidated measure, \"we did not / could not ...\", \"a limitation is ...\");\n  (b) an explicit FUTURE-WORK direction the authors propose (\"in future work we will ...\", \"future research should ...\", \"it would be interesting to ...\");\n  (c) an unsolved problem / missing capability / open research gap in the field or prior work (\"it remains unknown ...\", \"no existing method ...\", \"current approaches struggle with ...\").\n\nAnswer NO (drop) if the sentence is instead: a result or finding, a method/experimental-setup description, a positive or contribution claim (\"we propose/show/achieve ...\"), background or related-work description, a citation or reference fragment, acknowledgements / funding / author contributions / competing interests, a figure or table caption, a dataset/metric definition, or a generic non-gap statement.\n\nUse the title, Previous and Next only to resolve references and identify whose work is discussed. The numbered target itself must express the gap. A nearby gap does not transfer to the target.\n\nApply these distinctions:\n- A real-world problem, known property, cost or technical difficulty alone is background. Keep a specific shortcoming of existing research or methods when the target says what they fail to capture, explain or achieve.\n- A question introducing the present study, a conjectured explanation of a result or a comparison of scores alone is insufficient. Keep an explicitly unresolved question or a concrete caveat to the authors' own result, even in a sentence that also reports success.\n- A design choice or assumption alone is setup. Keep a stated restriction, omission, bias or threat to validity of the present study, including ones implied by an explicit \"only\" or \"did not\" restriction.\n- Forecasts, applications and practical advice alone are insufficient. Keep specific further research, extensions or tests proposed by the authors, even when phrased as possibilities.\n\nReturn JSON of the form {\"results\":[{\"id\":<id>,\"keep\":<bool>}, ...]} with EXACTLY one entry for every numbered input candidate, using its original id. Set keep to true for YES and false for NO, in input order.\n\nThere is one paper below. Lines starting \"PAPER \" are boundaries, not sentences. Judge each numbered sentence only in its own paper.",
+  "examples": "Illustrative examples only. Do not return IDs for these examples.\nYES — \"Our detector achieved 94% accuracy overall but missed most faults in dim light.\"\nNO — \"Our detector achieved 94% accuracy, compared with 92% for the baseline.\"\nNO — \"We trained the model for 40 epochs using a batch size of 16.\"\nYES — \"Because memory was limited, we could evaluate only the shortest recordings.\"\nYES — \"The apparent improvement may partly reflect overlap between our training and validation sites.\"\nNO — \"The improvement may reflect faster convergence with the new optimizer.\"\nNO — \"A previous study used a single camera to record the trials.\"\nYES — \"Existing single-camera systems cannot resolve the depth of overlapping objects.\"",
+  "groups": [
+    {
+      "pid": "2004.12164",
+      "count": 64,
+      "requests": {
+        "clarified": "0704fab7618317787082a8d38900cc2629a6df95a3fdf2a8a70e05437605ff62",
+        "examples": "f8d5e8939cb91b6121526e27e10712990569bf91131bd805099fb39ef7382596"
+      }
+    },
+    {
+      "pid": "2006.04492",
+      "count": 78,
+      "requests": {
+        "clarified": "74295425e1a3ad9e86caba412c1303b51e65a738f837af8bd88236799d002bff",
+        "examples": "c9f8052bb4929ec36b4b09623cdd8be960df0686675783364d146ffa8bae86cb"
+      }
+    },
+    {
+      "pid": "2007.00128",
+      "count": 43,
+      "requests": {
+        "clarified": "8722daa0d20e992bdd7011146d14dca317ba31a021a0bfe299b666df55b5cc94",
+        "examples": "a540985d0152c42bd6764a6a3d13bfe19320c9e36442f71328d8d329e8b98990"
+      }
+    },
+    {
+      "pid": "2102.03018",
+      "count": 52,
+      "requests": {
+        "clarified": "7c6112bed4a5a0593542fbc578bd0d984a437701ecd62f898a41960e6defd98c",
+        "examples": "a47a66db9de9c03bd8d51ac499d5140d01d41a4d2eabcfeaee8dce269643ed07"
+      }
+    },
+    {
+      "pid": "2104.06303",
+      "count": 27,
+      "requests": {
+        "clarified": "05c15843be022f983ce5ba284d092b56d21d50aed63f299956ed08e65120928c",
+        "examples": "e513126147dbb53a0acecb84f5e5de4c27a8d5edbc183afb5743ab87c6bfb8e8"
+      }
+    },
+    {
+      "pid": "2201.02967",
+      "count": 23,
+      "requests": {
+        "clarified": "7fc084ab627a28062761bc20c15aabb535fe679b5aaf8515a72f74a694e5686a",
+        "examples": "f918f824087eee36e281e3cbc42a41d01b675a3b3bcb2fa9c9b3641ae93a78a6"
+      }
+    },
+    {
+      "pid": "2202.00740",
+      "count": 52,
+      "requests": {
+        "clarified": "6db0131da1eaa658e090722a7be35e3b0cadeee43c8ab6959ed4e30d02646ccc",
+        "examples": "4ace40c96d20ecb5929cb28bed9b404d957f57da391aac6a36c0736d668e7488"
+      }
+    },
+    {
+      "pid": "2207.01725",
+      "count": 65,
+      "requests": {
+        "clarified": "047cdde5d69b90154d06dfbb6c04ff41bdbd56359b51921793c619ba2009c8cb",
+        "examples": "9cf942b5295510ca0e06cd639f0bde287473782ab4e6de8501d7a5f7337bb865"
+      }
+    },
+    {
+      "pid": "2207.09511",
+      "count": 81,
+      "requests": {
+        "clarified": "1c9600b2874175d56e5fabc2c43e493f9fdbcad0ee2e5fd1a5805cd43fc0a8ed",
+        "examples": "d179d5697361b0161aa64ba9fed85d7247f2707d0267ca273264e3c7057198a9"
+      }
+    },
+    {
+      "pid": "2210.01489",
+      "count": 28,
+      "requests": {
+        "clarified": "0177dccc9237ba3351f9d0f10e6baad1abfc9b4d8d19f32b009babac2e5e4981",
+        "examples": "313dd7a2f8ceab90ee7e42a49fd407eb884bcc965c5a96351b379d169c543da9"
+      }
+    },
+    {
+      "pid": "2211.03489",
+      "count": 41,
+      "requests": {
+        "clarified": "9d909dd7c63c145c697f282ee897658be72bfc7c20af9da783b0e70d4ae65815",
+        "examples": "cc82d44d6bf4f5327da5cc919f544d601bc1519abb2193ff09fff6d265b932ce"
+      }
+    },
+    {
+      "pid": "2301.03441",
+      "count": 37,
+      "requests": {
+        "clarified": "e3be4b12652968e2aeedc378ebd75bf11171342afed60df47481c71414498c82",
+        "examples": "36ae44cc989c7f182b088b955cad5d4dd58f0e4c3cd3f77699459cd783d39e2a"
+      }
+    },
+    {
+      "pid": "2302.04972",
+      "count": 34,
+      "requests": {
+        "clarified": "1a3940a08307d9af16664e38ec24931b48c8b1982b06f06064fd09475adaf4a2",
+        "examples": "9d31e07e3a1df636d0a14ccecf7567fa3ab644083c3e3a4d5a027df666d6994b"
+      }
+    },
+    {
+      "pid": "2302.07477",
+      "count": 35,
+      "requests": {
+        "clarified": "ece3c76f3eb1acf54487590f9cbbad72e040feb97e21407aea66eac5b35f3b6a",
+        "examples": "e03c0e26b3105b7e5f6e77386ccc15913d5cbb622dfc71b3433b8fb5dbd672d4"
+      }
+    },
+    {
+      "pid": "2305.14926",
+      "count": 58,
+      "requests": {
+        "clarified": "d5f7f67e53a2aad1078bd4f011ed2a47c072890431928cb3e93e9ea7c9266d06",
+        "examples": "d49baa191d7e0ea04c24ea06dfff3848ff92954280c67acffefbb020fb56d4aa"
+      }
+    },
+    {
+      "pid": "2310.15325",
+      "count": 7,
+      "requests": {
+        "clarified": "2b1881c2a7198ad4611883395bff4a7414764d4ec163d18961b2b085d88f4401",
+        "examples": "9c15af063c04ef01b5d9f965d04fcf51c82a101314859790bf16f7ad0c4a2079"
+      }
+    },
+    {
+      "pid": "2401.17544",
+      "count": 33,
+      "requests": {
+        "clarified": "e94b960f164af0cbeb9d012fbea5f9f995a2350ba48fe45f51d01140f502ab12",
+        "examples": "3d34aec2849bef43b78515f51f92a734a3ff72f9fd6a4ca15ec57db1b14857b6"
+      }
+    },
+    {
+      "pid": "2402.07717",
+      "count": 57,
+      "requests": {
+        "clarified": "276e9236cbe7201a5f53b0ffb3037a22efb620ad047053033e13efbea6c8c0a9",
+        "examples": "c6b77f4853fc2afc4a165b77366bd8d05b429604eed7b719ec6e27de0f60f50d"
+      }
+    },
+    {
+      "pid": "2405.02631",
+      "count": 169,
+      "requests": {
+        "clarified": "23125010ebef0c79539ef62331fa124b79f28b116f353a4174db8363aa291f58",
+        "examples": "e9890a392199d7932da1d9351858a498e9e7f8c07832e57cf9cffb9c13221b4a"
+      }
+    },
+    {
+      "pid": "2408.08459",
+      "count": 37,
+      "requests": {
+        "clarified": "93dd9cd5c98c273fd5854d04f07b2c1f66f00d918e863d93f5ca731d9e4fb9f8",
+        "examples": "dcbd8feaee418cc97f8fcea6de98200fad8a49796dab39df0a2b4f63c1a22ec6"
+      }
+    },
+    {
+      "pid": "2409.07415",
+      "count": 118,
+      "requests": {
+        "clarified": "c6d1689468983bc6010641fe742d82effe717c06329da902987ad5884705b2a2",
+        "examples": "ed2a8d07c0dcb40ced010d8d84d61175f7afa1211438eb0789afa7e69ca5e0da"
+      }
+    },
+    {
+      "pid": "2411.17182",
+      "count": 42,
+      "requests": {
+        "clarified": "3d8ad9b212a6b7e7b268881b2af9ea0df9a1f92669b7cba6320ba4deaebbdb13",
+        "examples": "e4bb48a186a491aabddb1011fcb629a96f9a879e5357c79b6ba4991bf7296a9c"
+      }
+    },
+    {
+      "pid": "2412.01837",
+      "count": 13,
+      "requests": {
+        "clarified": "5a4e7a58d5ebb36aa6e44c46df9d4e45454f5ecd043527c3b9c67f5e6877e8eb",
+        "examples": "498258203dd76e30337a0ee2e766e9b0303ed63544b356ee42e45c9d084d52e0"
+      }
+    },
+    {
+      "pid": "2502.11517",
+      "count": 38,
+      "requests": {
+        "clarified": "d8960ad2909e64a175205885234d84b4d10e5999d676ee893746980d9f989629",
+        "examples": "9fff548bcec73d73ad564f05a3ce1f52e37228e6f7c31bc042691dc1afbe5be0"
+      }
+    },
+    {
+      "pid": "2507.17931",
+      "count": 58,
+      "requests": {
+        "clarified": "c73ca944de2818c99a75b06944d830577c0e845c6a474bbf33080ed2a9817aa7",
+        "examples": "895be7483479b51acd118042a114906946ee1b0111f54e80e08de806820c75c0"
+      }
+    },
+    {
+      "pid": "2507.19233",
+      "count": 62,
+      "requests": {
+        "clarified": "a0828f40c6b86e768cbc9f9aa0d60e4d6d490ad5234acfd4693019c04922b27c",
+        "examples": "87d918ec86056dc5f2541bed16f045edacc516ebd4a3d3251563bfde8d3fe723"
+      }
+    },
+    {
+      "pid": "2510.05092",
+      "count": 38,
+      "requests": {
+        "clarified": "ee78e34fc8d92fa45c38fd84ee638d2293ea421189c823f86b733b725be27256",
+        "examples": "2abd31895f3da487d04b8b85085f157e525f175b43c036a22cf593e0cf213e53"
+      }
+    },
+    {
+      "pid": "2511.18843",
+      "count": 71,
+      "requests": {
+        "clarified": "de6d5c36d4c383d1ee82e921a4f2aa7239b9b3cb96839164c4c4bd54dd7c2bce",
+        "examples": "977499e9dc23f936185da0325e4ffcfd06efe5af654a47861bc081f3559d92c3"
+      }
+    },
+    {
+      "pid": "PMC2924475",
+      "count": 60,
+      "requests": {
+        "clarified": "786304597ccc4fcd2843df1d02ab4a2aeb5750563a304193482634c127fd5811",
+        "examples": "8e98e87080e1e2b5b8da090e5ac8790cb12783877dd33e551e4975c8db46e367"
+      }
+    },
+    {
+      "pid": "PMC3551748",
+      "count": 60,
+      "requests": {
+        "clarified": "2cf588ad80d862cd53dce44ee4b1ddaf1319888b771f1ee125b4f3fbfab01a86",
+        "examples": "40fa0199e6b58d452148f9b4e2089cd5cfec6383051722366009a445107e3047"
+      }
+    },
+    {
+      "pid": "PMC4797126",
+      "count": 35,
+      "requests": {
+        "clarified": "4e369d7c87e12a332f08bf69fda930e558ce977cef5c890d9975fc046007f0b5",
+        "examples": "cd7e8b887c054699a2d353d4bb3697b47ae11d782af6ed37fa2811dd96afc5af"
+      }
+    },
+    {
+      "pid": "PMC5381088",
+      "count": 43,
+      "requests": {
+        "clarified": "797cbec91a79495b9daf60bf55451603c0a5ebba9b52c00e6a8da2f9a7c80400",
+        "examples": "ddf31931d9179c47eb6d3b4ec1663b2a2ba2726628ccfae92de513664c5cea94"
+      }
+    },
+    {
+      "pid": "PMC5704386",
+      "count": 56,
+      "requests": {
+        "clarified": "76991d12816babce3ea3c3130a6f2e045c7e2ca3e4c02827da97ec8de57596ec",
+        "examples": "e881f6d9ec4a75c482d38a7c6954eefcaf157a360ef265f66f35471dc79c6aa2"
+      }
+    },
+    {
+      "pid": "PMC5721882",
+      "count": 31,
+      "requests": {
+        "clarified": "2a457f0a4bb51d0599b2c5df5000b22d294926a2817e76c4661fb6a7cf42360c",
+        "examples": "73986a3f114279589ca006166e7efc303c42a1905b498c0b452ac7163287bf77"
+      }
+    }
+  ],
+  "backend": {
+    "model": "Qwen/Qwen4-35B-A3B-FP8",
+    "revision": "4d35041fcd017a5608bd83bb65388757919d029c",
+    "service": "qwen4-35b-a3b",
+    "gpu": "H100 PCIe GPU 0",
+    "image": "vllm/vllm-openai@sha256:63a160daa7b2c7eac713d2097c6d84d52d4ccf9a935788acdd610a563d39d286",
+    "context": 262144,
+    "kv_cache": "nvfp4",
+    "speculation": "mtp 3",
+    "temperature": 0,
+    "seed": 0,
+    "thinking": false
+  },
+  "arms": [
+    "clarified",
+    "examples"
+  ],
+  "runs": 3,
+  "stage_a_diagnostic": {
+    "blocked_limitations": {
+      "short": 2,
+      "periods": 5,
+      "figure_or_table": 6
+    },
+    "fixed_threshold": 0.0021033689845353365,
+    "extra": {
+      "bypass_all": {
+        "stage_a": 2022,
+        "stage_b": 77,
+        "labels": {
+          "none": 56,
+          "limitation": 11,
+          "research_gap": 9,
+          "future_work": 1
+        }
+      },
+      "decimal_numbers": {
+        "stage_a": 99,
+        "stage_b": 16,
+        "labels": {
+          "none": 11,
+          "limitation": 5
+        }
+      },
+      "decimal_references": {
+        "stage_a": 31,
+        "stage_b": 3,
+        "labels": {
+          "limitation": 2,
+          "none": 1
+        }
+      }
+    }
+  },
+  "design": "34 development papers only. Fixed title and neighbors, same 1746 IDs. Compare clarified versus adding four synthetic YES/NO pairs. Report micro precision, recall and F1, limitation recall and Qwen tokens with repairs. No filter change for these requests."
+}
